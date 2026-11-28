@@ -1,0 +1,1 @@
+B-Exam 1 — 200 questions. Upload folder to units/b-exam-1. Reading explanations intentionally blank. Audio timestamps estimated from silence; not auditioned. Source key anomalies: 114 D with B correction (used B), 150 C, 169 B retained; source repeats 170, inferred 171 prompt. HTML reconstructed from PDF text; verify layout and column extraction.
