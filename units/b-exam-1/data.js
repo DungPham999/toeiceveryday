@@ -21,9 +21,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 3,
-              "start": 60.39,
-              "end": 86.0,
-              
+              "start": 93.39,
+              "end": 118.9,
               "script": [
                 "(A) The woman is tying her shoe.",
                 "(B) The woman is putting on some sunglasses.",
@@ -42,9 +41,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 0,
-              "start": 93.39,
-              "end": 118.0,
-              
+              "start": 125.57,
+              "end": 151.72,
               "script": [
                 "(A) Some artwork is mounted on a wall.",
                 "(B) A dresser drawer has been left open.",
@@ -63,9 +61,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 2,
-              "start": 125.57,
-              "end": 151.72,
-              
+              "start": 151.72,
+              "end": 178.64,
               "script": [
                 "(A) She's getting on a bus.",
                 "(B) She's grasping a door handle.",
@@ -84,9 +81,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 1,
-              "start": 151.72,
-              "end": 178.64,
-              
+              "start": 178.64,
+              "end": 204.8,
               "script": [
                 "(A) One of the men is seated underneath a window.",
                 "(B) One of the men is reading in front of a shelf.",
@@ -105,8 +101,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 1,
-               "start": 178.64,
-              "end": 204.8,
+              "start": 204.8,
+              "end": 233.84,
               "script": [
                 "(A) Some people are picking items up off the ground.",
                 "(B) Some umbrellas have been opened.",
@@ -125,8 +121,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 3,
-             "start": 204.8,
-              "end": 233.84,
+              "start": 240.7,
+              "end": 260,
               "script": [
                 "(A) Some safety cones are being removed from a work site.",
                 "(B) Some helmets have been placed on the ground.",
@@ -158,7 +154,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 267,
-              "end": 286.816508,
+              "end": 287.816508,
               "script": [
                 "When will the office be open after the renovations?",
                 "(A) Tuesday morning.",
@@ -176,7 +172,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 287.816508,
-              "end": 306.866916,
+              "end": 307.866916,
               "script": [
                 "Why didn't we order more watches for the store?",
                 "(A) Because we haven't sold many lately.",
@@ -194,7 +190,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 307.866916,
-              "end": 326.188912,
+              "end": 328.188912,
               "script": [
                 "Which workshop do you want to attend?",
                 "(A) I'd prefer the one on leadership skills.",
@@ -212,7 +208,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 328.188912,
-              "end": 348.14,
+              "end": 350.14,
               "script": [
                 "Who else needs to approve the logo design?",
                 "(A) Every page is numbered.",
@@ -230,7 +226,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 350.14,
-              "end": 368.441497,
+              "end": 370.441497,
               "script": [
                 "Can you please turn up the lights so I can take a photograph?",
                 "(A) This isn't very heavy.",
@@ -248,7 +244,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 370.441497,
-              "end": 388.638141,
+              "end": 390.638141,
               "script": [
                 "Where can I get my passport renewed?",
                 "(A) Two hours long.",
@@ -266,7 +262,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 390.638141,
-              "end": 410.639048,
+              "end": 411.639048,
               "script": [
                 "How are we going to increase our sales?",
                 "(A) He works in the accounting office.",
@@ -284,7 +280,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 411.639048,
-              "end": 430.548209,
+              "end": 431.548209,
               "script": [
                 "Why did you replace the coffee machine in the break room?",
                 "(A) She installed new software.",
@@ -302,7 +298,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 431.548209,
-              "end": 451.366916,
+              "end": 452.366916,
               "script": [
                 "Where is Mr. Kim meeting with the new interns?",
                 "(A) I've conducted several workshops.",
@@ -320,7 +316,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 452.366916,
-              "end": 472.897755,
+              "end": 474.897755,
               "script": [
                 "When will the client sign the contract?",
                 "(A) No, my desk is made from solid wood.",
@@ -338,7 +334,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 474.897755,
-              "end": 492.906871,
+              "end": 493.906871,
               "script": [
                 "Can I order some dessert?",
                 "(A) The kitchen closed an hour ago.",
@@ -356,7 +352,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 493.906871,
-              "end": 513.612993,
+              "end": 515.612993,
               "script": [
                 "Isn't Mr. Romero managing the storeroom inventory?",
                 "(A) No, he's working with a different team.",
@@ -374,7 +370,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 515.612993,
-              "end": 535.808503,
+              "end": 536.808503,
               "script": [
                 "Will the new software be installed tonight or tomorrow?",
                 "(A) Your computer is already fully updated.",
@@ -392,7 +388,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 536.808503,
-              "end": 554.746689,
+              "end": 555.746689,
               "script": [
                 "When do you need me to return the projector?",
                 "(A) At the company headquarters.",
@@ -410,7 +406,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 555.746689,
-              "end": 574.248299,
+              "end": 576.248299,
               "script": [
                 "I don't think we'll need the large conference room.",
                 "(A) Only ten people registered.",
@@ -428,7 +424,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 576.248299,
-              "end": 595.092585,
+              "end": 598.092585,
               "script": [
                 "There's going to be a coffee break, isn't there?",
                 "(A) No, the plastic cups won't break.",
@@ -446,7 +442,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 598.092585,
-              "end": 617.15415,
+              "end": 618.15415,
               "script": [
                 "Has next quarter's budget been approved?",
                 "(A) I saw that film last week.",
@@ -464,7 +460,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 618.15415,
-              "end": 637.550068,
+              "end": 638.550068,
               "script": [
                 "Do you like the new carpet in the lobby?",
                 "(A) The car is parked outside.",
@@ -482,7 +478,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 638.550068,
-              "end": 657.12458,
+              "end": 658.12458,
               "script": [
                 "We should go and get some lunch now.",
                 "(A) It's a new approach.",
@@ -500,7 +496,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 658.12458,
-              "end": 676.964512,
+              "end": 678.964512,
               "script": [
                 "Would you be interested in a magazine subscription?",
                 "(A) Definitely - how much is it?",
@@ -518,7 +514,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 678.964512,
-              "end": 697.671791,
+              "end": 699.671791,
               "script": [
                 "I don't think Mr. Beck will like the new production plan.",
                 "(A) You don't think so?",
@@ -536,7 +532,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 699.671791,
-              "end": 717.841202,
+              "end": 719.841202,
               "script": [
                 "Shouldn't we discuss the advertising campaign now?",
                 "(A) On the radio.",
@@ -554,7 +550,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 719.841202,
-              "end": 739.008095,
+              "end": 742.008095,
               "script": [
                 "Where should I put this box of report binders?",
                 "(A) The delivery truck is late.",
@@ -572,7 +568,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 742.008095,
-              "end": 760.310431,
+              "end": 762.310431,
               "script": [
                 "Have you seen our orientation video for new employees?",
                 "(A) Seven new employees.",
@@ -590,7 +586,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 762.310431,
-              "end": 780.958345,
+              "end": 782.958345,
               "script": [
                 "When are you planning to take a vacation?",
                 "(A) She planned the event herself.",
@@ -613,7 +609,7 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part3-32",
-              "start": 812,
+              "start": 810,
               "end": 883.697,
               "script": [
                 "M-Au: Fernanda, I know we were hoping to have the walls in the office repainted next month. But do you think it'll be too much of a disruption for the employees?",
@@ -795,7 +791,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part3-44",
-              "start": 1119.689,
+              "start": 1113.689,
               "end": 1203.932,
               "script": [
                 "M-Cn: Elson Electric Service. How can I help you?",
@@ -1132,7 +1128,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part3-65",
-              "start": 1704.859,
+              "start": 1699.859,
               "end": 1785.256,
               "script": [
                 "M-Au: Hi. I'd like to have a frame made for a vintage family photograph. I was wondering if you could help me select something that would be appropriate for an old photo.",
@@ -1240,7 +1236,7 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part4-71",
-              "start": 1890,
+              "start": 1895,
               "end": 1971.658,
               "script": [
                 "M-Au: I called this special meeting because I have some great news to share with everyone. As you know, we've been wanting to do some renovation work for the city government. The bidding process was competitive, but I was just told our firm has been awarded a large contract for work on city offices and courtrooms. This is a big deal for us! Our first move will be adding staff and workers in anticipation of these projects. I will be posting job listings on the company Web site later this week."
@@ -1412,7 +1408,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part4-83",
-              "start": 2216.314,
+              "start": 2210.314,
               "end": 2300.681,
               "script": [
                 "M-Au: The cross-harbor tunnel building project is scheduled for completion today, and the tunnel will be open for travel this weekend. The tunnel will link Springfield Island to the mainland. This will reduce reliance on the Springfield ferry, which has been the only means of transportation for island residents. This tunnel will also make it possible for more people to attend the yearly island musical festival. Good news for local tourism: the fee for using the tunnel is fifteen dollars. Now that may seem like a steep price - but remember, that's less than taking the ferry."
@@ -2286,7 +2282,7 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part7-147",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p><strong>Cardigan Bay General Hospital Fundraising Dinner</strong></p><p>You are cordially invited to attend a dinner fundraiser in aid of Cardigan Bay General Hospital on April 25 at 7:30 P.M. in the Iris Room at the Beaufort Hotel.</p><p>The hospital was first built in 1960, and while much of it has been completely renovated, the east wing has barely changed since the opening day. In order to make improvements to it, the hospital hopes to raise about £300,000, which this dinner will raise funds for.</p><p>Tickets can be purchased for £100 at the hospital&#x27;s main reception desk. Those purchasing four tickets or more at one time will receive a copy of Dr. Dianne Larsen&#x27;s book on nutrition, Food Fit, valued at £25, as a gift.</p><p>We sincerely hope you will attend so that the hospital can make some necessary upgrades that will improve the level of care we provide.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:6px double #777;padding:28px;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;text-align:center;\">Cardigan Bay General Hospital Fundraising Dinner</h3><p style=\"margin:0 0 12px\">You are cordially invited to attend a dinner fundraiser in aid of Cardigan Bay General Hospital on April 25 at 7:30 P.M. in the Iris Room at the Beaufort Hotel.</p><p style=\"margin:0 0 12px\">The hospital was first built in 1960, and while much of it has been completely renovated, the east wing has barely changed since the opening day. In order to make improvements to it, the hospital needs about £300,000, which this dinner will raise funds for.</p><p style=\"margin:0 0 12px\">Tickets can be purchased for £100 at the hospital&#x27;s main reception desk. Those purchasing four tickets or more at one time will receive a copy of Dr. Dianne Larsen&#x27;s book on nutrition, <i>Food Fit</i>, valued at £25, as a gift.</p><p style=\"margin:0 0 12px\">We sincerely hope you will attend so that the hospital can make some necessary upgrades that will improve the level of care we provide.</p></div>",
               "questions": [
                 {
                   "number": 147,
@@ -2316,7 +2312,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-149",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>WALLACE TRANSPORTATION: TICKET &quot;PLEASE PRINT THIS OUT&quot; Passenger: William Singer Phone Number: (212) 555-3201 Home Address: 21 West 74th St., New York, NY 10023 Ticket Number: 41249101ABKOA Class: Regular Fare: $52.00 Date of Departure: August 11</p><p>Itinerary Depart: New York City 5:10 A.M.</p><p><strong>Arrive: Pittsburgh     12:12 P.M.</strong></p><p><strong>Depart: Pittsburgh     1:20 P.M.</strong></p><p><strong>Arrive: Columbus       4:50 P.M.</strong></p><p><strong>Depart: Columbus       5:30 P.M.</strong></p><p><strong>Arrive: Chicago        10:05 P.M.</strong></p><p>Your bus will leave the Park Avenue Coach Terminal in New York City at 5:10 A.M. Please have your ticket ready to present to the driver when you arrive. Passengers are permitted to bring two pieces of luggage on board, one for carry-on and one that can be stored away. No refunds will be provided to passengers who miss their departure. If you would like to cancel your ticket, please call (212) 555-8843.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">WALLACE TRANSPORTATION: TICKET</h3><div style=\"text-align:right;font-weight:bold\">*PLEASE PRINT THIS OUT*</div><hr><p style=\"margin:0 0 12px\">PASSENGER: William Singer<br>PHONE NUMBER: (212) 555-3201<br>HOME ADDRESS: 21 West 74th St., New York, NY 10023</p><hr><p style=\"margin:0 0 12px\">TICKET NUMBER: 41249101ABKOA<br>CLASS: Regular<br>FARE: $52.00</p><hr><p style=\"margin:0 0 12px\">DATE OF DEPARTURE: August 11</p><p style=\"margin:0 0 12px\">ITINERARY:</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Depart: New York City<br>Arrive: Pittsburgh</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">5:10 A.M.<br>12:12 P.M.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Depart: Pittsburgh<br>Arrive: Columbus</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">1:20 P.M.<br>4:50 P.M.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Depart: Columbus<br>Arrive: Chicago</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">5:30 P.M.<br>10:05 P.M.</td></tr></table></div><p style=\"margin:0 0 12px\">Your bus will leave the Park Avenue Coach Terminal in New York City at 5:10 A.M. Please have your ticket ready to present to the driver when you arrive. Passengers are permitted to bring two pieces of luggage on board, one for carry-on and one that can be stored away. No refunds will be provided to passengers who miss their departure. If you would like to cancel your ticket, please call (212) 555-8843.</p></div>",
               "questions": [
                 {
                   "number": 149,
@@ -2339,14 +2335,14 @@ window.PRACTICE_DATA = {
                     "The baggage allowance.",
                     "The time of departure from Chicago."
                   ],
-                  "answer": 3,
+                  "answer": 2,
                   "explanation": ""
                 }
               ]
             },
             {
               "id": "part7-151",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Nisa Miskin Inman Pharmaceuticals 92450 Interstate 164 Boise, ID 83714</p><p><strong>August 12</strong></p><p><strong>Dear Ms. Miskin,</strong></p><p>I am a representative from Well Time Benefits, and we would be very interested in meeting with you to discuss what we can offer your firm. At Well Time Benefits, we understand your role as a company&#x27;s benefits manager and can offer plans that make your job easier, as well as suit the needs of your company. That&#x27;s why our employee benefits packages rate number one with many businesses and organizations.</p><p>Well Time Benefits offers a variety of packages covering every type of insurance need, such as medical, mental health, dental, life, and more. Popular packages include &quot;Health Plus&quot; and the comprehensive &quot;Choice Care&quot;. You can customize either of these to suit your organization&#x27;s needs. Disability and parental leave benefits are inclusive with the Choice Care package.</p><p>I will contact your office within the next two weeks to find out if you&#x27;d like to set up an appointment. If you would like to speak with me sooner, please call 555-4433.</p><p><strong>Sincerely,</strong></p><p>Lucas Moreland Well Time Benefits Client Services</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:3px solid #888;font-family:Georgia,serif;\"><p style=\"margin:0 0 12px\">Nisa Miskin<br>Inman Pharmaceuticals<br>92450 Interstate 164<br>Boise, ID 83714</p><p style=\"margin:0 0 12px\">August 12</p><p style=\"margin:0 0 12px\">Dear Ms. Miskin,</p><p style=\"margin:0 0 12px\">I am a representative from Well Time Benefits, and we would be very interested in meeting with you to discuss what we can offer your firm. At Well Time Benefits, we understand your role as a company&#x27;s benefits manager and can offer plans that make your job easier, as well as suit the needs of your company. That&#x27;s why our employee benefits packages rate number one with many businesses and organizations.</p><p style=\"margin:0 0 12px\">Well Time Benefits offers a variety of packages covering every type of insurance need, such as medical, mental health, dental, life, and more. Popular packages include &quot;Health Plus&quot; and the comprehensive &quot;Choice Care&quot;. You can customize either of these to suit your organization&#x27;s needs. Disability and parental leave benefits are inclusive with the Choice Care package.</p><p style=\"margin:0 0 12px\">I will contact your office within the next two weeks to find out if you&#x27;d like to set up an appointment. If you would like to speak with me sooner, please call 555-4433.</p><p style=\"margin:0 0 12px\">Sincerely,</p><p style=\"margin:0 0 12px\">Lucas Moreland<br>Well Time Benefits Client Services</p></div>",
               "questions": [
                 {
                   "number": 151,
@@ -2376,7 +2372,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-153",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Sonya Meadows — 1:45 P.M. Brian, sorry to bother you, but I need to ask a favor. I have to deliver the final rental contract for an office space, but my last appointment ran long. I don&#x27;t think I can make it there on time.</p><p>Brian Hull — 1:46 P.M. I can probably deliver it for you. Send me the details.</p><p>Sonya Meadows — 1:48 P.M. Thanks! The client is Coventry Financial, and they&#x27;re renting a space at State Tower on Market Street, [Suite] 1804.</p><p>Brian Hull — 1:49 P.M. OK. What time is the appointment?</p><p>Sonya Meadows — 1:49 P.M. 2:40. You should be able to make it if you leave in the next 10–15 minutes.</p><p>Brian Hull — 1:50 P.M. It&#x27;ll take a cab so I get there faster. It&#x27;d take me twice as long if I had to look for parking in that area. What about the contract?</p><p>Sonya Meadows — 1:51 P.M. It should be sitting on my desk. I asked our receptionist to make copies of it earlier and leave it in my office.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;background:#ccc;border-radius:26px;max-width:480px;margin:0 auto 24px;\"><div style=\"width:65px;height:8px;background:#777;border-radius:8px;margin:0 auto 18px\"></div><div style=\"background:white;padding:10px;border:1px solid #777\"><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-left:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Sonya Meadows</b><small>1:45 P.M.</small></div>Brian, sorry to bother you, but I need to ask a favor. I have to deliver the final rental contract for an office space, but my last appointment ran long. I don&#x27;t think I can make it there on time.</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-right:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Brian Hull</b><small>1:46 P.M.</small></div>I can probably deliver it for you. Send me the details.</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-left:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Sonya Meadows</b><small>1:48 P.M.</small></div>Thanks! The client is Coventry Financial, and they&#x27;re renting a space at State Tower on Market Street, It&#x27;s Unit 1804.</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-right:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Brian Hull</b><small>1:49 P.M.</small></div>OK. What time is the appointment?</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-left:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Sonya Meadows</b><small>1:49 P.M.</small></div>2:40. You should be able to make it if you leave in the next 10–15 minutes.</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-right:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Brian Hull</b><small>1:50 P.M.</small></div>I&#x27;ll take a cab so I get there faster. It&#x27;d take me twice as long if I had to look for parking in that area. What about the contract?</div><div style=\"border:1.5px solid #777;border-radius:14px;padding:10px;margin:10px 0;margin-left:12px;\"><div style=\"display:flex;justify-content:space-between;gap:8px\"><b>Sonya Meadows</b><small>1:51 P.M.</small></div>It should be sitting on my desk. I asked our receptionist to make copies of it earlier and leave it in my office.</div></div><div style=\"width:45px;height:18px;background:#888;border-radius:8px;margin:14px auto 0\"></div></div>",
               "questions": [
                 {
                   "number": 153,
@@ -2406,7 +2402,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-155",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><div style=\"border-bottom:1px solid #aaa;padding-bottom:8px\">TO: Steven Joyce &lt;sjoyce@fastmail.com&gt;<br>FROM: Fast Track Records &lt;information@fasttrackrecords.com&gt;<br>DATE: May 20<br>SUBJECT: Information</div><p><strong>Dear Mr. Joyce,</strong></p><p>Every year on the third Saturday of May, we celebrate Record Store Day as a way to honor the independent spirit of record stores. That means Fast Track Records will once again be partnering with all the other major stores in the city for a day of music celebration. As you are a member of our Music Fans Club, we are forwarding you some of the planned highlights of the day:</p><p>11 A.M.–12 P.M. John Katz, Sarah Feinstein, Ernest Yates, and other local music critics will be reading selections from their work at Gold Sounds Records.</p><p>12 P.M.–5 P.M. Marshalltown Records will be offering a special discount on all jazz and blues records. Stop by their store and receive up to 50% off on your favorite albums.</p><p>1 P.M.–5 P.M. Duke Records will stage a raffle for a variety of merchandise, including vinyl cases, T-shirts, and other memorabilia.</p><p>2:30 P.M.–3:30 P.M. Local rock band The Chimney Sweeps will be performing an in-store concert at Desert Island Records.</p><p>4 P.M.–5 P.M. Gold Sounds Records will be holding a music-themed trivia competition. Winners will receive special prizes including autographed CDs and posters.</p><p>5 P.M. A small after-party will be held at Marshalltown Records.</p><p>If you have questions about the events and activities, call Fast Track Records at 555-3009 or send a reply to this e-mail. A detailed schedule with further festivities can be found at www.fasttrackrecords.com/recordstoreday.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"background:#e6e6e6;border-bottom:1px solid #999;padding:12px;margin:-20px -20px 16px\">TO: Steven Joyce &lt;sjoyce@fastmail.com&gt;<br/>FROM: Fast Track Records &lt;information@fasttrackrecords.com&gt;<br/>DATE: May 20<br/>SUBJECT: Information</div><p style=\"margin:0 0 12px\">Dear Mr. Joyce,</p><p style=\"margin:0 0 12px\">Every year on the third Saturday of May, we celebrate Record Store Day as a way to honor the independent spirit of record stores. That means Fast Track Records will once again be partnering with all the other major stores in the city for a day of music celebration. As you are a member of our Music Fans Club, we are forwarding you some of the planned highlights of the day:</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">11 A.M.–12 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">John Kher, Sarah Feinstein, Ernest Yates, and other local music critics will be reading selections from their work at Gold Sounds Records.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">12 P.M.–5 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Marshalltown Records will be offering a special discount on all jazz and blues records. Stop by their store and receive up to 50% off on your favorite albums.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">1 P.M.–5 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Duke Records will stage a raffle for a variety of merchandise, including vinyl cases, T-shirts, and other memorabilia.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">2:30 P.M.–3:30 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Local rock band The Chimney Sweeps will be performing an in-store concert at Desert Island Records.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">4 P.M.–5 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Gold Sounds Records will be holding a music-themed trivia competition. Winners will receive special prizes including autographed CDs and posters.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">5 P.M.</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">A small after-party will be held at Marshalltown Records.</td></tr></table></div><p style=\"margin:0 0 12px\">If you have questions about the events and activities, call Fast Track Records at 555-3009 or send a reply to this e-mail. A detailed schedule with further festivities can be found at www.fasttrackrecords.com/recordstoreday.</p></div>",
               "questions": [
                 {
                   "number": 155,
@@ -2448,7 +2444,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-158",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Eagle Canyon City Park Over the past month, there has been a sharp increase in reported sightings of raccoons in the open spaces of the park. The park rangers suspect the creatures are attracted by food scraps that are left—whether on purpose or accidentally—by visitors to the park. --[1]-- . The city’s public health department does not want to encourage the raccoons to leave the wooded areas of the park, as they can be carriers of disease and pose a risk to visitors and their pets. --[2]--. With that in mind: - Please do not leave any garbage in the park—either take it with you when you leave, or place it in the closed garbage bins that are provided throughout the park. - If you see raccoons, do not approach them or give them food, as they are wild animals with sharp claws and can be dangerous when they feel frightened. --[3 -- . Along with this, we will be holding volunteer park cleanups on the last Saturday of each month. Our next one is scheduled for June 27. Anyone interested in taking part should report to the park visitor center to register. --[4]-- . All participants will be provided with protective gloves and vests, water, and a light lunch.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:9px solid #ccc;border-radius:18px;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Eagle Canyon City Park</h3><p style=\"margin:0 0 12px\">Over the past month, there has been a sharp increase in reported sightings of raccoons in the open spaces of the park. The park rangers suspect the creatures are attracted by food scraps that are left—whether on purpose or accidentally—by visitors to the park. — [1] —. The city’s public health department does not want to encourage the raccoons to leave the wooded areas of the park, as they can be carriers of disease and pose a risk to visitors and their pets. — [2] —. With that in mind:</p><ul><li>Please do not leave any garbage in the park—either take it with you when you leave, or place it in the closed garbage bins that are provided throughout the park.</li><li>If you see raccoons, do not approach them or give them food, as they are wild animals with sharp claws and can be dangerous when they feel frightened.</li></ul><p style=\"margin:0 0 12px\">— [3] —. Along with this, we will be holding volunteer park cleanups on the last Saturday of each month. Our next one is scheduled for June 27. Anyone interested in taking part should report to the park visitor center to register. — [4] —. All participants will be provided with protective gloves and vests, water, and a light lunch.</p></div>",
               "questions": [
                 {
                   "number": 158,
@@ -2502,7 +2498,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-162",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Michelle Hanson (11:40) Can I get an update from everyone on the promotion project for N-Genz Auto? Our next presentation&#x27;s been moved up to Tuesday, August 10. Barry Carr (11:42) The script changes for the TV commercial will be done this afternoon. I&#x27;m just waiting for production to give me permission to proceed. Dustin Rodriguez (11:45) Barry, our first choice for the lead actor backed out, so I&#x27;m waiting to hear back from the talent agency about a replacement. But still, we can proceed with our shoot on July 18 at Snappy Studios. Michelle Hanson (11:47) Thank you both. What about the online campaign? My contact at N-Genz Auto is eager to see what&#x27;s been done. Willa Hopkins (11:50) Well, I&#x27;m in the final stages of developing the Web site. I need about a week more to do the finishing touches, but I&#x27;m quite confident we&#x27;ll be done in time. Dustin Rodriguez (11:54) Good news. I called the agency and was told that my second choice for a performer can do the job. Barry Carr (11:55) Great, Dustin. I&#x27;ll send you a copy of the finished script tonight. By the way, I can&#x27;t make it to the 18th as I need to be at a client meeting, so I&#x27;ll send Brianna Johns in my place. Dustin Rodriguez (11:57) No problem, Barry. I&#x27;ll get in touch with her shortly to make further arrangements. Michelle Hanson (11:58) It looks like we are on the right track. Dustin, keep me posted on your schedule. Willa, could you send me a link to the site so I can see the progress so far? Dustin Rodriguez (11:59) Understood. I&#x27;ll send you the most current schedule I have right now. Willa Hopkins (11:59) OK, Michelle. I can send you the link now, just bear in mind there are some issues to work on.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"height:16px;background:#aaa;margin:-20px -20px 12px\"></div><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Michelle Hanson</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:40]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Can I get an update from everyone on the promotion project for N-Genz Auto? Our next presentation&#x27;s been moved up to Tuesday, August 10.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Barry Carr</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:42]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">The script changes for the TV commercial will be done this afternoon. I&#x27;m just waiting for production to give me permission to proceed.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Dustin Rodriguez</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:45]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Barry, our first choice for the lead actor backed out, so I&#x27;m waiting to hear back from the talent agency about a replacement. But still, we can proceed with our shoot on July 18 at Snappy Studios.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Michelle Hanson</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:47]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Thank you both. What about the online campaign? My contact at N-Genz Auto is eager to see what&#x27;s been done.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Willa Hopkins</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:50]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Well, I&#x27;m in the final stages of developing the Web site. I need about a week more to do the finishing touches, but I&#x27;m quite confident we&#x27;ll be done in time.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Dustin Rodriguez</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:54]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Good news. I called the agency and was told that my second choice for a performer can do the job.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Barry Carr</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:55]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Great, Dustin. I&#x27;ll send you a copy of the finished script tonight. By the way, I can&#x27;t make it to the 18th as I need to be at a client meeting, so I&#x27;ll send Brianna Johns in my place.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Dustin Rodriguez</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:57]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">No problem, Barry. I&#x27;ll get in touch with her shortly to make further arrangements.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Michelle Hanson</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:58]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">It looks like we are on the right track. Dustin, keep me posted on your schedule. Willa, could you send me a link to the site so I can see the progress so far?</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Dustin Rodriguez</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:59]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Understood. I&#x27;ll send you the most current schedule I have right now.</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Willa Hopkins</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">[11:59]</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">OK, Michelle. I can send you the link now, just bear in mind there are some issues to work on.</td></tr></table></div><div style=\"border:1px solid #aaa;margin-top:12px;padding:4px;text-align:right\">Send</div></div>",
               "questions": [
                 {
                   "number": 162,
@@ -2556,7 +2552,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-166",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Hanlan&#x27;s Coffee Company — Ethical Purchasing Policy At Hanlan&#x27;s, we know that our customers like to drink only the finest coffee from around the world. We also recognize that they want to be sure that the people who grow that coffee are treated fairly. Many coffee producers provide their employees with poor working conditions and low pay, which practices that Hanlan&#x27;s does not support. [1] ——— Coffee companies that buy their stock on the open market never know exactly where it comes from, but at Hanlan&#x27;s, we take a different approach. We have exclusive contracts with farms in Guatemala, Ethiopia, and Vietnam. [2] ——— Because of this, we know exactly who is producing our coffee and the conditions in which it is being grown. We appreciate all the hard work of our farmers and ensure that they have acceptable working conditions and wages. But our commitment doesn&#x27;t end there. [3] ——— Hanlan&#x27;s pays them an additional 10 percent above current market prices as our way of saying &quot;thanks.&quot; Furthermore, to give even more back to these communities, we have started the Hanlan&#x27;s Development Foundation. Each year through this organization, we put five percent of our total corporate profits into building schools, water pumps and purification plants, and health care facilities in the towns and villages near where our coffee is grown. The main goal is to make certain that all our workers&#x27; children are safe, healthy, and have the chance to go to school and receive a full education. [4] ——— Find out more about Hanlan&#x27;s development projects, our coffee producers, and what you can do to support our cause at www.hanlancoffee.com/foundation.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:3px solid #aaa;border-radius:22px;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Hanlan's Coffee Company — Ethical Purchasing Policy</h3><p style=\"margin:0 0 12px\">At Hanlan&#x27;s, we know that our customers like to drink only the finest coffee from around the world. We also recognize that they want to be sure that the people who grow that coffee are treated fairly. Many coffee producers provide their employees with poor working conditions and low pay, which are practices that Hanlan&#x27;s does not support. — [1] —.</p><p style=\"margin:0 0 12px\">Coffee companies that buy their stock on the open market never know exactly where it comes from. But at Hanlan&#x27;s, we take a different approach. We have exclusive contracts with farms in Guatemala, Ethiopia, and Vietnam. — [2] —. Because of this, we know exactly who is producing our coffee and the conditions in which it is being grown. We appreciate all the hard work of our farmers and ensure that they have acceptable working conditions and wages. But our commitment doesn&#x27;t end there. — [3] —. Hanlan&#x27;s pays them an additional 10 percent above current market prices as our way of saying &quot;thanks.&quot;</p><p style=\"margin:0 0 12px\">Furthermore, to give even more back to these communities, we have started the Hanlan&#x27;s Development Foundation. Each year through this organization, we put five percent of our total corporate profits into building schools, water pumps and purification plants, and health care facilities in the towns and villages near where our coffee is grown. The main goal is to make certain that all our workers&#x27; children are safe, healthy, and have the chance to go to school and receive a full education. — [4] —.</p><p style=\"margin:0 0 12px\">Find out more about Hanlan&#x27;s development projects, our coffee producers, and what you can do to support our cause at www.hanlancoffee.com/foundation.</p></div>",
               "questions": [
                 {
                   "number": 166,
@@ -2598,7 +2594,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-169",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Ping Software&#x27;s Head Honored as Tech Woman of the Year By Carmen Marshall Rebecca Curtis, CEO of software company Ping, has been named the most successful woman in the tech world by Gadget Lover magazine. Ms. Curtis, who took over the company five years ago and transformed it into a thriving multi-platform enterprise, is expected to deliver an acceptance speech at the Gadget Lover annual conference on December 2. Ms. Curtis&#x27;s achievements as CEO have been widely celebrated. When she replaced the previous CEO, Mark Spalding, Ping was mainly known for its word processing software. Due to the influx of new competition products, Ping&#x27;s software was not selling as well as it once had. Ms. Curtis quickly reversed that situation by developing a wide range of high-quality software including photo-editing and spreadsheet programs. Now the name &quot;Ping&quot; is notable for its cutting-edge, dependable technology. Over the next several years, Ms. Curtis says Ping will create a membership plan for its frequent users. Those who sign up will be able to download new Ping products at a reduced rate. Ms. Curtis says the company also plans to redevelop its Web site. With all these plans ahead, Ping is expected to grow even more. Most experts agree that Ms. Curtis has been the primary reason behind the company&#x27;s success.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:0;border-top:9px solid #aaa;border-bottom:9px solid #aaa;font-family:Georgia,serif;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;text-align:center;\">Ping Software&#x27;s Head Honored as Tech Woman of the Year</h3><div style=\"text-align:right;margin-bottom:14px\">By Carmen Marshall</div><p style=\"margin:0 0 12px\">Rebecca Curtis, CEO of software company Ping, has been named the most successful woman in the tech world by Gadget Lover magazine. Ms. Curtis, who took over the company five years ago and transformed it into a thriving multi-platform enterprise, is expected to deliver an acceptance speech at the Gadget Lover annual conference on December 2.</p><p style=\"margin:0 0 12px\">Ms. Curtis&#x27;s achievements as CEO have been widely celebrated. When she replaced the previous CEO, Mark Spalding, Ping was mainly known for its word processing software. Due to the influx of new competition products, Ping&#x27;s software was not selling as well as it once had. Ms. Curtis quickly reversed that situation by developing a wide range of high-quality software including photo-editing and spreadsheet programs. Now the name &quot;Ping&quot; is notable for its cutting-edge, dependable technology.</p><p style=\"margin:0 0 12px\">Over the next several years, Ms. Curtis says Ping will create a membership plan for its frequent users. Those who sign up will be able to download new Ping products at a reduced rate. Ms. Curtis says the company also plans to redevelop its Web site. With all these plans ahead, Ping is expected to grow even more. Most experts agree that Ms. Curtis has been the primary reason behind the company&#x27;s success.</p></div>",
               "questions": [
                 {
                   "number": 169,
@@ -2609,7 +2605,7 @@ window.PRACTICE_DATA = {
                     "It offers free downloads to members.",
                     "It was associated with a particular software type."
                   ],
-                  "answer": 3,
+                  "answer": 1,
                   "explanation": ""
                 },
                 {
@@ -2640,7 +2636,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-172",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p><strong>City Trends Report — Valencia</strong></p><p>Tourism numbers in Valencia have been increasing for three years running as people are beginning to discover this often underrated city on the eastern coast of Spain. At the beginning of the survey period, the city received just under a million visitors a year, but the latest figures show this has jumped to over 1.4 million.</p><p>There are a number of factors that can account for this change. The new Sanchez Museum of Iberian Art and its nearby conference facilities have proven to be a big draw since opening last year. And updates to rail services from Valencia to Madrid and Barcelona have reduced travel time significantly. With a major airport expansion due to be completed before the end of the year, things are expected to get even better for Valencia.</p><p>In addition, the city government&#x27;s launch of an international advertising campaign two years ago has also proved beneficial. The city was marketed by television, print, and social media as a tourism destination. Reaction to the campaign continues to be positive.</p><p>Finally, as well as its attraction to tourists and business visitors, Valencia is increasingly being recognized as an excellent place to live. The consulting group Alpha recently put the city in third place in a report measuring the quality of life in small European cities. They cited its lovely waterfront location, low housing costs, and modern infrastructure as reasons for its high place.</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:9px solid #aaa;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">City Trends Report — Valencia</h3><p style=\"margin:0 0 12px\">Tourism numbers in Valencia have been increasing for three years running as people are beginning to discover this often underrated city on the eastern coast of Spain. At the beginning of the survey period, the city received just under a million visitors a year, but the latest figures show this has jumped to over 1.4 million.</p><p style=\"margin:0 0 12px\">There are a number of factors that can account for this change. The new Sanchez Museum of Iberian Art and its nearby conference facilities have proven to be a big draw since opening last year. And updates to rail services from Valencia to Madrid and Barcelona have reduced travel time significantly. With a major airport expansion due to be completed before the end of the year, things are expected to get even better for Valencia.</p><p style=\"margin:0 0 12px\">In addition, the city government&#x27;s launch of an international advertising campaign two years ago has also proved beneficial. The city was marketed by television, print, and social media as a tourism destination. Reaction to the campaign continues to be positive.</p><p style=\"margin:0 0 12px\">Finally, as well as its attraction to tourists and business visitors, Valencia is increasingly being recognized as an excellent place to live. The consultancy Apollo and Company recently put the city in third place in a report measuring the quality of life in small European cities. They cited its lovely waterfront location, low housing costs, and modern infrastructure as reasons for its high place.</p></div>",
               "questions": [
                 {
                   "number": 172,
@@ -2694,7 +2690,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-176",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p>Maxfield Financial Group May 10 Bethany Aldridge 18 Juniper Road Westport, CT 06880</p><p>Dear Ms. Aldridge, This letter is in response to your request to sign up for paperless statements. Your statements will now be sent via e-mail on the 25th of each month. All such statements will also be accessible from your online account, and you will be able to print them at your convenience. They will contain all of the same information that is included in your paper statements. In order to protect your account details, please ensure that the device you use to download and save your paperless statements is secure. If you would like a paper statement mailed to your primary address in addition to the paperless one, log on to your account and check the &quot;Mail my Statement&quot; box under &quot;Delivery Preferences.&quot; Keep in mind that Maxfield Financial Group does charge an annual fee of $42 to clients who choose to receive paper statements. If you would like to stop receiving paperless statements and revert back to mailed paper statements only, return to your account and uncheck &quot;E-mail my Statement.&quot;</p><p>Best regards, Customer Service Maxfield Financial Group</p><div style=\"border-bottom:1px solid #aaa;padding-bottom:8px\">To: Bethany Aldridge &lt;bethanyal23@totalmail.net&gt;<br>From: Customer Service &lt;cs@maxfieldfm.com&gt;<br>Date: May 25<br>Subject: Your May Statement<br>Attachment: May_Statement</div><p>Dear Ms. Aldridge, Please find your Maxfield Financial Group electronic account statement for the month of May attached. As this is the first electronic statement that has been sent to you, please review it carefully and contact our service center if you have any questions or concerns. We have received your payment, and your copy will arrive via mail within the next five to seven days. To ensure that you receive monthly statement notifications, make sure to keep a current e- mail and postal address on file with us. If you are planning to change them, simply update them in the &quot;Personal Information&quot; section of our Web site. If you use a work e-mail address, keep in mind that some companies may block the receipt of employees&#x27; personal e- mail. Sincerely, Customer Service Maxfield Financial Group</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;border:6px double #999;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;text-align:center;\">Maxfield Financial Group</h3><div style=\"text-align:right\">May 10</div><p style=\"margin:0 0 12px\">Bethany Aldridge<br>18 Juniper Road<br>Westport, CT 06880</p><p style=\"margin:0 0 12px\">Dear Ms. Aldridge,</p><p style=\"margin:0 0 12px\">This letter is in response to your request to sign up for paperless statements. Your statements will now be sent via e-mail on the 25th of each month. All such statements will also be accessible from your online account, and you will be able to print them at your convenience. They will contain all of the same information that is included in your paper statements. In order to protect your account details, please ensure that the device you use to download and save your paperless statements is secure.</p><p style=\"margin:0 0 12px\">If you would like a paper statement mailed to your primary address in addition to the paperless one, log on to your account and check the &quot;Mail my Statement&quot; box under &quot;Delivery Preferences.&quot; Keep in mind that Maxfield Financial Group does charge an annual fee of $24 to clients who choose to receive paper statements. If you would like to stop receiving paperless statements and revert back to mailed paper statements only, return to your account and uncheck &quot;E-mail my Statement.&quot;</p><p style=\"margin:0 0 12px\">Best regards,<br>Customer Service<br>Maxfield Financial Group</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"background:#e6e6e6;border-bottom:1px solid #999;padding:12px;margin:-20px -20px 16px\">To: Bethany Aldridge &lt;bethanyal22@totalmail.net&gt;<br/>From: Customer Service &lt;cs@maxfieldfin.com&gt;<br/>Date: May 25<br/>Subject: Your May Statement<br/>Attachment: May_Statement</div><p style=\"margin:0 0 12px\">Dear Ms. Aldridge,</p><p style=\"margin:0 0 12px\">Please find your Maxfield Financial Group electronic account statement for the month of May attached. As this is the first electronic statement that has been sent to you, please review it carefully and contact our service center if you have any questions or concerns. We have received your payment, and your copy will arrive via mail within the next five to seven days.</p><p style=\"margin:0 0 12px\">To ensure that you receive monthly statement notifications, make sure to keep a current e-mail and postal address on file with us. If you are planning to change them, simply update them in the &quot;Personal Information&quot; section of our Web site. If you use a work e-mail address, keep in mind that some companies may block the receipt of employees&#x27; personal e-mail.</p><p style=\"margin:0 0 12px\">Sincerely, Customer Service Maxfield Financial Group</p></div>",
               "questions": [
                 {
                   "number": 176,
@@ -2760,7 +2756,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-181",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p><strong>Announcement for Woodlands Business Owners</strong></p><p>The Woodlands Merchants Association is planning to host Thursday evening concerts on the Center Square lawn from May 28 through July 2, from 6 P.M. until 9 P.M. We have held the concerts over the past few years and have had good turnout every time. However, these events do entail a significant expense for the association, so we must pay our performers. As a result, we are offering local businesses the opportunity to sponsor a concert. This will help the association to control costs while promoting your shops to the public.</p><p>A sponsorship includes a banner with your business name on it that will be attached to the performance stage. You have the option of setting up a promotional booth on the lawn and are allowed to hand out flyers or give away coupons and products samples. Those sponsoring a concert for $500 or more will also have their business&#x27;s name, logo, and contact information printed with event advertisements in The Woodlands Times newspaper.</p><p>The Woodlands Merchants Association aims to bring together the business community and local residents, and the sponsored concerts will be an enjoyable way to achieve that goal. If you would like to participate, contact the event coordinator, Dan Perry, at DanPerry@woodlandsmerchantassn.com to finalize sponsorship arrangements.</p><p><strong>Woodlands Merchants Association Summer Concert Schedule</strong></p><p>Below is the concert schedule. Sponsorship rates were determined by the cost of the performer or band. Each sponsorship package includes a banner and one promotional booth if desired. Co-sponsorship by two companies is also permissible. Any distributed items are not part of the listed cost and must be paid for by the sponsor. Sponsors must be current members of the Woodlands Merchants Association.</p><p><strong>Date      Performer or Band Style of Music        Sponsorship Cost</strong></p><p><strong>May 28 Pearson Trio            Jazz               $450</strong></p><p><strong>June 4    Amy Evans            Children&#x27;s Folk    $150</strong></p><p><strong>June 11 Throwback              1950&#x27;s Pop         $500</strong></p><p><strong>June 18 University Chorus* Broadway Tunes $550</strong></p><p><strong>June 25 Treble Trouble         Dance and Pop      $650</strong></p><p><strong>July 2    Joe Thomas*          Blues              $150</strong></p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;font-family:Georgia,serif;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Announcement for Woodlands Business Owners:</h3><p style=\"margin:0 0 12px\">The Woodlands Merchants Association is planning to host Thursday evening concerts on the Center Square lawn from May 28 through July 2, from 6 P.M. until 9 P.M. We have held the concerts over the past few years and have had good turnout every time. However, these events do entail a significant expense for the association, as we must pay our performers. As a result, we are offering local businesses the opportunity to sponsor a concert. This will help the association to control costs while promoting your stores or shops to the public.</p><p style=\"margin:0 0 12px\">A sponsorship includes a banner with your business name on it that will be attached to the performance stage. You have the option of setting up a promotional booth on the lawn and are allowed to hand out flyers or give away coupons and product samples. Those sponsoring a concert for $500 or more will also have their business&#x27;s name, logo, and contact information printed with event advertisements in The Woodlands Times newspaper.</p><p style=\"margin:0 0 12px\">The Woodlands Merchants Association aims to bring together the business community and local residents, and the sponsored concerts will be an enjoyable way to achieve that goal. If you would like to participate, contact the event coordinator, Dan Perry, at DanPerry@woodlandsmerchantassn.com to finalize sponsorship arrangements.</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Woodlands Merchants Association Summer Concert Schedule</h3><p style=\"margin:0 0 12px\">Below is the concert schedule. Sponsorship rates were determined by the cost of the performer or band. Each sponsorship package includes a banner and one promotional booth if desired. Co-sponsorship by two companies is also permissible. Any distributed items are not part of the listed cost and must be paid for by the sponsor. Sponsors must be current members of the Woodlands Merchants Association.</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Date</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Performer or Band</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Style of Music</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Sponsorship Cost</th></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">May 28</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Pearson Trio</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Jazz</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$450</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">June 4</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Amy Evans</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Children’s Folk</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$150</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">June 11</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Throwback</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">1950’s Pop</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$500</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">June 18</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">University Chorus*</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Broadway Tunes</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$550</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">June 25</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Treble Trouble</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Dance and Pop</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$550</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">July 2</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Joe Thomas*</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Blues</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">$150</td></tr></table></div><p style=\"margin:0 0 12px\">*Contract not yet signed. Performers subject to change.</p></div>",
               "questions": [
                 {
                   "number": 181,
@@ -2826,7 +2822,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-186",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><p><strong>Gunton City Council to Consider Blandfolk Superstore Proposal</strong></p><p>At a Gunton City Council meeting on May 2, members listened to a presentation from representatives of Blandfolk Superstore about building a branch locally. The retail giant proposed erecting an outlet measuring 9,500 square meters just within city limits on Medford Avenue. However, the chosen land has not yet been authorized for commercial establishments, so Blandfolk has requested that the property be rezoned. Gunton mayor Claire O&#x27;Rourke told representatives that the council would discuss the proposition this month and address it at their next meeting in June. A spokesperson for Blandfolk said the corporation hopes the proposal will pass, emphasizing that the development would provide employment for up to 190 local residents.</p><p><strong>Gunton Herald</strong></p><p><strong>www.guntonherald.com</strong></p><p><strong>Readers&#x27; Comments</strong></p><p><strong>Ronald Primo posted on May 7:</strong></p><p>I am writing in regard to an article printed in your newspaper&#x27;s May 3 edition about the construction proposal from Blandfolk Superstore. As a long-time business owner in Gunton, I am concerned. I manage Balas Boutique, a clothing store in the downtown area, and many of my friends and business acquaintances also operate private shops in the city. Large corporate retailers have forced many smaller stores out of business in other locations where they have opened, even when such establishments have been situated on the outskirts of towns. I&#x27;m not sure most businesses like mine will be able to compete without significant dropping prices and, by extension, the quality of our goods. For now, Gunton is a very vibrant and diverse city, and I hope the mayor and council members will reject the proposal in order to keep it that way.</p><div style=\"border-bottom:1px solid #aaa;padding-bottom:8px\">TO: Ronald Pinero &lt;rpinero@dailymail.com&gt;<br>FROM: Adeline Morris &lt;amorris@guntoncoc.org&gt;<br>SUBJECT: Request from Gunton COC<br>DATE: May 8</div><p><strong>Dear Mr. Pinero,</strong></p><p>I came across your comments on the Gunton Herald Web site. Your concern is something the board of the Gunton Chamber of Commerce has been discussing, and we agree that something must be done to protect stores in the downtown area, like yours. On June 3, the city council will be holding a public meeting that some of us will be attending. It would be helpful if you joined us at the event. You could give a short talk describing the concerns you mentioned in your comments. You are welcome to use visual aids, bring supporting documents, and invite others who share our concerns. Please let me know if you would like to participate.</p><p><strong>Sincerely,</strong></p><p>Adeline Morris Secretary, Gunton Chamber of Commerce</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;font-family:Georgia,serif;max-width:460px;margin:0 auto 24px;border:4px double #aaa;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Gunton City Council to Consider Blandfolk Superstore Proposal</h3><p style=\"margin:0 0 12px\">At a Gunton City Council meeting on May 2, members listened to a presentation from representatives of Blandfolk Superstore about building a branch locally. The retail giant proposed erecting an outlet measuring 9,500 square meters just within city limits on Medford Avenue. However, the chosen land has not yet been authorized for commercial establishments, so Blandfolk has requested that the property be rezoned. Gunton mayor Claire O&#x27;Rourke told representatives that the council would discuss the proposition this month and address it at their next meeting in June. A spokesperson for Blandfolk said the corporation hopes the proposal will pass, emphasizing that the development would provide employment for up to 190 local residents.</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"height:14px;background:#aaa;margin:-20px -20px 16px\"></div><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Gunton Herald</h3><p style=\"margin:0 0 12px\">www.guntonherald.com</p><div style=\"border-block:1px solid #aaa;font-size:.85em\">Home | News | Sports | Business | Entertainment | Lifestyle | <b>Opinion</b> | Contact Us</div><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Readers’ Comments</h3><p style=\"margin:0 0 12px\"><i>Ronald Pinero posted on May 7:</i></p><p style=\"margin:0 0 12px\">Ronald Primo posted on May 7:</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"background:#e6e6e6;border-bottom:1px solid #999;padding:12px;margin:-20px -20px 16px\">TO: Ronald Pinero &lt;rpinero@dailymail.com&gt;<br/>FROM: Adeline Morris &lt;amorris@guntoncoc.org&gt;<br/>SUBJECT: Request from Gunton COC<br/>DATE: May 8</div><p style=\"margin:0 0 12px\">I am writing in regard to an article printed in your newspaper&#x27;s May 3 edition about the construction proposal from Blandfolk Superstore. As a long-time business owner in Gunton, I am concerned. I manage Balas Boutique, a clothing store in the downtown area, and many of my friends and business acquaintances also operate private shops in the city. Large corporate retailers have forced many smaller stores out of business in other locations where they have opened, even when such establishments have been situated on the outskirts of towns. I&#x27;m not sure most businesses like mine will be able to compete without significant dropping prices and, by extension, the quality of our goods. For now, Gunton is a very vibrant and diverse city, and I hope the mayor and council members will reject the proposal in order to keep it that way.</p><p style=\"margin:0 0 12px\">Dear Mr. Pinero,</p><p style=\"margin:0 0 12px\">I came across your comments on the Gunton Herald Web site. Your concern is something the board of the Gunton Chamber of Commerce has been discussing, and we agree that something must be done to protect stores in the downtown area, like yours. On June 3, the city council will be holding a public meeting that some of us will be attending. It would be helpful if you joined us at the event. You could give a short talk describing the concerns you mentioned in your comments. You are welcome to use visual aids, bring supporting documents, and invite others who share our concerns. Please let me know if you would like to participate.</p><p style=\"margin:0 0 12px\">Sincerely,</p><p style=\"margin:0 0 12px\">Adeline Morris<br>Secretary, Gunton Chamber of Commerce</p></div>",
               "questions": [
                 {
                   "number": 186,
@@ -2892,7 +2888,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-191",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><table style=\"border-collapse:collapse;width:100%\"><tr><td style=\"border:1px solid #999;padding:5px\">Invoice</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">From: Oresund Graphics and Design</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">49 Rozenstraat, Arnhem, Netherlands</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">To: Kaiser Investment Services</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">1 Kornmarkt, Floor 4, Frankfurt, Germany</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Date: October 4</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Services</td><td style=\"border:1px solid #999;padding:5px\">Charges</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Design, Layout, and Photography of Annual Shareholders Report €745</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Design and Layout of Investing with Kaiser Brochure</td><td style=\"border:1px solid #999;padding:5px\">€545</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Design and Layout of Terms and Conditions Booklet</td><td style=\"border:1px solid #999;padding:5px\">€300</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">TOTAL DUE: €2,240</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Payment is due in 15 days. Requests for additional changes will incur a €100 surcharge per</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">document. For rush printing, add €250. Please note that we no longer accept checks. All</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">payments must be made by direct bank transfer or electronically through</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">www.friendpay.com. Thank you for your cooperation.</td></tr></table><p>To: Alexander Svensson &lt;alex.svensson@oresund.nl&gt; From: Christine Kaufmann &lt;ckaufmann@kaiserinvestment.de&gt; Subject: Changes to publications Date: October 7 Dear Mr. Svensson, We received your invoice yesterday along with the proofs. Thank you for your excellent work. I showed the final drafts to our managing director and, overall, he was pleased. However, he has requested that we change the photograph used on the front cover. He thinks it failed to convey the mood we were going for. We have commissioned a photographer to take a new picture, and I will send it to you by Friday. Unfortunately, we cannot move our original due date as the brochures have to be printed in time for a campaign launch event we have planned for November. If our request presents a problem, please let me know right away. You can reach me by phone at 555-3209, extension 42. Otherwise, I will wait to receive your revised invoice. Thank you! Christine Kaufmann Publications Manager Kaiser Investment Service Year-end Message from our CEO As we come to the end of another year, I want to take this opportunity to thank everyone for their commitment and hard work. Kaiser Investment Services has outperformed analysts&#x27; expectations and generated substantial profits for its clients and shareholders. Not only that, but we also continue to top customer satisfaction surveys of financial service companies in Germany. As we reflect on these successes, let us continue to look forward with optimism. In this December issue of the newsletter, learn more about our ongoing expansion into North America and see photos from last month&#x27;s launch of our marketing campaign in the United States, which was well attended by several potential clients. Other than that, I will see you all at our annual holiday party! Sincerely, Matthias Furst</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font-size:1.2em\">Invoice</b><span>Date: October 4</span></div><p style=\"margin:0 0 12px\">From: Oresund Graphics and Design<br>　49 Rozenstraat, Arnhem, Netherlands<br>To: Kaiser Investment Services<br>　1 Kornmarkt, Floor 4, Frankfurt, Germany</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Services</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">Charges</th></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Design, Layout, and Photography of Annual Shareholders Report</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">€745</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Design and Layout of <i>Investing with Kaiser</i> Brochure</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">€545</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Design and Layout of Terms and Conditions Booklet</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">€300</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\"><b>TOTAL DUE</b></td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\"><b>€2,240</b></td></tr></table></div><p style=\"margin:0 0 12px\">Payment is due in 15 days. Requests for additional changes will incur a €100 surcharge per document. For rush printing, add €250. Please note that we no longer accept checks. All payments must be made by direct bank transfer or electronically through www.friendpay.com. Thank you for your cooperation.</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"background:#e6e6e6;border-bottom:1px solid #999;padding:12px;margin:-20px -20px 16px\">To: Alexander Svensson &lt;alex.svensson@oresund.nl&gt;<br>From: Christine Kaufmann &lt;ckaufmann@kaiserinvestment.de&gt;<br>Subject: Changes to publications<br>Date: October 7</div><p style=\"margin:0 0 12px\">Dear Mr. Svensson,</p><p style=\"margin:0 0 12px\">We received your invoice yesterday along with the proofs. Thank you for your excellent work. I showed the final drafts to our managing director and, overall, he was pleased. However, he has requested that we change the photograph used on the front cover. He thinks it failed to convey the mood we were going for. We have commissioned a photographer to take a new picture, and I will send it to you by Friday. Unfortunately, we cannot move our original due date as the brochures have to be shipped in time for a campaign launch event we have planned for November.</p><p style=\"margin:0 0 12px\">If our request presents a problem, please let me know right away. You can reach me by phone at 555-2309, extension #42. Otherwise, I will wait to receive your revised invoice. Thank you!</p><p style=\"margin:0 0 12px\">Christine Kaufmann<br>Publications Manager<br>Kaiser Investment Service</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"text-align:right;font-style:italic\">Kaiser Investment Services Company Newsletter</div><h3 style=\"font-size:1.08em;margin:0 0 14px;\">Year-end Message from our CEO</h3><p style=\"margin:0 0 12px\">As we come to the end of another year, I want to take this opportunity to thank everyone for their commitment and hard work. Kaiser Investment Services has outperformed analysts&#x27; expectations and generated substantial profits for its clients and shareholders. Not only that, but we also continue to top customer satisfaction surveys of financial services companies in Germany. As we reflect on these successes, let us continue to look forward with optimism. In this December issue of the newsletter, learn more about our ongoing expansion into North America and see photos from last month&#x27;s launch of our marketing campaign in the United States, which was well attended by several potential clients. Other than that, I will see you all at our annual holiday party!</p><p style=\"margin:0 0 12px\">Sincerely,<br>Matthias Furst</p></div>",
               "questions": [
                 {
                   "number": 191,
@@ -2958,7 +2954,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-196",
-              "passageHtml": "<div class=\"source-doc\" style=\"border:1px solid #999;padding:14px;line-height:1.55\"><div style=\"border-bottom:1px solid #aaa;padding-bottom:8px\">TO: El Paso Center for the Digital Arts &lt;questions@elpasodigital.com&gt;<br>FROM: Raymond Hardy &lt;rayhardy@goodmail.com&gt;<br>SUBJECT: Classes<br>DATE: April 30</div><p>To Whom It May Concern: My name is Raymond Hardy, and I&#x27;m the president of an amateur photography club here in El Paso. We heard that your center will be teaching some classes on photography this summer. I also understand you offer a special rate for groups. If so, we are interested in registering. Four of us want to take landscape photography at beginners&#x27; level. Another three of our members want to take a more advanced class and would like to know whether you offer any. Could you send me some more information? Please include details about where these classes are going to take place and how much they&#x27;ll cost, and I will pass the information on.</p><p>Best regards, Raymond Hardy President Homestead Photo Club</p><p><strong>El Paso Center for the Digital Arts: Upcoming One-Day Classes May 7–12</strong></p><table style=\"border-collapse:collapse;width:100%\"><tr><td style=\"border:1px solid #999;padding:5px\">Date</td><td style=\"border:1px solid #999;padding:5px\">Class</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">May 8 (Mon)</td><td style=\"border:1px solid #999;padding:5px\">7:30 P.M. Professional Photography Software | Instructor: Lindsay Arias |</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Cost: $50</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">May 9 (Tues)</td><td style=\"border:1px solid #999;padding:5px\">8:00 P.M. Marketing your Photos | Instructor: Carrie Felix | Cost: $48</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">May 10</td><td style=\"border:1px solid #999;padding:5px\">8:00 P.M. Photographing With Natural Light | Instructor: Ben Greenwood |</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">(Wed)</td><td style=\"border:1px solid #999;padding:5px\">Cost: $52</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">May 11</td><td style=\"border:1px solid #999;padding:5px\">8:30 P.M. Landscape Photography | Instructor: Sue Adler | Cost: $54</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">(Thurs)</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">May 12 (Fri)</td><td style=\"border:1px solid #999;padding:5px\">7:00 P.M. Wedding Photography | Instructor: Finley Kolwalski | Cost: $47</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">* Friday&#x27;s class is for advanced participants only.</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">El Paso Center for the Digital Arts: Class Registration Form</td></tr></table><p><strong>Please fill in the following details:</strong></p><div style=\"border-bottom:1px solid #aaa;padding-bottom:8px\">Name: Raymond Hardy<br>Address: 2094 Firebird Drive, El Paso, TX 79901<br>Phone: 555-3004<br>E-mail: rayhardy@goodmail.com</div><p>Do you have any professional photography experience? ☐ Yes ☑ No</p><table style=\"border-collapse:collapse;width:100%\"><tr><td style=\"border:1px solid #999;padding:5px\">Course</td><td style=\"border:1px solid #999;padding:5px\">Landscape Photography</td></tr><tr><td style=\"border:1px solid #999;padding:5px\">Payment method</td><td style=\"border:1px solid #999;padding:5px\">Cash</td></tr></table><p>The El Paso Center for the Digital Arts is a nonprofit organization focused on advancing people&#x27;s knowledge of film, photography, and graphic design. Please note that the center does not provide any cameras or accessories, and participants must supply their own. Those signing up as a group of three or more pay $30 each except for weekend classes. We will confirm your registration within 24 hours of receiving payment. Tuition fees are nonrefundable and must be paid one week prior to the start of any course. 198. In the form, the phrase &quot;focused on&quot; in paragraph 1, line 1, is closest in</p></div>",
+              "passageHtml": "<div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><div style=\"background:#e6e6e6;border-bottom:1px solid #999;padding:12px;margin:-20px -20px 16px\">TO: El Paso Center for the Digital Arts &lt;questions@elpasodigital.com&gt;<br/>FROM: Raymond Hardy &lt;rayhardy@goodmail.com&gt;<br/>SUBJECT: Classes<br/>DATE: April 30</div><p style=\"margin:0 0 12px\">To Whom It May Concern:</p><p style=\"margin:0 0 12px\">My name is Raymond Hardy, and I&#x27;m the president of an amateur photography club here in El Paso. We heard that your center will be teaching some classes on photography this summer. I also understand you offer a special rate for groups. If so, we are interested in registering. Four of us want to take landscape photography at beginners&#x27; level. Another three of our members want to take a more advanced class and would like to know whether you offer any. Could you send me some more information?</p><p style=\"margin:0 0 12px\">Please include details about where these classes are going to take place and how much they&#x27;ll cost, and I will pass the information on.</p><p style=\"margin:0 0 12px\">Best regards,<br>Raymond Hardy<br>President<br>Homestead Photo Club</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">El Paso Center for the Digital Arts: Upcoming One-Day Classes May 7-12</h3><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">May 8 (Mon)</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">May 9 (Tues)</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">May 10 (Wed)</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">May 11 (Thurs)</th><th style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;background:#eee;\">May 12 (Fri)</th></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">7:30 P.M.<br>Professional Photography Software<br>Instructor: Lindsay Arias<br>Cost: $50</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">8:00 P.M.<br>Marketing your Photos<br>Instructor: Carrie Felix<br>Cost: $48</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">8:00 P.M.<br>Photographing With Natural Light<br>Instructor: Ben Greenwood<br>Cost: $52</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">8:30 P.M.<br>Landscape Photography<br>Instructor: Sue Adler<br>Cost: $54</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">7:00 P.M.<br>Wedding Photography<br>Instructor: Finley Kolwalski<br>Cost: $47</td></tr></table></div><p style=\"margin:0 0 12px\">*Friday’s class is for advanced participants only.</p></div><div style=\"box-sizing:border-box;background:#fff;color:#222;border:1px solid #777;padding:20px;margin:0 0 24px;line-height:1.55;overflow-wrap:anywhere;\"><h3 style=\"font-size:1.08em;margin:0 0 14px;\">El Paso Center for the Digital Arts: Class Registration Form</h3><p style=\"margin:0 0 12px\">Please fill in the following details:</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Name</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Raymond Hardy</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Address</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">2094 Firebird Drive, El Paso, TX 79901</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Phone</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">555-3004</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">E-mail</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">rayhardy@goodmail.com</td></tr></table></div><p style=\"margin:0 0 12px\">Do you have any professional photography experience?　Yes ☐　No ■</p><div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:.92em\"><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Course</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Landscape Photography</td></tr><tr><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Payment method</td><td style=\"border:1px solid #999;padding:7px;vertical-align:top;text-align:left;\">Cash</td></tr></table></div><p style=\"margin:0 0 12px\">The El Paso Center for the Digital Arts is a nonprofitorganization focused on advancing people&#x27;s knowledge of film, photography, and graphic design. Please note that the center does not provide any cameras or accessories, and participants must supply their own. Those signing up as a group of three or more pay $30 each except for weekend classes. We will confirm your registration within 24 hours of receiving payment. Tuition fees are nonrefundable and must be paid one week prior to the start of any course.</p></div>",
               "questions": [
                 {
                   "number": 196,
