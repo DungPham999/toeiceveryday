@@ -21,8 +21,9 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 3,
-              "start": 93.39,
-              "end": 118.9,
+              "start": 60.39,
+              "end": 86.0,
+              
               "script": [
                 "(A) The woman is tying her shoe.",
                 "(B) The woman is putting on some sunglasses.",
@@ -41,8 +42,9 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 0,
-              "start": 125.57,
-              "end": 151.72,
+              "start": 93.39,
+              "end": 118.0,
+              
               "script": [
                 "(A) Some artwork is mounted on a wall.",
                 "(B) A dresser drawer has been left open.",
@@ -61,8 +63,9 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 2,
-              "start": 151.72,
-              "end": 178.64,
+              "start": 125.57,
+              "end": 151.72,
+              
               "script": [
                 "(A) She's getting on a bus.",
                 "(B) She's grasping a door handle.",
@@ -81,8 +84,9 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 1,
-              "start": 178.64,
-              "end": 204.8,
+              "start": 151.72,
+              "end": 178.64,
+              
               "script": [
                 "(A) One of the men is seated underneath a window.",
                 "(B) One of the men is reading in front of a shelf.",
@@ -101,8 +105,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 1,
-              "start": 204.8,
-              "end": 233.84,
+               "start": 178.64,
+              "end": 204.8,
               "script": [
                 "(A) Some people are picking items up off the ground.",
                 "(B) Some umbrellas have been opened.",
@@ -121,8 +125,8 @@ window.PRACTICE_DATA = {
                 "D"
               ],
               "answer": 3,
-              "start": 240.7,
-              "end": 260,
+             "start": 204.8,
+              "end": 233.84,
               "script": [
                 "(A) Some safety cones are being removed from a work site.",
                 "(B) Some helmets have been placed on the ground.",
