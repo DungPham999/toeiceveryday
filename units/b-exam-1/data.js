@@ -158,7 +158,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 267,
-              "end": 287.816508,
+              "end": 286.816508,
               "script": [
                 "When will the office be open after the renovations?",
                 "(A) Tuesday morning.",
@@ -176,7 +176,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 287.816508,
-              "end": 307.866916,
+              "end": 306.866916,
               "script": [
                 "Why didn't we order more watches for the store?",
                 "(A) Because we haven't sold many lately.",
@@ -194,7 +194,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 307.866916,
-              "end": 328.188912,
+              "end": 326.188912,
               "script": [
                 "Which workshop do you want to attend?",
                 "(A) I'd prefer the one on leadership skills.",
@@ -212,7 +212,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 328.188912,
-              "end": 350.14,
+              "end": 348.14,
               "script": [
                 "Who else needs to approve the logo design?",
                 "(A) Every page is numbered.",
@@ -230,7 +230,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 350.14,
-              "end": 370.441497,
+              "end": 368.441497,
               "script": [
                 "Can you please turn up the lights so I can take a photograph?",
                 "(A) This isn't very heavy.",
@@ -248,7 +248,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 370.441497,
-              "end": 390.638141,
+              "end": 388.638141,
               "script": [
                 "Where can I get my passport renewed?",
                 "(A) Two hours long.",
@@ -266,7 +266,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 390.638141,
-              "end": 411.639048,
+              "end": 410.639048,
               "script": [
                 "How are we going to increase our sales?",
                 "(A) He works in the accounting office.",
@@ -284,7 +284,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 411.639048,
-              "end": 431.548209,
+              "end": 430.548209,
               "script": [
                 "Why did you replace the coffee machine in the break room?",
                 "(A) She installed new software.",
@@ -302,7 +302,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 431.548209,
-              "end": 452.366916,
+              "end": 451.366916,
               "script": [
                 "Where is Mr. Kim meeting with the new interns?",
                 "(A) I've conducted several workshops.",
@@ -320,7 +320,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 452.366916,
-              "end": 474.897755,
+              "end": 472.897755,
               "script": [
                 "When will the client sign the contract?",
                 "(A) No, my desk is made from solid wood.",
@@ -338,7 +338,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 474.897755,
-              "end": 493.906871,
+              "end": 492.906871,
               "script": [
                 "Can I order some dessert?",
                 "(A) The kitchen closed an hour ago.",
@@ -356,7 +356,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 493.906871,
-              "end": 515.612993,
+              "end": 513.612993,
               "script": [
                 "Isn't Mr. Romero managing the storeroom inventory?",
                 "(A) No, he's working with a different team.",
@@ -374,7 +374,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 515.612993,
-              "end": 536.808503,
+              "end": 535.808503,
               "script": [
                 "Will the new software be installed tonight or tomorrow?",
                 "(A) Your computer is already fully updated.",
@@ -392,7 +392,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 536.808503,
-              "end": 555.746689,
+              "end": 554.746689,
               "script": [
                 "When do you need me to return the projector?",
                 "(A) At the company headquarters.",
@@ -410,7 +410,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 555.746689,
-              "end": 576.248299,
+              "end": 574.248299,
               "script": [
                 "I don't think we'll need the large conference room.",
                 "(A) Only ten people registered.",
@@ -428,7 +428,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 576.248299,
-              "end": 598.092585,
+              "end": 595.092585,
               "script": [
                 "There's going to be a coffee break, isn't there?",
                 "(A) No, the plastic cups won't break.",
@@ -446,7 +446,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 598.092585,
-              "end": 618.15415,
+              "end": 617.15415,
               "script": [
                 "Has next quarter's budget been approved?",
                 "(A) I saw that film last week.",
@@ -464,7 +464,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 618.15415,
-              "end": 638.550068,
+              "end": 637.550068,
               "script": [
                 "Do you like the new carpet in the lobby?",
                 "(A) The car is parked outside.",
@@ -482,7 +482,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 638.550068,
-              "end": 658.12458,
+              "end": 657.12458,
               "script": [
                 "We should go and get some lunch now.",
                 "(A) It's a new approach.",
@@ -500,7 +500,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 658.12458,
-              "end": 678.964512,
+              "end": 676.964512,
               "script": [
                 "Would you be interested in a magazine subscription?",
                 "(A) Definitely - how much is it?",
@@ -518,7 +518,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "start": 678.964512,
-              "end": 699.671791,
+              "end": 697.671791,
               "script": [
                 "I don't think Mr. Beck will like the new production plan.",
                 "(A) You don't think so?",
@@ -536,7 +536,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 699.671791,
-              "end": 719.841202,
+              "end": 717.841202,
               "script": [
                 "Shouldn't we discuss the advertising campaign now?",
                 "(A) On the radio.",
@@ -554,7 +554,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "start": 719.841202,
-              "end": 742.008095,
+              "end": 739.008095,
               "script": [
                 "Where should I put this box of report binders?",
                 "(A) The delivery truck is late.",
@@ -572,7 +572,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 742.008095,
-              "end": 762.310431,
+              "end": 760.310431,
               "script": [
                 "Have you seen our orientation video for new employees?",
                 "(A) Seven new employees.",
@@ -590,7 +590,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "start": 762.310431,
-              "end": 782.958345,
+              "end": 780.958345,
               "script": [
                 "When are you planning to take a vacation?",
                 "(A) She planned the event herself.",
@@ -613,7 +613,7 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part3-32",
-              "start": 810,
+              "start": 812,
               "end": 883.697,
               "script": [
                 "M-Au: Fernanda, I know we were hoping to have the walls in the office repainted next month. But do you think it'll be too much of a disruption for the employees?",
@@ -795,7 +795,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part3-44",
-              "start": 1113.689,
+              "start": 1119.689,
               "end": 1203.932,
               "script": [
                 "M-Cn: Elson Electric Service. How can I help you?",
@@ -1132,7 +1132,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part3-65",
-              "start": 1699.859,
+              "start": 1704.859,
               "end": 1785.256,
               "script": [
                 "M-Au: Hi. I'd like to have a frame made for a vintage family photograph. I was wondering if you could help me select something that would be appropriate for an old photo.",
@@ -1240,7 +1240,7 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part4-71",
-              "start": 1895,
+              "start": 1890,
               "end": 1971.658,
               "script": [
                 "M-Au: I called this special meeting because I have some great news to share with everyone. As you know, we've been wanting to do some renovation work for the city government. The bidding process was competitive, but I was just told our firm has been awarded a large contract for work on city offices and courtrooms. This is a big deal for us! Our first move will be adding staff and workers in anticipation of these projects. I will be posting job listings on the company Web site later this week."
@@ -1412,7 +1412,7 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part4-83",
-              "start": 2210.314,
+              "start": 2216.314,
               "end": 2300.681,
               "script": [
                 "M-Au: The cross-harbor tunnel building project is scheduled for completion today, and the tunnel will be open for travel this weekend. The tunnel will link Springfield Island to the mainland. This will reduce reliance on the Springfield ferry, which has been the only means of transportation for island residents. This tunnel will also make it possible for more people to attend the yearly island musical festival. Good news for local tourism: the fee for using the tunnel is fifteen dollars. Now that may seem like a steep price - but remember, that's less than taking the ferry."
