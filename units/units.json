@@ -368,6 +368,20 @@
     "description": "Practice Unit kết hợp Listening và Reading.",
     "status": "active"
   },
+       {
+    "id": "b-exam-2",
+    "title": "B-Exam 2",
+    "group": "B",
+    "parts": [
+      1,
+      2,
+      3,4,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
     {
   "id": "b-read-5",
   "title": "B-Read 5",
