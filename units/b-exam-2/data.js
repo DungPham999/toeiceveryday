@@ -789,7 +789,7 @@ window.PRACTICE_DATA = {
                     "Release a company listing",
                     "Correct some charts"
                   ],
-                  "answer": 3
+                  "answer": 2
                 }
               ]
             },
@@ -1154,7 +1154,7 @@ window.PRACTICE_DATA = {
                     "A supervisor made an announcement.",
                     "A worker had a surprise celebration."
                   ],
-                  "answer": 2
+                  "answer": 1
                 },
                 {
                   "number": 67,
@@ -1168,7 +1168,7 @@ window.PRACTICE_DATA = {
                   "answer": 1
                 }
               ],
-              "graphic": "assets/images/g65.jpg"
+              "graphic": "assets/images/g68.jpg"
             },
             {
               "id": "part3-68",
@@ -1216,7 +1216,7 @@ window.PRACTICE_DATA = {
                   "answer": 1
                 }
               ],
-              "graphic": "assets/images/g68.jpg"
+              "graphic": "assets/images/g65.jpg"
             }
           ]
         }
