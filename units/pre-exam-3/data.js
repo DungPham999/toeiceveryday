@@ -1234,7 +1234,7 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 65.54,
-              "end": 128.91
+              "end": 121.91
             },
             {
               "id": "p3-set-68",
@@ -1282,8 +1282,8 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 130.41,
-              "end": 195.97
+              "start": 125.41,
+              "end": 180.97
             }
           ]
         }
