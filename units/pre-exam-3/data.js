@@ -685,7 +685,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 876.58,
+              "start": 866.58,
               "end": 921.18
             },
             {
