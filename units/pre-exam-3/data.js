@@ -1134,7 +1134,7 @@ window.PRACTICE_DATA = {
         },
         {
           "id": "part3-ex2",
-          "label": "Exercise 2 – Questions 62–70)",
+          "label": "Exercise 2",
           "part": 3,
           "audio": "assets/audio/part3-supplement-tts.mp3",
           "sets": [
