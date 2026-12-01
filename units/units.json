@@ -296,6 +296,19 @@
   "description": "Part 5 – Practice",
   "status": "active"
 },
+      {
+    "id": "pre-exam-1",
+    "title": "Pre-Exam 1",
+    "group": "Pre",
+    "parts": [
+      1,
+      2,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
 
   
   {
