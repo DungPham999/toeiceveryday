@@ -245,6 +245,47 @@
   "description": "Part 5 – BT Conditionals",
   "status": "active"
 },
+
+        {
+    "id": "pre-exam-1",
+    "title": "Pre-Exam 1",
+    "group": "Pre",
+    "parts": [
+      1,
+      2,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
+
+        {
+    "id": "pre-exam-2",
+    "title": "Pre-Exam 2",
+    "group": "Pre",
+    "parts": [
+      1,
+      2,3,4,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
+   {
+    "id": "pre-exam-3",
+    "title": "Pre-Exam 3",
+    "group": "Pre",
+    "parts": [
+      1,
+      2,3,4,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
 {
   "id": "a-read-1",
   "title": "A-Read 1",
@@ -296,20 +337,7 @@
   "description": "Part 5 – Practice",
   "status": "active"
 },
-      {
-    "id": "pre-exam-1",
-    "title": "Pre-Exam 1",
-    "group": "Pre",
-    "parts": [
-      1,
-      2,
-      5,
-      6,7
-    ],
-    "description": "Practice Unit kết hợp Listening và Reading.",
-    "status": "active"
-  },
-
+  
   
   {
     "id": "a-exam-1",
