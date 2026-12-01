@@ -734,7 +734,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 940.64,
+              "start": 930.64,
               "end": 1009.9
             },
             {
@@ -783,7 +783,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1031.48,
+              "start": 1021.48,
               "end": 1090.64
             },
             {
@@ -832,7 +832,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1105.15,
+              "start": 1095.15,
               "end": 1157.7
             },
             {
@@ -881,7 +881,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1171.06,
+              "start": 1161.06,
               "end": 1231.05
             },
             {
@@ -930,7 +930,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1244.36,
+              "start": 1234.36,
               "end": 1297.94
             },
             {
@@ -979,7 +979,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1311.06,
+              "start": 1301.06,
               "end": 1367.13
             },
             {
@@ -1028,7 +1028,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1380.43,
+              "start": 1370.43,
               "end": 1436.87
             },
             {
@@ -1077,7 +1077,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1449.94,
+              "start": 1439.94,
               "end": 1505.41
             },
             {
