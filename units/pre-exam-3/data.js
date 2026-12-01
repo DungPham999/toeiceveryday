@@ -1134,7 +1134,7 @@ window.PRACTICE_DATA = {
         },
         {
           "id": "part3-ex2",
-          "label": "Exercise 2 – Audio tổng hợp tạm thời (62–70)",
+          "label": "Exercise 2 – Questions 62–70)",
           "part": 3,
           "audio": "assets/audio/part3-supplement-tts.mp3",
           "sets": [
@@ -1184,8 +1184,8 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 0.4,
-              "end": 27.04
+              "start": 4.4,
+              "end": 61.04
             },
             {
               "id": "p3-set-65",
@@ -1233,8 +1233,8 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 27.54,
-              "end": 50.91
+              "start": 65.54,
+              "end": 128.91
             },
             {
               "id": "p3-set-68",
@@ -1282,8 +1282,8 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 51.41,
-              "end": 75.97
+              "start": 130.41,
+              "end": 195.97
             }
           ]
         }
