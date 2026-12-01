@@ -1,0 +1,6 @@
+PRE-EXAM-1 — TOEIC EVERYDAY (updated)
+Upload folder pre-exam-1 to units/. No shared template changes.
+106 questions: Part 1 (1–6), Part 2 (7–31), Part 5 (101–130), Part 6 (131–146), Part 7 (147–175).
+Listening: original user-supplied Exam master 1(1).mp3 copied unchanged to assets/audio/master.mp3; temporary synthetic audio removed. 31 timestamps updated using speech/silence boundaries, including question numbers where identifiable. Timing has not been independently verified by listening to every full question.
+Reading: all 14 HTML sets preserved. All 75 explanations (101–175) copied from the supplied Word document into explanation-fixes.js and embedded in data.js for compatibility. All 75 answer letters match the existing key. No answer changes.
+Teacher key retained: Q141 C (Both), but the original passage includes a period after the blank; explanation assumes Both my wife and I. Q172 B, but the email proposes a phone call Wednesday, not going out. Q146 A retained (source reads "they required"). Q134 B retained, though request assistance is also possible. Q149 source wording "Slipping dinner" retained. Q173–175 source header says emails but only one email is supplied, across two pages.
