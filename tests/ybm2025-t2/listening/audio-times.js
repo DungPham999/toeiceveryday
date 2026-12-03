@@ -24,7 +24,7 @@ window.AUDIO_TIMES = {
     "end": 253.268
   },
    "p2-q7": {
-    "start": 293.143,
+    "start": 291.143,
     "end": 306.449
   },
   "p2-q8": {
