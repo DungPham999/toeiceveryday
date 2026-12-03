@@ -120,7 +120,14 @@
   "description": "Exercise 1-3",
   "status": "active"
 },
-
+     {
+  "id": "part-2-6",
+  "title": "Practice - Part 2 - Test 6",
+  "group": "Part2",
+  "parts": [2],
+  "description": "Exercise 1-3",
+  "status": "active"
+},
     
     {
   "id": "part-1-1",
