@@ -1,5 +1,5 @@
 window.PRACTICE_DATA = {
-  "title": "TOEIC PRE – MINITEST 2 – PART 5",
+  "title": "TOEIC PRE – MINITEST 2 – PART 5 & 6",
   "storageKey": "practice-pre-mi-p5",
   "sections": [
     {
@@ -369,6 +369,234 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "explanation": "B. will be alleviated; pain là thứ được làm giảm bởi thuốc nên cần bị động, according to the physician diễn tả dự đoán rằng cơn đau sẽ giảm trong vòng hai giờ; alleviated thiếu auxiliary, is alleviating là chủ động tiếp diễn, should alleviate biến pain thành chủ thể làm giảm thứ khác; collocation: alleviate pain = giảm đau, pain will be alleviated = cơn đau sẽ được làm giảm, within two hours of taking medication = trong vòng hai giờ sau khi uống thuốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 6",
+      "exercises": [
+        {
+          "id": "exercise-2",
+          "label": "Exercise 2",
+          "part": 6,
+          "sets": [
+            {
+              "id": "exercise-2-set-01",
+              "passageHtml": "<div class=\"source-doc\" style=\"box-sizing:border-box;max-width:850px;margin:0 auto;padding:16px 18px;border:1px solid #666;background:#fff;color:#222;font-family:Arial,sans-serif;font-size:1em;line-height:1.9;overflow-wrap:anywhere\"><div style=\"margin-bottom:1.7em\">International Goods Fair</div><p style=\"margin:0 0 0.65em\">If you want <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">131.</strong></span> your packaged goods to an international audience, join the 8th annual International Goods Fair. The fair runs from March 5 to March 7 at the Galaxy Convention in downtown New York. With over 200 booths <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">132.</strong></span> by companies from all over the world, you can make business connections while promoting your own products to interested customers and businesses. The products should be mainly packaged foods ranging <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">133.</strong></span> desserts and snacks to canned meats and dried jerky. <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">134.</strong></span> Spots are limited and going fast.</p></div>",
+              "questions": [
+                {
+                  "number": 131,
+                  "prompt": "If you want _____ your packaged goods to an international audience, join the 8th annual International Goods Fair.",
+                  "choices": [
+                    "promotion",
+                    "promoting",
+                    "to promote",
+                    "have promoted"
+                  ],
+                  "answer": 2,
+                  "explanation": "C. to promote; cấu trúc want to + V, “want to promote your packaged goods” = muốn quảng bá hàng hóa đóng gói của bạn; promotion là danh từ, promoting không dùng trực tiếp sau want trong cấu trúc này, have promoted là perfect infinitive nhưng thiếu to và sai nghĩa; collocation: promote goods/products to an international audience = quảng bá hàng hóa/sản phẩm tới khách hàng quốc tế."
+                },
+                {
+                  "number": 132,
+                  "prompt": "With over 200 booths _____ by companies from all over the world, you can make business connections while promoting your own products to interested customers and businesses.",
+                  "choices": [
+                    "represented",
+                    "expressed",
+                    "delivered",
+                    "revealed"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. represented; “booths represented by companies from all over the world” = các gian hàng do các công ty từ khắp thế giới đại diện/trưng bày, cần V3 tạo cụm bị động rút gọn; expressed = được bày tỏ, delivered = được giao, revealed = được tiết lộ đều sai nghĩa; collocation: be represented by = được đại diện bởi, companies from all over the world = các công ty từ khắp thế giới."
+                },
+                {
+                  "number": 133,
+                  "prompt": "The products should be mainly packaged foods ranging _____ desserts and snacks to canned meats and dried jerky.",
+                  "choices": [
+                    "to",
+                    "for",
+                    "from",
+                    "with"
+                  ],
+                  "answer": 2,
+                  "explanation": "C. from; cấu trúc range from A to B = dao động/trải từ A đến B, “ranging from desserts and snacks to canned meats”; to, for, with không tạo đúng cấu trúc; collocation: range from A to B = trải từ A đến B, canned meat = thịt đóng hộp."
+                },
+                {
+                  "number": 134,
+                  "prompt": "Choose the sentence that best completes the advertisement.",
+                  "choices": [
+                    "Ice creams will not be allowed on the premises.",
+                    "You can sample items as you browse.",
+                    "You’ll have a chance to promote your food of choice.",
+                    "Apply for a booth now before they’re all taken."
+                  ],
+                  "answer": 3,
+                  "explanation": "D. Apply for a booth now before they’re all taken; câu trước “Spots are limited and going fast” nói số chỗ có hạn và sắp hết, nên D là lời kêu gọi đăng ký gian hàng ngay; A về kem không liên quan, B nói thử đồ ăn không nối với số chỗ giới hạn, C lặp lại ý quảng bá đã nói trước đó; collocation: apply for a booth = đăng ký gian hàng, spots are limited = số chỗ có hạn, be all taken = hết chỗ."
+                }
+              ]
+            },
+            {
+              "id": "exercise-2-set-02",
+              "passageHtml": "<div class=\"source-doc\" style=\"box-sizing:border-box;max-width:850px;margin:0 auto;padding:16px 18px;border:1px solid #666;background:#fff;color:#222;font-family:Arial,sans-serif;font-size:1em;line-height:1.9;overflow-wrap:anywhere\"><table style=\"border-collapse:collapse;margin:0 0 1.7em;width:100%;text-align:left;color:inherit;font-size:inherit;line-height:1.65\"><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">From:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">Vice President Jordan Smith</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">To:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">K Group Employees</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">Subject:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">Company Renovations</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">Date:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">February 26</td></tr></table><p style=\"margin:0 0 0.65em\">To all employees,</p><p style=\"margin:0 0 0.65em\">This weekend the renovations to our second-floor offices <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">135.</strong></span>. We ask that you take home all important documents and file away any loose materials on your desks. All electronic devices should be turned off and unplugged. <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">136.</strong></span>, all cabinets and drawers should be locked.</p><p style=\"margin:0 0 0.65em\">The renovations will take approximately 5 days. <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">137.</strong></span> If you have any meetings scheduled with clients next week, please schedule to meet them outside the company premises due to the noise. We apologize for the inconvenience but we ask for your <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">138.</strong></span>. Thank you.</p></div>",
+              "questions": [
+                {
+                  "number": 135,
+                  "prompt": "This weekend the renovations to our second-floor offices _____.",
+                  "choices": [
+                    "has began",
+                    "will begin",
+                    "beginning",
+                    "begun"
+                  ],
+                  "answer": 1,
+                  "explanation": "B. will begin; “This weekend” là thời điểm tương lai nên dùng future simple, renovations will begin = việc cải tạo sẽ bắt đầu; has began sai vì V3 của begin là begun, beginning thiếu trợ động từ, begun cũng thiếu trợ động từ; collocation: renovations will begin = việc cải tạo sẽ bắt đầu, second-floor offices = văn phòng tầng hai."
+                },
+                {
+                  "number": 136,
+                  "prompt": "_____, all cabinets and drawers should be locked.",
+                  "choices": [
+                    "Furthermore",
+                    "As a consequence",
+                    "Because",
+                    "Therefore"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. Furthermore; câu trước yêu cầu tắt và rút điện thiết bị, câu sau bổ sung thêm yêu cầu khóa tủ và ngăn kéo, nên Furthermore = hơn nữa; As a consequence/Therefore chỉ kết quả nhưng việc khóa tủ không phải kết quả của việc rút điện, Because cần mệnh đề nguyên nhân; collocation: furthermore = hơn nữa, turn off and unplug electronic devices = tắt và rút điện thiết bị điện tử."
+                },
+                {
+                  "number": 137,
+                  "prompt": "Choose the sentence that best completes the notice.",
+                  "choices": [
+                    "If it takes longer, we will notify you.",
+                    "All business will be suspended until the renovations end.",
+                    "During this time, your temporary workspace will be the first-floor conference room.",
+                    "Your office space will look new and improved after the renovations."
+                  ],
+                  "answer": 2,
+                  "explanation": "C. During this time, your temporary workspace will be the first-floor conference room; câu trước nói cải tạo kéo dài khoảng 5 ngày, câu C giải thích nơi làm việc tạm thời trong thời gian đó, rồi mới dẫn sang việc gặp khách bên ngoài do tiếng ồn; A chỉ nói trường hợp kéo dài nhưng không giải thích chỗ làm, B nói ngừng toàn bộ hoạt động trái với việc có workspace tạm, D không phù hợp vị trí; collocation: during this time = trong thời gian này, temporary workspace = nơi làm việc tạm thời."
+                },
+                {
+                  "number": 138,
+                  "prompt": "We apologize for the inconvenience but we ask for your _____.",
+                  "choices": [
+                    "service",
+                    "association",
+                    "connection",
+                    "cooperation"
+                  ],
+                  "answer": 3,
+                  "explanation": "D. cooperation; cụm cố định “ask for your cooperation” = mong/yêu cầu sự hợp tác của bạn; service = dịch vụ, association = hiệp hội/sự liên kết, connection = sự kết nối không hợp nghĩa; collocation: ask for someone’s cooperation = mong sự hợp tác của ai, apologize for the inconvenience = xin lỗi vì sự bất tiện."
+                }
+              ]
+            },
+            {
+              "id": "exercise-2-set-03",
+              "passageHtml": "<div class=\"source-doc\" style=\"box-sizing:border-box;max-width:850px;margin:0 auto;padding:16px 18px;border:1px solid #666;background:#fff;color:#222;font-family:Arial,sans-serif;font-size:1em;line-height:1.9;overflow-wrap:anywhere\"><div style=\"font-weight:700;margin-bottom:1.7em\">Attorney Opening</div><p style=\"margin:0 0 0.65em\">Johnson, Johnson, and Kindness PLC have an immediate position available for a contract attorney. The ideal candidate would have at least three years of experience <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">139.</strong></span> with complex business transactions. <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">140.</strong></span> The types of contract work that we <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">141.</strong></span> at Johnson, Johnson, and Kindness deal exclusively with business relationships between private companies and the government. If <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">142.</strong></span> feel that you would be qualified to join our team, please e-mail our HR manager at JJC@law.com.</p></div>",
+              "questions": [
+                {
+                  "number": 139,
+                  "prompt": "The ideal candidate would have at least three years of experience _____ with complex business transactions.",
+                  "choices": [
+                    "working",
+                    "work",
+                    "to work",
+                    "worked"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. working; “three years of experience working with complex business transactions” = ba năm kinh nghiệm làm việc với các giao dịch kinh doanh phức tạp; work là V nguyên mẫu, to work không theo cấu trúc experience + V-ing trong câu này, worked là V2/V3; collocation: experience working with = kinh nghiệm làm việc với, complex business transactions = các giao dịch kinh doanh phức tạp."
+                },
+                {
+                  "number": 140,
+                  "prompt": "Choose the sentence that best completes the notice.",
+                  "choices": [
+                    "Government experience would also be a plus.",
+                    "Working with children would help your resume.",
+                    "Experience with animals is essential.",
+                    "Working with disabled people is a bonus."
+                  ],
+                  "answer": 0,
+                  "explanation": "A. Government experience would also be a plus; công việc xử lý quan hệ giữa private companies and the government nên kinh nghiệm với chính phủ là lợi thế hợp lý; kinh nghiệm với trẻ em, động vật hay người khuyết tật không liên quan lĩnh vực luật hợp đồng doanh nghiệp; collocation: be a plus = là một lợi thế, government experience = kinh nghiệm làm việc với cơ quan chính phủ."
+                },
+                {
+                  "number": 141,
+                  "prompt": "The types of contract work that we _____ at Johnson, Johnson, and Kindness deal exclusively with business relationships between private companies and the government.",
+                  "choices": [
+                    "perform",
+                    "achieve",
+                    "allow",
+                    "transform"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. perform; “the types of contract work that we perform” = các loại công việc hợp đồng mà chúng tôi thực hiện, perform work là collocation tự nhiên; achieve thường đi với goal/result, allow cần object + to V, transform = biến đổi không đúng nghĩa; collocation: perform contract work = thực hiện công việc hợp đồng, deal with business relationships = xử lý các mối quan hệ kinh doanh."
+                },
+                {
+                  "number": 142,
+                  "prompt": "If _____ feel that you would be qualified to join our team, please e-mail our HR manager at JJC@law.com.",
+                  "choices": [
+                    "you",
+                    "I",
+                    "us",
+                    "they"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. you; sau If cần chủ ngữ để tạo mệnh đề “If you feel that...” = nếu bạn cảm thấy rằng; I/us/they không phù hợp vì thông báo đang trực tiếp nói với ứng viên; collocation: feel that you are qualified = cảm thấy mình đủ tiêu chuẩn, be qualified to join a team = đủ năng lực tham gia đội ngũ."
+                }
+              ]
+            },
+            {
+              "id": "exercise-2-set-04",
+              "passageHtml": "<div class=\"source-doc\" style=\"box-sizing:border-box;max-width:850px;margin:0 auto;padding:16px 18px;border:1px solid #666;background:#fff;color:#222;font-family:Arial,sans-serif;font-size:1em;line-height:1.9;overflow-wrap:anywhere\"><table style=\"border-collapse:collapse;margin:0 0 1.7em;width:100%;text-align:left;color:inherit;font-size:inherit;line-height:1.65\"><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">To:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">bobsaget@Bob&#x27;sJob&#x27;s.com</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">From:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">HarrisonG@gmail.com</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">Date:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">September 20</td></tr><tr><td style=\"padding:2px 14px 2px 0;vertical-align:top;white-space:nowrap;width:4em\">Subject:</td><td style=\"padding:2px 0;vertical-align:top;overflow-wrap:anywhere\">Business Proposal</td></tr></table><p style=\"margin:0 0 0.65em\">Dear Mr. Saget,</p><p style=\"margin:0 0 0.65em\">My name is Harrison Goodbody. I am <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">143.</strong></span> in response to the advertisement you placed in the Times about a new human resources manager. I have five year’s <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">144.</strong></span> working in a fast-paced corporate environment. I understand that your firm employs upwards of 300 employees and many of them are Spanish speaking. <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">145.</strong></span> I have attached my resume and would be happy <span style=\"display:inline-block;vertical-align:-0.62em;min-width:3em;text-align:center;line-height:1.05;margin:0 0.16em;white-space:nowrap\"><span style=\"display:block;border-bottom:1px solid currentColor;height:0.72em\"></span><strong style=\"display:block;font-size:0.8em\">146.</strong></span> provide excellent references should you request them. Thank you for your time.</p><p style=\"margin:0 0 0.65em\">Sincerely,</p><p style=\"margin:0 0 0.65em\">Harrison Goodbody</p></div>",
+              "questions": [
+                {
+                  "number": 143,
+                  "prompt": "I am _____ in response to the advertisement you placed in the Times about a new human resources manager.",
+                  "choices": [
+                    "message",
+                    "to write",
+                    "writing",
+                    "looking"
+                  ],
+                  "answer": 2,
+                  "explanation": "C. writing; cấu trúc “I am writing in response to...” = tôi viết thư này để phản hồi..., present continuous thường dùng trong thư trang trọng; message là danh từ, to write không dùng sau am theo cấu trúc này, looking sẽ cần “looking for” và sai nghĩa; collocation: write in response to an advertisement = viết thư phản hồi một quảng cáo tuyển dụng."
+                },
+                {
+                  "number": 144,
+                  "prompt": "I have five year’s _____ working in a fast-paced corporate environment.",
+                  "choices": [
+                    "experience",
+                    "knowledge",
+                    "working",
+                    "knowing"
+                  ],
+                  "answer": 0,
+                  "explanation": "A. experience; “I have five years’ experience working in...” = tôi có 5 năm kinh nghiệm làm việc trong..., sau five years’ cần danh từ experience; knowledge = kiến thức nhưng không đi tự nhiên với “five years’ knowledge”, working là V-ing không tạo đúng cụm, knowing sai nghĩa; collocation: five years’ experience = năm năm kinh nghiệm, fast-paced corporate environment = môi trường doanh nghiệp nhịp độ cao;"
+                },
+                {
+                  "number": 145,
+                  "prompt": "Choose the sentence that best completes the e-mail.",
+                  "choices": [
+                    "I am a certified level-5 speaker of Spanish.",
+                    "Spanish people can be hard to work with.",
+                    "I don’t know any Spanish, but I could study.",
+                    "Spanish speakers are good workers."
+                  ],
+                  "answer": 0,
+                  "explanation": "A. I am a certified level-5 speaker of Spanish; câu trước nói nhiều nhân viên nói tiếng Tây Ban Nha, nên việc ứng viên có chứng nhận năng lực tiếng Tây Ban Nha là điểm mạnh trực tiếp; B mang sắc thái tiêu cực, C nói không biết tiếng Tây Ban Nha làm ứng viên kém phù hợp, D là khái quát vô căn cứ; collocation: certified speaker = người có chứng nhận năng lực ngôn ngữ, Spanish-speaking employees = nhân viên nói tiếng Tây Ban Nha; lưu ý: “a certified level-5 speaker of Spanish” hơi gượng, tự nhiên hơn là “I have level-5 certification in Spanish” hoặc “I am certified at level 5 in Spanish”."
+                },
+                {
+                  "number": 146,
+                  "prompt": "I have attached my resume and would be happy _____ provide excellent references should you request them.",
+                  "choices": [
+                    "in",
+                    "to",
+                    "for",
+                    "will"
+                  ],
+                  "answer": 1,
+                  "explanation": "B. to; cấu trúc be happy to + V, “would be happy to provide excellent references” = sẵn lòng cung cấp người/thư tham chiếu tốt; in/for không đi với happy theo cấu trúc này, will tạo hai modal/verb phrase không đúng sau would be happy; collocation: be happy to provide = sẵn lòng cung cấp, provide references = cung cấp người/thư tham chiếu."
+                }
+              ]
             }
           ]
         }
