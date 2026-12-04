@@ -1,5 +1,5 @@
 window.PRACTICE_DATA = {
-  "title": "TOEIC PRE – MINITEST 2 – PART 5 & 6",
+  "title": "TOEIC PRE – MINITEST - PART 5",
   "storageKey": "practice-pre-mi-p5",
   "sections": [
     {
