@@ -388,7 +388,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 131,
-                  "prompt": "If you want _____ your packaged goods to an international audience, join the 8th annual International Goods Fair.",
+
                   "choices": [
                     "promotion",
                     "promoting",
@@ -400,7 +400,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 132,
-                  "prompt": "With over 200 booths _____ by companies from all over the world, you can make business connections while promoting your own products to interested customers and businesses.",
+
                   "choices": [
                     "represented",
                     "expressed",
@@ -412,7 +412,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 133,
-                  "prompt": "The products should be mainly packaged foods ranging _____ desserts and snacks to canned meats and dried jerky.",
+
                   "choices": [
                     "to",
                     "for",
@@ -442,7 +442,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 135,
-                  "prompt": "This weekend the renovations to our second-floor offices _____.",
+
                   "choices": [
                     "has began",
                     "will begin",
@@ -454,7 +454,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 136,
-                  "prompt": "_____, all cabinets and drawers should be locked.",
+
                   "choices": [
                     "Furthermore",
                     "As a consequence",
@@ -478,7 +478,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 138,
-                  "prompt": "We apologize for the inconvenience but we ask for your _____.",
+
                   "choices": [
                     "service",
                     "association",
@@ -496,7 +496,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 139,
-                  "prompt": "The ideal candidate would have at least three years of experience _____ with complex business transactions.",
+
                   "choices": [
                     "working",
                     "work",
@@ -520,7 +520,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 141,
-                  "prompt": "The types of contract work that we _____ at Johnson, Johnson, and Kindness deal exclusively with business relationships between private companies and the government.",
+
                   "choices": [
                     "perform",
                     "achieve",
@@ -532,7 +532,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 142,
-                  "prompt": "If _____ feel that you would be qualified to join our team, please e-mail our HR manager at JJC@law.com.",
+
                   "choices": [
                     "you",
                     "I",
@@ -550,7 +550,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 143,
-                  "prompt": "I am _____ in response to the advertisement you placed in the Times about a new human resources manager.",
+
                   "choices": [
                     "message",
                     "to write",
@@ -562,7 +562,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 144,
-                  "prompt": "I have five years' _____ working in a fast-paced corporate environment.",
+
                   "choices": [
                     "experience",
                     "knowledge",
