@@ -570,7 +570,7 @@ window.PRACTICE_DATA = {
                     "knowing"
                   ],
                   "answer": 0,
-                  "explanation": "A. experience; “I have five years’ experience working in...” = tôi có 5 năm kinh nghiệm làm việc trong..., sau five years’ cần danh từ experience; knowledge = kiến thức nhưng không đi tự nhiên với “five years’ knowledge”, working là V-ing không tạo đúng cụm, knowing sai nghĩa; collocation: five years’ experience = năm năm kinh nghiệm, fast-paced corporate environment = môi trường doanh nghiệp nhịp độ cao;"
+                  "explanation": "A. experience; “I have five years’ experience working in...” = tôi có 5 năm kinh nghiệm làm việc trong..., sau five years’ cần danh từ experience; knowledge = kiến thức nhưng không đi tự nhiên với “five years’ knowledge”, working là V-ing không tạo đúng cụm, knowing sai nghĩa; collocation: five years’ experience = năm năm kinh nghiệm, fast-paced corporate environment = môi trường doanh nghiệp nhịp độ cao"
                 },
                 {
                   "number": 145,
@@ -582,11 +582,11 @@ window.PRACTICE_DATA = {
                     "Spanish speakers are good workers."
                   ],
                   "answer": 0,
-                  "explanation": "A. I am a certified level-5 speaker of Spanish; câu trước nói nhiều nhân viên nói tiếng Tây Ban Nha, nên việc ứng viên có chứng nhận năng lực tiếng Tây Ban Nha là điểm mạnh trực tiếp; B mang sắc thái tiêu cực, C nói không biết tiếng Tây Ban Nha làm ứng viên kém phù hợp, D là khái quát vô căn cứ; collocation: certified speaker = người có chứng nhận năng lực ngôn ngữ, Spanish-speaking employees = nhân viên nói tiếng Tây Ban Nha; lưu ý: “a certified level-5 speaker of Spanish” hơi gượng, tự nhiên hơn là “I have level-5 certification in Spanish” hoặc “I am certified at level 5 in Spanish”."
+                  "explanation": "A. I am a certified level-5 speaker of Spanish; câu trước nói nhiều nhân viên nói tiếng Tây Ban Nha, nên việc ứng viên có chứng nhận năng lực tiếng Tây Ban Nha là điểm mạnh trực tiếp; B mang sắc thái tiêu cực, C nói không biết tiếng Tây Ban Nha làm ứng viên kém phù hợp, D là khái quát vô căn cứ; collocation: certified speaker = người có chứng nhận năng lực ngôn ngữ, Spanish-speaking employees = nhân viên nói tiếng Tây Ban Nha"
                 },
                 {
                   "number": 146,
-                  "prompt": "I have attached my resume and would be happy _____ provide excellent references should you request them.",
+
                   "choices": [
                     "in",
                     "to",
