@@ -217,6 +217,22 @@
   "description": "Part 5 – BT Nouns - Pronouns",
   "status": "active"
 },
+        {
+  "id": "pre-lis-1",
+  "title": "Pre-Listening 1",
+  "group": "Pre",
+  "parts": [1],
+  "description": "Part 1",
+  "status": "active"
+},
+          {
+  "id": "pre-lis-2",
+  "title": "Pre-Listening 2",
+  "group": "Pre",
+  "parts": [1],
+  "description": "Part 1",
+  "status": "active"
+},
     {
   "id": "pre-read-2b",
   "title": "Pre-Read 2-2026",
