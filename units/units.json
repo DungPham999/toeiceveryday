@@ -183,8 +183,16 @@
   "id": "pre-mi-p5",
   "title": "Pre - Mini Test - Part 5",
   "group": "Pre",
-  "parts": [5],
-  "description": "Exercise 1",
+  "parts": [5,6],
+  "description": "Practice Part 5 & 6",
+  "status": "active"
+},
+        {
+  "id": "pre-mi-p6",
+  "title": "Pre - Mini Test - Part 6",
+  "group": "Pre",
+  "parts": [5,6],
+  "description": "Practice Part 5 & 6",
   "status": "active"
 },
     
