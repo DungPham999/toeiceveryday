@@ -443,6 +443,14 @@
     "description": "A_Progress Test 1_2024",
     "status": "active"
   },
+              {
+  "id": "b-mi-p5",
+  "title": "B - Mini Test - Part 5",
+  "group": "B",
+  "parts": [5,6],
+  "description": "Practice Part 5 & 6",
+  "status": "active"
+},
             {
   "id": "b-mi-p6",
   "title": "B - Mini Test - Part 6",
