@@ -443,6 +443,22 @@
     "description": "A_Progress Test 1_2024",
     "status": "active"
   },
+                  {
+  "id": "b-mi-p3",
+  "title": "B - Mini Test - Part 3",
+  "group": "B",
+  "parts": [3],
+  "description": "Practice Part 3",
+  "status": "active"
+},
+                  {
+  "id": "b-mi-p4",
+  "title": "B - Mini Test - Part 4",
+  "group": "B",
+  "parts": [4],
+  "description": "Practice Part 4",
+  "status": "active"
+},
               {
   "id": "b-mi-p5",
   "title": "B - Mini Test - Part 5",
@@ -457,6 +473,14 @@
   "group": "B",
   "parts": [5,6],
   "description": "Practice Part 5 & 6",
+  "status": "active"
+},
+                {
+  "id": "b-mi-p7",
+  "title": "B - Mini Test - Part 7",
+  "group": "B",
+  "parts": [7],
+  "description": "Practice Part 7",
   "status": "active"
 },
       {
