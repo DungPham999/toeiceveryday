@@ -45,7 +45,7 @@ window.PRACTICE_DATA = {
                 "rehearsed"
               ],
               "answer": 2,
-              "explanation": "3. C. to rehearse.\nCấu trúc It is/was + adjective + to V.\n→ It was important to rehearse the presentation.\nCollocation: rehearse a presentation = tập dượt bài thuyết trình."
+              "explanation": "3. C. to rehearse.\nCấu trúc It is/was + adjective + to V.\n→ It was important to rehearse the presentation.\nCollocation: rehearse a presentation = tập dợt bài thuyết trình."
             },
             {
               "number": 4,
