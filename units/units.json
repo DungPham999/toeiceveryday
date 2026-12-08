@@ -179,6 +179,22 @@
   "description": "Exercise 1-3",
   "status": "active"
 },
+     {
+  "id": "grap-p3-1",
+  "title": "Practice - Part 3 Graphics - Test 1",
+  "group": "Grap",
+  "parts": [3],
+  "description": "Exercise 1-5",
+  "status": "active"
+},
+       {
+  "id": "grap-p3-2",
+  "title": "Practice - Part 3 Graphics - Test 2",
+  "group": "Grap",
+  "parts": [3],
+  "description": "Exercise 1-5",
+  "status": "active"
+},
        {
   "id": "grap-p3-5",
   "title": "Practice - Part 3 Graphics - Test 5",
