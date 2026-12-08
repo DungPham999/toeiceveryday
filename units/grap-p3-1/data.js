@@ -768,7 +768,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-14",
               "label": "Set 2 – Questions 65–67",
               "start": 1032.79,
-              "end": 1016.95,
+              "end": 1116.95,
               "graphic": "assets/images/g14.png",
               "script": [
                 "M: Ms. Franklin, here is the inventory list in case we need to order anything. Please let me know by today because the supply company is closing for Christmas soon.",
