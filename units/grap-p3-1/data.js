@@ -15,7 +15,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-01",
               "label": "Set 1 – Questions 62–64",
-              "start": 7.86,
+              "start": 0.86,
               "end": 46.7,
               "graphic": "assets/images/g01.png",
               "script": [
@@ -71,7 +71,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-02",
               "label": "Set 2 – Questions 65–67",
-              "start": 92.09,
+              "start": 86.09,
               "end": 125.01,
               "graphic": "assets/images/g02.png",
               "script": [
