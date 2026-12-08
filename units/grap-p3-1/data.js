@@ -16,7 +16,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-01",
               "label": "Set 1 – Questions 62–64",
               "start": 0.86,
-              "end": 46.7,
+              "end": 78.7,
               "graphic": "assets/images/g01.png",
               "script": [
                 "W: Hi, we are renovating our boardroom and I'd like to purchase some cherry wood tables for our conference room. I am having a meeting with some very important clients on Friday. So I'd like to have them delivered tomorrow. What is the cost for an emergency delivery?",
@@ -72,7 +72,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-02",
               "label": "Set 2 – Questions 65–67",
               "start": 84.09,
-              "end": 125.01,
+              "end": 150.01,
               "graphic": "assets/images/g02.png",
               "script": [
                 "W: Hi, this is Rachel. I'm calling to see if I can upgrade from coach to business for my flight to Thailand this June.",
@@ -127,7 +127,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-03",
               "label": "Set 3 – Questions 68–70",
               "start": 155.58,
-              "end": 210.68,
+              "end": 236.68,
               "graphic": "assets/images/g03.png",
               "script": [
                 "W: You beat me again! You always get to work before I do even though I leave before you. How do you do that?",
@@ -193,7 +193,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-04",
               "label": "Set 1 – Questions 62–64",
               "start": 240.7,
-              "end": 281.22,
+              "end": 313.22,
               "graphic": "assets/images/g04.png",
               "script": [
                 "W: OK, the body wash set on special today is sixty-eight dollars. Do you have a customer loyalty card?",
@@ -248,7 +248,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-05",
               "label": "Set 2 – Questions 65–67",
               "start": 318.34,
-              "end": 360.11,
+              "end": 392.11,
               "graphic": "assets/images/g05.png",
               "script": [
                 "W: Did you hear about the network closures next week?",
@@ -303,7 +303,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-06",
               "label": "Set 3 – Questions 68–70",
               "start": 397.47,
-              "end": 443.81,
+              "end": 475.81,
               "graphic": "assets/images/g06.png",
               "script": [
                 "W: Hello, I'm travelling to Barcelona, Spain on business next month. I'd like to use my mileage points to upgrade my seat.",
@@ -368,7 +368,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-07",
               "label": "Set 1 – Questions 62–64",
               "start": 478.34,
-              "end": 526.58,
+              "end": 560.58,
               "graphic": "assets/images/g07.png",
               "script": [
                 "W: Excuse me? I'm on a diet at the moment so I'm looking for some healthier food options. I like to have cereal in the morning, can you recommend something for me? My nutritionist said I should eat a lot of protein.",
@@ -421,8 +421,8 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-08",
               "label": "Set 2 – Questions 65–67",
-              "start": 564.94,
-              "end": 608.11,
+              "start": 563.94,
+              "end": 640.11,
               "graphic": "assets/images/g08.png",
               "script": [
                 "M: Hi, I need this suit cleaned. I'm going overseas on a business trip on the weekend and all my suits are getting a bit old now. How much would it cost to clean this?",
@@ -478,7 +478,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-09",
               "label": "Set 3 – Questions 68–70",
               "start": 645.84,
-              "end": 681.5,
+              "end": 713.5,
               "graphic": "assets/images/g09.png",
               "script": [
                 "W: Hi, Jimmy. Just checking up on you. Are you finished installing the wiring for the lighting in the Olive Cosmetics building?",
@@ -540,7 +540,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-10",
               "label": "Set 1 – Questions 62–64",
               "start": 717.19,
-              "end": 758.55,
+              "end": 790.55,
               "graphic": "assets/images/g10.png",
               "script": [
                 "M: Hello, this is Warren speaking. How can I help you today?",
@@ -596,7 +596,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-11",
               "label": "Set 2 – Questions 65–67",
               "start": 795.9,
-              "end": 831.53,
+              "end": 866.53,
               "graphic": "assets/images/g11.png",
               "script": [
                 "M: Hi, Sandra. I'm so sorry I missed our meeting this morning. I didn't realize the Tower Bridge was closed for upgrading. I had to go over the Brooklyn Bridge.",
@@ -649,8 +649,8 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-12",
               "label": "Set 3 – Questions 68–70",
-              "start": 871.47,
-              "end": 916.67,
+              "start": 870.47,
+              "end": 943.67,
               "graphic": "assets/images/g12.png",
               "script": [
                 "W: OK, your total bill comes to seventy-five dollars. I hope you enjoyed your food tonight. Would you like to split the bill?",
@@ -713,7 +713,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-13",
               "label": "Set 1 – Questions 62–64",
               "start": 948.45,
-              "end": 991.7,
+              "end": 1026.7,
               "graphic": "assets/images/g13.png",
               "script": [
                 "W: Did you see this notice? The subways will be out of service during the morning peak time.",
@@ -767,8 +767,8 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-14",
               "label": "Set 2 – Questions 65–67",
-              "start": 1032.79,
-              "end": 1116.95,
+              "start": 1031.79,
+              "end": 1117.95,
               "graphic": "assets/images/g14.png",
               "script": [
                 "M: Ms. Franklin, here is the inventory list in case we need to order anything. Please let me know by today because the supply company is closing for Christmas soon.",
@@ -822,7 +822,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-15",
               "label": "Set 3 – Questions 68–70",
-              "start": 1123.34,
+              "start": 1122.34,
               "end": 1208.15,
               "graphic": "assets/images/g15.png",
               "script": [
