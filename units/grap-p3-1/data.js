@@ -823,7 +823,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-15",
               "label": "Set 3 – Questions 68–70",
               "start": 1123.34,
-              "end": 1203.15,
+              "end": 1208.15,
               "graphic": "assets/images/g15.png",
               "script": [
                 "M: Hi, I'm competing in a triathlon next week and I need some energy bars or drinks to have during the race. It's a six-hour race so it will be exhausting. I'd like something that is low in fat and will give me a boost of energy quickly.",
