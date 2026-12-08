@@ -768,7 +768,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-14",
               "label": "Set 2 – Questions 65–67",
               "start": 1032.79,
-              "end": 1084.95,
+              "end": 1016.95,
               "graphic": "assets/images/g14.png",
               "script": [
                 "M: Ms. Franklin, here is the inventory list in case we need to order anything. Please let me know by today because the supply company is closing for Christmas soon.",
@@ -823,7 +823,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-15",
               "label": "Set 3 – Questions 68–70",
               "start": 1123.34,
-              "end": 1173.15,
+              "end": 1203.15,
               "graphic": "assets/images/g15.png",
               "script": [
                 "M: Hi, I'm competing in a triathlon next week and I need some energy bars or drinks to have during the race. It's a six-hour race so it will be exhausting. I'd like something that is low in fat and will give me a boost of energy quickly.",
