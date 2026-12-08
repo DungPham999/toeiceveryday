@@ -203,6 +203,23 @@
   "description": "Exercise 1-10",
   "status": "active"
 },
+         {
+  "id": "grap-p4-1",
+  "title": "Practice - Part 4 Graphics - Test 1",
+  "group": "Grap",
+  "parts": [4],
+  "description": "Exercise 1-5",
+  "status": "active"
+},
+       {
+  "id": "grap-p4-2",
+  "title": "Practice - Part 4 Graphics - Test 2",
+  "group": "Grap",
+  "parts": [4],
+  "description": "Exercise 1-5",
+  "status": "active"
+},
+    
             {
   "id": "pre-mi-p3",
   "title": "Pre - Mini Test - Part 3",
