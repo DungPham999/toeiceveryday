@@ -71,7 +71,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-02",
               "label": "Set 2 – Questions 65–67",
-              "start": 86.09,
+              "start": 84.09,
               "end": 125.01,
               "graphic": "assets/images/g02.png",
               "script": [
@@ -126,7 +126,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-03",
               "label": "Set 3 – Questions 68–70",
-              "start": 169.58,
+              "start": 155.58,
               "end": 210.68,
               "graphic": "assets/images/g03.png",
               "script": [
@@ -192,7 +192,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-04",
               "label": "Set 1 – Questions 62–64",
-              "start": 247.7,
+              "start": 240.7,
               "end": 281.22,
               "graphic": "assets/images/g04.png",
               "script": [
@@ -302,7 +302,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-06",
               "label": "Set 3 – Questions 68–70",
-              "start": 405.47,
+              "start": 397.47,
               "end": 443.81,
               "graphic": "assets/images/g06.png",
               "script": [
@@ -367,7 +367,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-07",
               "label": "Set 1 – Questions 62–64",
-              "start": 485.34,
+              "start": 478.34,
               "end": 526.58,
               "graphic": "assets/images/g07.png",
               "script": [
@@ -421,7 +421,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-08",
               "label": "Set 2 – Questions 65–67",
-              "start": 571.94,
+              "start": 564.94,
               "end": 608.11,
               "graphic": "assets/images/g08.png",
               "script": [
@@ -477,7 +477,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-09",
               "label": "Set 3 – Questions 68–70",
-              "start": 652.84,
+              "start": 645.84,
               "end": 681.5,
               "graphic": "assets/images/g09.png",
               "script": [
@@ -539,7 +539,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-10",
               "label": "Set 1 – Questions 62–64",
-              "start": 724.19,
+              "start": 717.19,
               "end": 758.55,
               "graphic": "assets/images/g10.png",
               "script": [
@@ -595,7 +595,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-11",
               "label": "Set 2 – Questions 65–67",
-              "start": 802.9,
+              "start": 795.9,
               "end": 831.53,
               "graphic": "assets/images/g11.png",
               "script": [
@@ -649,7 +649,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-12",
               "label": "Set 3 – Questions 68–70",
-              "start": 878.47,
+              "start": 871.47,
               "end": 916.67,
               "graphic": "assets/images/g12.png",
               "script": [
@@ -712,7 +712,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-13",
               "label": "Set 1 – Questions 62–64",
-              "start": 955.45,
+              "start": 948.45,
               "end": 991.7,
               "graphic": "assets/images/g13.png",
               "script": [
@@ -767,7 +767,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-14",
               "label": "Set 2 – Questions 65–67",
-              "start": 1039.79,
+              "start": 1032.79,
               "end": 1084.95,
               "graphic": "assets/images/g14.png",
               "script": [
@@ -822,7 +822,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-15",
               "label": "Set 3 – Questions 68–70",
-              "start": 1130.34,
+              "start": 1123.34,
               "end": 1173.15,
               "graphic": "assets/images/g15.png",
               "script": [
