@@ -80,7 +80,7 @@ window.PRACTICE_DATA = {
                 "C",
                 "D"
               ],
-              "answer": 1,
+              "answer": 2,
               "script": [
                 "(A) A walkway is being swept clean.",
                 "(B) Some people are walking through an intersection.",
