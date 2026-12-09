@@ -388,7 +388,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 131,
-                  "prompt": "In order to unlock, or lock, any door, you will _____ assistance from the security team.",
+
                   "choices": [
                     "is requesting",
                     "has requested",
@@ -396,11 +396,11 @@ window.PRACTICE_DATA = {
                     "had to request"
                   ],
                   "answer": 2,
-                  "explanation": "C. have to request; sau will cần cụm nguyên mẫu “will have to request assistance” = sẽ phải yêu cầu hỗ trợ; is requesting/has requested/had to request không đi sau will; collocation: have to request assistance = phải yêu cầu hỗ trợ, unlock a door = mở khóa cửa."
+                  "explanation": "C. have to request; sau will cần V nguyên mẫu “will + have to request assistance” = sẽ phải yêu cầu hỗ trợ; is requesting/has requested/had to request không đi sau will; collocation: have to request assistance = phải yêu cầu hỗ trợ, unlock a door = mở khóa cửa."
                 },
                 {
                   "number": 132,
-                  "prompt": "The old system was reviewed and many vulnerabilities were discovered. _____, the company has decided to replace the old system.",
+
                   "choices": [
                     "Unfortunately",
                     "Therefore",
@@ -408,11 +408,11 @@ window.PRACTICE_DATA = {
                     "Finally"
                   ],
                   "answer": 1,
-                  "explanation": "B. Therefore; nhiều lỗ hổng của hệ thống cũ được phát hiện, vì vậy công ty quyết định thay hệ thống, quan hệ nguyên nhân-kết quả; Unfortunately = đáng tiếc nhưng không nối logic bằng, Regardless = bất kể, Finally = cuối cùng; collocation: vulnerabilities were discovered = các lỗ hổng được phát hiện, decide to replace a system = quyết định thay hệ thống."
+                  "explanation": "B. Therefore; nhiều lỗ hổng của hệ thống cũ được phát hiện, vì vậy công ty quyết định thay hệ thống, quan hệ nguyên nhân-kết quả; Unfortunately = đáng tiếc, Regardless = bất kể, Finally = cuối cùng; collocation: vulnerabilities were discovered = các lỗ hổng được phát hiện, decide to replace a system = quyết định thay hệ thống."
                 },
                 {
                   "number": 133,
-                  "prompt": "Please, feel free to stop by any time _____ the day to collect yours.",
+
                   "choices": [
                     "upon",
                     "during",
@@ -424,7 +424,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 134,
-                  "prompt": "Choose the sentence that best completes the notice.",
+
                   "choices": [
                     "The move from keys to keyless entry should make the facility more secure.",
                     "We will be looking forward to seeing you sometime next week.",
@@ -442,7 +442,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 135,
-                  "prompt": "Mike’s Music School is _____ seeking a new piano instructor for weekend and evening classes.",
+
                   "choices": [
                     "active",
                     "actived",
@@ -454,7 +454,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 136,
-                  "prompt": "Choose the sentence that best completes the notice.",
+
                   "choices": [
                     "Our company tries to work with outside communities.",
                     "Our commitment to the community is as important as our commitment to our students.",
@@ -466,7 +466,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 137,
-                  "prompt": "Applicants should be well versed in _____ teaching techniques.",
+
                   "choices": [
                     "contemporary",
                     "unknown",
@@ -478,7 +478,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 138,
-                  "prompt": "If you are interested in _____ for the position, we will be holding interviews and auditions this Saturday at 12:00 at our main studio on Elm Street and Dupont Ave.",
+
                   "choices": [
                     "apply",
                     "applied",
@@ -496,7 +496,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 139,
-                  "prompt": "That’s what Saldesta _____.",
+
                   "choices": [
                     "offers",
                     "sustains",
@@ -504,11 +504,11 @@ window.PRACTICE_DATA = {
                     "maintains"
                   ],
                   "answer": 0,
-                  "explanation": "A. offers; “That’s what Saldesta offers” = đó là điều Saldesta mang lại, chủ ngữ Saldesta số ít nên offers; sustains = duy trì, mitigates = giảm nhẹ, maintains = duy trì không phù hợp với ý “peaceful sleep”; collocation: offer peaceful sleep = mang lại giấc ngủ yên bình."
+                  "explanation": "A. offers; “That’s what Saldesta offers” = đó là điều Saldesta cung cấp, chủ ngữ Saldesta số ít nên offers; sustains = duy trì, mitigates = giảm nhẹ, maintains = duy trì không phù hợp với ý “peaceful sleep”; collocation: offer peaceful sleep = mang lại giấc ngủ yên bình."
                 },
                 {
                   "number": 140,
-                  "prompt": "It’s the only non-narcotic sleeping aid, and it’s _____ for long-term use.",
+
                   "choices": [
                     "to approve",
                     "approves",
@@ -516,11 +516,11 @@ window.PRACTICE_DATA = {
                     "approved"
                   ],
                   "answer": 3,
-                  "explanation": "D. approved; “it’s approved for long-term use” = được phê duyệt cho việc sử dụng lâu dài, cần V3 sau is tạo bị động; to approve/approves/approving không phù hợp; collocation: be approved for long-term use = được phê duyệt để sử dụng lâu dài."
+                  "explanation": "D. approved; “it’s approved for long-term use” = được phê duyệt cho việc sử dụng lâu dài, cần V3 sau is để tạo thành bị động; to approve/approves/approving không phù hợp; collocation: be approved for long-term use = được phê duyệt để sử dụng lâu dài."
                 },
                 {
                   "number": 141,
-                  "prompt": "Choose the sentence that best completes the advertisement.",
+
                   "choices": [
                     "So you can feel comfortable taking it night after night.",
                     "Talk to your doctor today to see if it’s right for you.",
@@ -532,7 +532,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 142,
-                  "prompt": "Important Safety Information: Saldesta works quickly and should be taken right _____ bed.",
+
                   "choices": [
                     "during",
                     "around",
@@ -540,7 +540,7 @@ window.PRACTICE_DATA = {
                     "after"
                   ],
                   "answer": 2,
-                  "explanation": "C. before; “taken right before bed” = uống ngay trước khi đi ngủ, collocation thời gian rất tự nhiên; during = trong lúc, around = khoảng, after = sau; collocation: right before bed = ngay trước khi đi ngủ."
+                  "explanation": "C. before; “taken right before bed” = uống ngay trước khi đi ngủ; during = trong lúc, around = khoảng, after = sau; collocation: right before bed = ngay trước khi đi ngủ."
                 }
               ]
             },
@@ -550,7 +550,7 @@ window.PRACTICE_DATA = {
               "questions": [
                 {
                   "number": 143,
-                  "prompt": "The holiday season is fast approaching and we need to _____ our office party!",
+
                   "choices": [
                     "make",
                     "plan",
@@ -562,7 +562,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 144,
-                  "prompt": "There have been several _____ for locations and themes made to me directly, but I wanted to invite everyone in the office to give me their feedback.",
+
                   "choices": [
                     "comments",
                     "suggestions",
@@ -574,7 +574,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 145,
-                  "prompt": "All ideas are welcome, but I must remind everyone that our office _____.",
+
                   "choices": [
                     "is a safe space for all customs and cultures",
                     "stays open late on Tuesday",
@@ -586,7 +586,7 @@ window.PRACTICE_DATA = {
                 },
                 {
                   "number": 146,
-                  "prompt": "Choose the sentence that best completes the posting.",
+
                   "choices": [
                     "I look forward to your ideas and enthusiasm.",
                     "I’m look forward to your ideas and enthusiasm.",
