@@ -72,7 +72,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-02",
               "label": "Set 2 – Questions 65–67",
               "start": 84.09,
-              "end": 150.01,
+              "end": 155.01,
               "graphic": "assets/images/g02.png",
               "script": [
                 "W: Hi, this is Rachel. I'm calling to see if I can upgrade from coach to business for my flight to Thailand this June.",
@@ -126,8 +126,8 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-03",
               "label": "Set 3 – Questions 68–70",
-              "start": 155.58,
-              "end": 236.68,
+              "start": 160.58,
+              "end": 240.68,
               "graphic": "assets/images/g03.png",
               "script": [
                 "W: You beat me again! You always get to work before I do even though I leave before you. How do you do that?",
@@ -192,7 +192,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-04",
               "label": "Set 1 – Questions 62–64",
-              "start": 240.7,
+              "start": 241.7,
               "end": 313.22,
               "graphic": "assets/images/g04.png",
               "script": [
@@ -367,7 +367,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-07",
               "label": "Set 1 – Questions 62–64",
-              "start": 478.34,
+              "start": 477.34,
               "end": 560.58,
               "graphic": "assets/images/g07.png",
               "script": [
@@ -539,7 +539,7 @@ window.PRACTICE_DATA = {
             {
               "id": "graphic-set-10",
               "label": "Set 1 – Questions 62–64",
-              "start": 717.19,
+              "start": 716.19,
               "end": 790.55,
               "graphic": "assets/images/g10.png",
               "script": [
@@ -650,7 +650,7 @@ window.PRACTICE_DATA = {
               "id": "graphic-set-12",
               "label": "Set 3 – Questions 68–70",
               "start": 870.47,
-              "end": 943.67,
+              "end": 945.67,
               "graphic": "assets/images/g12.png",
               "script": [
                 "W: OK, your total bill comes to seventy-five dollars. I hope you enjoyed your food tonight. Would you like to split the bill?",
