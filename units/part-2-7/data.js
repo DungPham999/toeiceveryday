@@ -53,9 +53,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Not that I'm aware of = theo tôi biết thì không. B và C chỉ liên tưởng đến việc di chuyển và nhà máy.",
               "dictation": {
-                "text": "Question 8. Is Mr. {{Yagami thinking about moving}} the factory?\n(A) Not that {{I'm aware}} of.\n(B) Her truck is parked outside.\n(C) The new manufacturing regulations.",
+                "text": "Question 8. Is Mr. Yagami {{thinking about moving}} the factory?\n(A) Not that {{I'm aware}} of.\n(B) Her truck is parked outside.\n(C) The new manufacturing regulations.",
                 "hints": {
-                  "Yagami thinking about moving": "Y_____ t_______ a____ m_____",
+                  "thinking about moving": "t_______ a____ m_____",
                   "I'm aware": "I'_ a____"
                 }
               }
@@ -75,7 +75,7 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 9. When should I set the appetizers out?\n(A) Sure, I'm starting to feel hungry.\n(B) Where is the reset button?\n(C) When most of the guests have arrived."
               ],
-              "explanation": "When hỏi thời điểm; khi phần lớn khách đã đến. Set và reset là bẫy âm.",
+              "explanation": "When hỏi thời điểm: Khi nào tôi nên dọn món khai vị ra;\n. set và reset là bẫy đồng âm.",
               "dictation": {
                 "text": "Question 9. When should I {{set the appetizers out}}?\n(A) Sure, I'm starting to feel hungry.\n(B) Where is the reset button?\n(C) When most of {{the guests have arrived}}.",
                 "hints": {
