@@ -1698,7 +1698,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                "Don't the applicants have another round of interviews?\n(A) I think there are two more.\n(B) Yes, it's a great view.\n(C) Application should due on Wednesday."
+                "Don't the applicants have another round of interviews?\n(A) I think there are two more.\n(B) Yes, it's a great view.\n(C) Applications are due on Wednesday."
               ]
             },
             {
