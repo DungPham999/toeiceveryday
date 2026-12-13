@@ -24,7 +24,22 @@ window.PRACTICE_DATA = {
               "answer": 2,
               "script": [
                 "Where can I park my car? (A) It’s $4 an hour. (B) Until 6 tomorrow morning. (C) You’re welcome to leave it in our garage."
-              ]
+              ],
+              
+              "dictation": {
+    "text": "Where can I {{park my car}}? (A) It’s {{4 an hour}}. (B) Until {{6 tomorrow morning}}. (C) You’re welcome to {{leave it in our garage}}.",
+    "hints": {
+      "park my car": "p___ m_ c__",
+      "4 an hour": "4 a_ h___",
+      "6 tomorrow morning": "6 t_______ m______",
+      "leave it in our garage": "l____ i_ i_ o__ g_____"
+    }
+  }
+
+
+
+
+              
             },
             {
               "number": 2,
@@ -38,7 +53,16 @@ window.PRACTICE_DATA = {
               "answer": 2,
               "script": [
                 "When is the play starting? (A) Not that far. (B) Right, it was wonderful. (C) Not for another hour."
-              ]
+              ],
+
+"dictation": {
+  "text": "When is the {{play starting}}? (A) Not that far. (B) Right, it was wonderful. (C) Not for {{another hour}}.",
+  "hints": {
+    "play starting": "p___ s_______",
+    "another hour": "a______ h___"
+  }
+}
+              
             },
             {
               "number": 3,
