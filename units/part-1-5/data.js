@@ -29,7 +29,16 @@ window.PRACTICE_DATA = {
                 "(B) She's using the washing machine.",
                 "(C) She's putting gas in the car.",
                 "(D) She's wiping the windshield."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) She's cleaning the {{vehicle}}.\n(B) She's using the washing {{machine}}.\n(C) She's putting {{gas}} in the car.\n(D) She's wiping the {{windshield}}.",
+                "hints": {
+                  "vehicle": "v______",
+                  "machine": "m______",
+                  "gas": "g__",
+                  "windshield": "w_________"
+                }
+              }
             },
             {
               "number": 2,
@@ -48,7 +57,16 @@ window.PRACTICE_DATA = {
                 "(B) The customers are having a chat.",
                 "(C) The customers are looking at the waiter.",
                 "(D) The customers are waiting for a table."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The customers are studying the {{menu}}.\n(B) The customers are having a {{chat}}.\n(C) The customers are looking at the {{waiter}}.\n(D) The customers are waiting for a {{table}}.",
+                "hints": {
+                  "menu": "m___",
+                  "chat": "c___",
+                  "waiter": "w_____",
+                  "table": "t____"
+                }
+              }
             },
             {
               "number": 3,
@@ -67,7 +85,16 @@ window.PRACTICE_DATA = {
                 "(B) He's applying for a credit card.",
                 "(C) He's purchasing a snack.",
                 "(D) He's putting down his child."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) He's working in a ticket {{booth}}.\n(B) He's applying for a credit {{card}}.\n(C) He's purchasing a {{snack}}.\n(D) He's putting down his {{child}}.",
+                "hints": {
+                  "booth": "b____",
+                  "card": "c___",
+                  "snack": "s____",
+                  "child": "c____"
+                }
+              }
             },
             {
               "number": 4,
@@ -86,7 +113,16 @@ window.PRACTICE_DATA = {
                 "(B) Some fruits are being weighed.",
                 "(C) All of the stalls are closed.",
                 "(D) The shoppers are entering the store."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Some {{goods}} are on display.\n(B) Some {{fruits}} are being weighed.\n(C) All of the {{stalls}} are closed.\n(D) The shoppers are entering the {{store}}.",
+                "hints": {
+                  "goods": "g____",
+                  "fruits": "f_____",
+                  "stalls": "s_____",
+                  "store": "s____"
+                }
+              }
             },
             {
               "number": 5,
@@ -105,7 +141,16 @@ window.PRACTICE_DATA = {
                 "(B) A man is descending the staircase.",
                 "(C) A man is about to leave the plane.",
                 "(D) A man is boarding the aircraft."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) A man is standing in an airport {{terminal}}.\n(B) A man is descending the {{staircase}}.\n(C) A man is about to leave the {{plane}}.\n(D) A man is boarding the {{aircraft}}.",
+                "hints": {
+                  "terminal": "t_______",
+                  "staircase": "s________",
+                  "plane": "p____",
+                  "aircraft": "a_______"
+                }
+              }
             },
             {
               "number": 6,
@@ -124,7 +169,16 @@ window.PRACTICE_DATA = {
                 "(B) The dock is being repaved.",
                 "(C) Containers are being loaded onto the ship.",
                 "(D) Crates are floating on the water."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The ships are caught in a {{storm}}.\n(B) The {{dock}} is being repaved.\n(C) {{Containers}} are being loaded onto the ship.\n(D) {{Crates}} are floating on the water.",
+                "hints": {
+                  "storm": "s____",
+                  "dock": "d___",
+                  "Containers": "C_________",
+                  "Crates": "C_____"
+                }
+              }
             },
             {
               "number": 7,
@@ -143,7 +197,16 @@ window.PRACTICE_DATA = {
                 "(B) The crops are being harvested.",
                 "(C) The vegetables have been sold.",
                 "(D) The fields are being plowed."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The {{farmers}} are resting in a field.\n(B) The {{crops}} are being harvested.\n(C) The {{vegetables}} have been sold.\n(D) The {{fields}} are being plowed.",
+                "hints": {
+                  "farmers": "f______",
+                  "crops": "c____",
+                  "vegetables": "v_________",
+                  "fields": "f_____"
+                }
+              }
             },
             {
               "number": 8,
@@ -162,7 +225,16 @@ window.PRACTICE_DATA = {
                 "(B) They're driving through the countryside.",
                 "(C) They're standing beside the vehicle.",
                 "(D) They're going to work together."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) They're eating a {{picnic}} lunch.\n(B) They're driving through the {{countryside}}.\n(C) They're standing beside the {{vehicle}}.\n(D) They're going to {{work}} together.",
+                "hints": {
+                  "picnic": "p_____",
+                  "countryside": "c__________",
+                  "vehicle": "v______",
+                  "work": "w___"
+                }
+              }
             },
             {
               "number": 9,
@@ -181,7 +253,16 @@ window.PRACTICE_DATA = {
                 "(B) The castle has been restored.",
                 "(C) The ruins are on a hilltop.",
                 "(D) The building is under construction."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The {{stones}} are being transported.\n(B) The {{castle}} has been restored.\n(C) The {{ruins}} are on a hilltop.\n(D) The building is under {{construction}}.",
+                "hints": {
+                  "stones": "s_____",
+                  "castle": "c_____",
+                  "ruins": "r____",
+                  "construction": "c___________"
+                }
+              }
             },
             {
               "number": 10,
@@ -200,7 +281,16 @@ window.PRACTICE_DATA = {
                 "(B) The woman is taking a photograph.",
                 "(C) The woman is staring at the scenery.",
                 "(D) The woman is watching a performance."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The woman is looking for some {{equipment}}.\n(B) The woman is taking a {{photograph}}.\n(C) The woman is staring at the {{scenery}}.\n(D) The woman is watching a {{performance}}.",
+                "hints": {
+                  "equipment": "e________",
+                  "photograph": "p_________",
+                  "scenery": "s______",
+                  "performance": "p__________"
+                }
+              }
             }
           ]
         },
@@ -227,7 +317,16 @@ window.PRACTICE_DATA = {
                 "(B) He's crossing his legs.",
                 "(C) He's looking at some notes.",
                 "(D) He's submitting an assignment."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) He's climbing the {{stairs}}.\n(B) He's crossing his {{legs}}.\n(C) He's looking at some {{notes}}.\n(D) He's submitting an {{assignment}}.",
+                "hints": {
+                  "stairs": "s_____",
+                  "legs": "l___",
+                  "notes": "n____",
+                  "assignment": "a_________"
+                }
+              }
             },
             {
               "number": 12,
@@ -246,7 +345,16 @@ window.PRACTICE_DATA = {
                 "(B) She's painting a picture.",
                 "(C) She's sitting on the lawn.",
                 "(D) She's approaching the water."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) She's searching for {{photos}}.\n(B) She's painting a {{picture}}.\n(C) She's sitting on the {{lawn}}.\n(D) She's approaching the {{water}}.",
+                "hints": {
+                  "photos": "p_____",
+                  "picture": "p______",
+                  "lawn": "l___",
+                  "water": "w____"
+                }
+              }
             },
             {
               "number": 13,
@@ -265,7 +373,16 @@ window.PRACTICE_DATA = {
                 "(B) The man is pushing a baggage trolley.",
                 "(C) The man is waiting at a supermarket checkout.",
                 "(D) The man is reaching into a shopping cart."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The man is carrying a {{basket}}.\n(B) The man is pushing a baggage {{trolley}}.\n(C) The man is waiting at a supermarket {{checkout}}.\n(D) The man is reaching into a shopping {{cart}}.",
+                "hints": {
+                  "basket": "b_____",
+                  "trolley": "t______",
+                  "checkout": "c_______",
+                  "cart": "c___"
+                }
+              }
             },
             {
               "number": 14,
@@ -284,7 +401,16 @@ window.PRACTICE_DATA = {
                 "(B) The flowers are being picked.",
                 "(C) The table is covered with fabric.",
                 "(D) The curtains are being sewn."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The {{drapes}} have been drawn.\n(B) The {{flowers}} are being picked.\n(C) The table is covered with {{fabric}}.\n(D) The {{curtains}} are being sewn.",
+                "hints": {
+                  "drapes": "d_____",
+                  "flowers": "f______",
+                  "fabric": "f_____",
+                  "curtains": "c_______"
+                }
+              }
             },
             {
               "number": 15,
@@ -303,7 +429,16 @@ window.PRACTICE_DATA = {
                 "(B) They're buying business suits.",
                 "(C) They're playing a card game.",
                 "(D) They're shaking hands."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) They're exchanging business {{cards}}.\n(B) They're buying business {{suits}}.\n(C) They're playing a card {{game}}.\n(D) They're shaking {{hands}}.",
+                "hints": {
+                  "cards": "c____",
+                  "suits": "s____",
+                  "game": "g___",
+                  "hands": "h____"
+                }
+              }
             },
             {
               "number": 16,
@@ -322,7 +457,16 @@ window.PRACTICE_DATA = {
                 "(B) The trees are being cut down.",
                 "(C) The machine is being manufactured.",
                 "(D) The fields are being planted."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The {{land}} is being developed.\n(B) The {{trees}} are being cut down.\n(C) The {{machine}} is being manufactured.\n(D) The {{fields}} are being planted.",
+                "hints": {
+                  "land": "l___",
+                  "trees": "t____",
+                  "machine": "m______",
+                  "fields": "f_____"
+                }
+              }
             },
             {
               "number": 17,
@@ -341,7 +485,16 @@ window.PRACTICE_DATA = {
                 "(B) She's working in a laboratory.",
                 "(C) She's taking some medicine.",
                 "(D) She's rearranging test equipment."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) She's cleaning a {{jar}}.\n(B) She's working in a {{laboratory}}.\n(C) She's taking some {{medicine}}.\n(D) She's rearranging test {{equipment}}.",
+                "hints": {
+                  "jar": "j__",
+                  "laboratory": "l_________",
+                  "medicine": "m_______",
+                  "equipment": "e________"
+                }
+              }
             },
             {
               "number": 18,
@@ -360,7 +513,16 @@ window.PRACTICE_DATA = {
                 "(B) The man is holding the dog leashes.",
                 "(C) The man is giving the animals a bath.",
                 "(D) The woman is running ahead of the man."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The woman is cutting the {{grass}}.\n(B) The man is holding the dog {{leashes}}.\n(C) The man is giving the {{animals}} a bath.\n(D) The woman is running {{ahead}} of the man.",
+                "hints": {
+                  "grass": "g____",
+                  "leashes": "l______",
+                  "animals": "a______",
+                  "ahead": "a____"
+                }
+              }
             },
             {
               "number": 19,
@@ -379,7 +541,16 @@ window.PRACTICE_DATA = {
                 "(B) There are residents sunbathing in the garden.",
                 "(C) There are swimmers relaxing by the pool.",
                 "(D) There are people lying on the beach."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) There are houses along the {{beachfront}}.\n(B) There are residents sunbathing in the {{garden}}.\n(C) There are swimmers relaxing by the {{pool}}.\n(D) There are people lying on the {{beach}}.",
+                "hints": {
+                  "beachfront": "b_________",
+                  "garden": "g_____",
+                  "pool": "p___",
+                  "beach": "b____"
+                }
+              }
             },
             {
               "number": 20,
@@ -398,7 +569,16 @@ window.PRACTICE_DATA = {
                 "(B) The iron fence has fallen down.",
                 "(C) The path curves around the tree.",
                 "(D) The park is being used for recreation."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The front {{gate}} has been left open.\n(B) The iron {{fence}} has fallen down.\n(C) The {{path}} curves around the tree.\n(D) The park is being used for {{recreation}}.",
+                "hints": {
+                  "gate": "g___",
+                  "fence": "f____",
+                  "path": "p___",
+                  "recreation": "r_________"
+                }
+              }
             }
           ]
         },
@@ -425,7 +605,16 @@ window.PRACTICE_DATA = {
                 "(B) The women are chatting across a table.",
                 "(C) The women are taking off their coats.",
                 "(D) The women are looking out the window."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The women are sitting on a {{terrace}}.\n(B) The women are chatting across a {{table}}.\n(C) The women are taking off their {{coats}}.\n(D) The women are looking out the {{window}}.",
+                "hints": {
+                  "terrace": "t______",
+                  "table": "t____",
+                  "coats": "c____",
+                  "window": "w_____"
+                }
+              }
             },
             {
               "number": 22,
@@ -444,7 +633,16 @@ window.PRACTICE_DATA = {
                 "(B) The highway is being repaved.",
                 "(C) A car has been left in the middle of the street.",
                 "(D) Traffic is backed up on one side of the road."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) {{Vehicles}} are being towed away.\n(B) The {{highway}} is being repaved.\n(C) A car has been left in the middle of the {{street}}.\n(D) {{Traffic}} is backed up on one side of the road.",
+                "hints": {
+                  "Vehicles": "V_______",
+                  "highway": "h______",
+                  "street": "s_____",
+                  "Traffic": "T______"
+                }
+              }
             },
             {
               "number": 23,
@@ -463,7 +661,16 @@ window.PRACTICE_DATA = {
                 "(B) He's unpacking one of his computers.",
                 "(C) He's sitting in front of several computers.",
                 "(D) He's pressing a button on a monitor."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) He's shopping for a {{computer}} in a store.\n(B) He's unpacking one of his {{computers}}.\n(C) He's {{sitting}} in front of several computers.\n(D) He's pressing a button on a {{monitor}}.",
+                "hints": {
+                  "computer": "c_______",
+                  "computers": "c________",
+                  "sitting": "s______",
+                  "monitor": "m______"
+                }
+              }
             },
             {
               "number": 24,
@@ -482,7 +689,16 @@ window.PRACTICE_DATA = {
                 "(B) Many shoppers are crowding around the stalls.",
                 "(C) Some of the people are carrying umbrellas.",
                 "(D) Pedestrians are strolling through a marketplace."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Most of the {{shops}} have closed for the day.\n(B) Many shoppers are crowding around the {{stalls}}.\n(C) Some of the people are carrying {{umbrellas}}.\n(D) Pedestrians are strolling through a {{marketplace}}.",
+                "hints": {
+                  "shops": "s____",
+                  "stalls": "s_____",
+                  "umbrellas": "u________",
+                  "marketplace": "m__________"
+                }
+              }
             },
             {
               "number": 25,
@@ -501,7 +717,16 @@ window.PRACTICE_DATA = {
                 "(B) A worker is changing a tire.",
                 "(C) A worker is cleaning the garage.",
                 "(D) A worker is parking a car."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) A worker is fixing a {{vehicle}}.\n(B) A worker is changing a {{tire}}.\n(C) A worker is cleaning the {{garage}}.\n(D) A worker is parking a {{car}}.",
+                "hints": {
+                  "vehicle": "v______",
+                  "tire": "t___",
+                  "garage": "g_____",
+                  "car": "c__"
+                }
+              }
             },
             {
               "number": 26,
@@ -520,7 +745,16 @@ window.PRACTICE_DATA = {
                 "(B) The bridges are placed side by side.",
                 "(C) Tourists are taking a cruise up the river.",
                 "(D) Cargo is being transported across a bridge."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The boats are lined up in the {{harbor}}.\n(B) The {{bridges}} are placed side by side.\n(C) Tourists are taking a cruise up the {{river}}.\n(D) Cargo is being transported across a {{bridge}}.",
+                "hints": {
+                  "harbor": "h_____",
+                  "bridges": "b______",
+                  "river": "r____",
+                  "bridge": "b_____"
+                }
+              }
             },
             {
               "number": 27,
@@ -539,7 +773,16 @@ window.PRACTICE_DATA = {
                 "(B) A band is playing some music in a field.",
                 "(C) Flags are being raised to the top of the poles.",
                 "(D) The people are waiting to cross the street."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Spectators have gathered to see the {{parade}}.\n(B) A {{band}} is playing some music in a field.\n(C) {{Flags}} are being raised to the top of the poles.\n(D) The people are waiting to cross the {{street}}.",
+                "hints": {
+                  "parade": "p_____",
+                  "band": "b___",
+                  "Flags": "F____",
+                  "street": "s_____"
+                }
+              }
             },
             {
               "number": 28,
@@ -558,7 +801,16 @@ window.PRACTICE_DATA = {
                 "(B) There are two doors leading to the yard.",
                 "(C) There is a table alongside the chairs.",
                 "(D) There are cushions lying on the table."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) There is a {{fireplace}} behind the sofa.\n(B) There are two {{doors}} leading to the yard.\n(C) There is a {{table}} alongside the chairs.\n(D) There are {{cushions}} lying on the table.",
+                "hints": {
+                  "fireplace": "f________",
+                  "doors": "d____",
+                  "table": "t____",
+                  "cushions": "c_______"
+                }
+              }
             },
             {
               "number": 29,
@@ -577,7 +829,16 @@ window.PRACTICE_DATA = {
                 "(B) The passengers are waiting for their bags.",
                 "(C) The passengers are relaxing in their seats.",
                 "(D) The passengers are listening to a flight attendant."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The passengers are boarding a {{plane}}.\n(B) The passengers are waiting for their {{bags}}.\n(C) The passengers are relaxing in their {{seats}}.\n(D) The passengers are listening to a flight {{attendant}}.",
+                "hints": {
+                  "plane": "p____",
+                  "bags": "b___",
+                  "seats": "s____",
+                  "attendant": "a________"
+                }
+              }
             },
             {
               "number": 30,
@@ -596,7 +857,16 @@ window.PRACTICE_DATA = {
                 "(B) A woman is rollerblading outdoors.",
                 "(C) A woman is tying up her laces.",
                 "(D) A woman is leaning against a wooden stool."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) A woman is getting ready to go {{skiing}}.\n(B) A woman is {{rollerblading}} outdoors.\n(C) A woman is tying up her {{laces}}.\n(D) A woman is leaning against a wooden {{stool}}.",
+                "hints": {
+                  "skiing": "s_____",
+                  "rollerblading": "r____________",
+                  "laces": "l____",
+                  "stool": "s____"
+                }
+              }
             }
           ]
         }
