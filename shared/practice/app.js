@@ -91,11 +91,11 @@ function saveDictation(){
  s.id="dictationStyles";
  s.textContent=`
  .dictation-actions-top{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
- .dictation-start-btn,.dictation-reveal-btn,.dictation-check-btn,.dictation-replay-btn{
+ .dictation-start-btn,.dictation-reveal-btn,.dictation-check-btn{
    border:1px solid #e0b35c;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer
  }
  .dictation-start-btn,.dictation-check-btn{background:#f59e0b;color:#fff}
- .dictation-reveal-btn,.dictation-replay-btn{background:#fffaf3;color:#7a4a0a}
+ .dictation-reveal-btn{background:#fffaf3;color:#7a4a0a}
  .dictation-box{margin-top:14px;padding:16px;border:1px solid #ead7b5;border-radius:14px;background:#fffaf3}
  .dictation-title{font-weight:800;color:#8b4b00;margin-bottom:6px}
  .dictation-note{font-size:13px;color:#796957;margin-bottom:14px}
@@ -191,7 +191,9 @@ drawWave();
    if([1,2].includes(part)&&currentItem.questions.every(answered)){
      const q=currentItem.questions[0];
      const key=String(q?.n??"");
-     if(!q?.dictation?.text || dictationDone.has(key) || dictationRevealed.has(key))showScript();
+     // Khi Dictation đang mở, luôn ẩn full script để học viên không nhìn chép.
+     // Khi đóng Dictation, script chỉ hiện nếu đã được mở trước đó hoặc Dictation đã hoàn thành.
+     if(!dictationOpen.has(key) && (!q?.dictation?.text || dictationDone.has(key) || dictationRevealed.has(key)))showScript();
    }else if([3,4].includes(part)&&checked.has(currentItem.id)){
      showScript();
    }
@@ -228,13 +230,20 @@ function renderDictation(q,card){
  start.textContent=dictationOpen.has(key)?"▲ Đóng chép chính tả":"🎧 Luyện chép chính tả";
  start.onclick=()=>{
    dictationOpen.has(key)?dictationOpen.delete(key):dictationOpen.add(key);
+   // Cập nhật cả source panel: mở Dictation thì ẩn script, đóng thì có thể hiện lại.
+   source();
    questions();
  };
 
  const reveal=document.createElement("button");
  reveal.className="dictation-reveal-btn";
- reveal.textContent=dictationRevealed.has(key)?"Script đã mở":"Xem Script / Bỏ qua Dictation";
- reveal.disabled=dictationRevealed.has(key);
+ if(dictationOpen.has(key)){
+   reveal.textContent="Script tạm ẩn khi Dictation";
+   reveal.disabled=true;
+ }else{
+   reveal.textContent=dictationRevealed.has(key)?"Script đã mở":"Xem Script / Bỏ qua Dictation";
+   reveal.disabled=dictationRevealed.has(key);
+ }
  reveal.onclick=()=>{
    dictationRevealed.add(key);
    saveDictation();
@@ -256,7 +265,7 @@ function renderDictation(q,card){
 
  const note=document.createElement("div");
  note.className="dictation-note";
- note.textContent="Nghe lại và điền các từ/cụm từ bị khuyết. Hint chỉ hiện sau khi bạn trả lời sai.";
+ note.textContent="Nghe audio phía trên và điền các từ/cụm từ bị khuyết. Hint chỉ hiện sau khi bạn trả lời sai.";
 
  const script=document.createElement("div");
  script.className="dictation-script";
@@ -311,15 +320,6 @@ function renderDictation(q,card){
  const controls=document.createElement("div");
  controls.className="dictation-bottom-actions";
 
- const replay=document.createElement("button");
- replay.className="dictation-replay-btn";
- replay.textContent="↻ Nghe lại";
- replay.onclick=()=>{
-   const b=bounds();
-   audio.currentTime=b.start;
-   audio.play();
- };
-
  const check=document.createElement("button");
  check.className="dictation-check-btn";
  check.textContent=dictationDone.has(key)?"✓ Dictation hoàn thành":"Check Dictation";
@@ -346,7 +346,7 @@ function renderDictation(q,card){
    source();
  };
 
- controls.append(replay,check);
+ controls.append(check);
  box.appendChild(controls);
 
  if(dictationDone.has(key)){
