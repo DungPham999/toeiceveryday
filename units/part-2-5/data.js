@@ -708,10 +708,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "script": [
-                "Which airline are you flying with?\n(A) The line was busy.\n(B) Indonesian Air, I think.\n(C) To file a tax return. 14 {need to replace my bedside lamp."
+                "Which airline are you flying with?\n(A) The line was busy.\n(B) Indonesian Air, I think.\n(C) To file a tax return."
               ],
               "dictation": {
-                "text": "Which {{airline are you flying}} with?\n(A) The line was busy.\n(B) {{Indonesian Air, I think}}.\n(C) To file a tax return. 14 {need to replace my bedside lamp.",
+                "text": "Which {{airline are you flying}} with?\n(A) The line was busy.\n(B) {{Indonesian Air, I think}}.\n(C) To file a tax return.",
                 "hints": {
                   "airline are you flying": "a______ a__ y__ f_____",
                   "Indonesian Air, I think": "I_________ A__, I t____"
@@ -729,7 +729,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                ""
+                "I need to replace my bedside lamp.\n(A) Why? Is it broken? \n(B) It will look good in your new place.\n(C) No, don't leave it on its side."
               ]
             },
             {
@@ -1698,7 +1698,7 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                ""
+                "Don't the applicants have another round of interviews?\n(A) I think there are two more.\n(B) Yes, it's a great view.\n(C) Application should due on Wednesday."
               ]
             },
             {
