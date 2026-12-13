@@ -199,9 +199,13 @@ drawWave();
    if([1,2].includes(part)&&currentItem.questions.every(answered)){
      const q=currentItem.questions[0];
      const key=String(q?.n??"");
-     // Khi Dictation đang mở, luôn ẩn full script để học viên không nhìn chép.
-     // Khi đóng Dictation, script chỉ hiện nếu đã được mở trước đó hoặc Dictation đã hoàn thành.
-     if(!dictationOpen.has(key) && (!q?.dictation?.text || dictationDone.has(key) || dictationRevealed.has(key)))showScript();
+     // Trong lúc đang làm Dictation thì ẩn full script để tránh nhìn chép.
+     // Riêng khi Dictation đã bị khóa, giữ phần bài làm Dictation trên màn hình
+     // và đồng thời hiện full script để học viên đối chiếu chỗ sai.
+     if(
+       dictationLocked.has(key) ||
+       (!dictationOpen.has(key) && (!q?.dictation?.text || dictationDone.has(key) || dictationRevealed.has(key)))
+     )showScript();
    }else if([3,4].includes(part)&&checked.has(currentItem.id)){
      showScript();
    }
@@ -248,7 +252,10 @@ function renderDictation(q,card){
 
  const reveal=document.createElement("button");
  reveal.className="dictation-reveal-btn";
- if(dictationOpen.has(key)){
+ if(dictationLocked.has(key)){
+   reveal.textContent="Script đã mở để đối chiếu";
+   reveal.disabled=true;
+ }else if(dictationOpen.has(key)){
    reveal.textContent="Script tạm ẩn khi Dictation";
    reveal.disabled=true;
  }else{
@@ -367,13 +374,18 @@ function renderDictation(q,card){
    lock.className="dictation-lock-btn";
    lock.textContent="🔒 Khóa Dictation & xem Script";
    lock.onclick=()=>{
-     if(!confirm("Khóa Dictation? Sau khi khóa, bạn sẽ không thể sửa câu này nữa và Script sẽ được mở để đối chiếu."))return;
      const blanks=parts.filter(x=>x.type==="blank");
+
+     // Chấm lại lần cuối theo đúng nội dung học viên đang để trong từng ô,
+     // để khi khóa vẫn thấy rõ ô nào đúng và ô nào sai.
      blanks.forEach(part=>{
-       if(dictationStatus[key][part.index]!=="correct")dictationStatus[key][part.index]="wrong";
+       const user=dictationAnswers[key][part.index]||"";
+       const ok=normalizeDictation(user)===normalizeDictation(part.answer);
+       dictationStatus[key][part.index]=ok?"correct":"wrong";
      });
+
      dictationLocked.add(key);
-     dictationOpen.delete(key);
+     dictationOpen.add(key);
      dictationRevealed.add(key);
      saveDictation();
      questions();
