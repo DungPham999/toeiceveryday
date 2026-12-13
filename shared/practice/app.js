@@ -11,7 +11,9 @@ const base=D.storageKey||"toeic-practice",K={
  da:base+"-dictation-answers",
  ds:base+"-dictation-status",
  dd:base+"-dictation-done",
- dr:base+"-dictation-revealed"
+ dr:base+"-dictation-revealed",
+ dt:base+"-dictation-attempts",
+ dl:base+"-dictation-locked"
 };
 const load=(k,f)=>{try{return JSON.parse(sessionStorage.getItem(k)||JSON.stringify(f))}catch{return f}};
 let answers=load(K.a,{}),
@@ -21,6 +23,8 @@ let answers=load(K.a,{}),
     dictationStatus=load(K.ds,{}),
     dictationDone=new Set(load(K.dd,[])),
     dictationRevealed=new Set(load(K.dr,[])),
+    dictationAttempts=load(K.dt,{}),
+    dictationLocked=new Set(load(K.dl,[])),
     p7width=+localStorage.getItem(K.w)||52;
 let dictationOpen=new Set();
 let part=parts[0],exIndex=0,itemIndex=0,focus=null,currentEx,currentItem,speedIndex=1;const speeds=[.75,1,1.25];
@@ -72,6 +76,7 @@ function dictationState(q){
  if(!q?.dictation?.text)return null;
  const key=String(q.n);
  if(dictationDone.has(key))return "correct";
+ if(dictationLocked.has(key))return "wrong";
  const st=dictationStatus[key]||[];
  if(st.some(x=>x==="wrong"))return "wrong";
  if((dictationAnswers[key]||[]).some(x=>String(x||"").trim()))return "started";
@@ -83,6 +88,8 @@ function saveDictation(){
  sessionStorage.setItem(K.ds,JSON.stringify(dictationStatus));
  sessionStorage.setItem(K.dd,JSON.stringify([...dictationDone]));
  sessionStorage.setItem(K.dr,JSON.stringify([...dictationRevealed]));
+ sessionStorage.setItem(K.dt,JSON.stringify(dictationAttempts));
+ sessionStorage.setItem(K.dl,JSON.stringify([...dictationLocked]));
 }
 
 (function injectDictationStyles(){
@@ -91,11 +98,12 @@ function saveDictation(){
  s.id="dictationStyles";
  s.textContent=`
  .dictation-actions-top{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
- .dictation-start-btn,.dictation-reveal-btn,.dictation-check-btn{
+ .dictation-start-btn,.dictation-reveal-btn,.dictation-check-btn,.dictation-lock-btn{
    border:1px solid #e0b35c;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer
  }
  .dictation-start-btn,.dictation-check-btn{background:#f59e0b;color:#fff}
  .dictation-reveal-btn{background:#fffaf3;color:#7a4a0a}
+ .dictation-lock-btn{background:#fff;color:#a33b2f;border-color:#d9a29a}
  .dictation-box{margin-top:14px;padding:16px;border:1px solid #ead7b5;border-radius:14px;background:#fffaf3}
  .dictation-title{font-weight:800;color:#8b4b00;margin-bottom:6px}
  .dictation-note{font-size:13px;color:#796957;margin-bottom:14px}
@@ -227,8 +235,11 @@ function renderDictation(q,card){
 
  const start=document.createElement("button");
  start.className="dictation-start-btn";
- start.textContent=dictationOpen.has(key)?"▲ Đóng chép chính tả":"🎧 Luyện chép chính tả";
+ const isLocked=dictationLocked.has(key);
+ start.textContent=isLocked?"🔒 Dictation đã khóa":(dictationOpen.has(key)?"▲ Đóng chép chính tả":"🎧 Luyện chép chính tả");
+ start.disabled=isLocked;
  start.onclick=()=>{
+   if(dictationLocked.has(key))return;
    dictationOpen.has(key)?dictationOpen.delete(key):dictationOpen.add(key);
    // Cập nhật cả source panel: mở Dictation thì ẩn script, đóng thì có thể hiện lại.
    source();
@@ -297,6 +308,7 @@ function renderDictation(q,card){
    }else if(status==="wrong"){
      input.classList.add("wrong");
    }
+   if(dictationLocked.has(key))input.disabled=true;
 
    input.oninput=()=>{
      dictationAnswers[key][part.index]=input.value;
@@ -322,8 +334,8 @@ function renderDictation(q,card){
 
  const check=document.createElement("button");
  check.className="dictation-check-btn";
- check.textContent=dictationDone.has(key)?"✓ Dictation hoàn thành":"Check Dictation";
- check.disabled=dictationDone.has(key);
+ check.textContent=dictationDone.has(key)?"✓ Dictation hoàn thành":(dictationLocked.has(key)?"🔒 Dictation đã khóa":"Check Dictation");
+ check.disabled=dictationDone.has(key)||dictationLocked.has(key);
 
  check.onclick=()=>{
    const blanks=parts.filter(x=>x.type==="blank");
@@ -339,6 +351,8 @@ function renderDictation(q,card){
    if(allCorrect && blanks.length){
      dictationDone.add(key);
      dictationRevealed.add(key);
+   }else{
+     dictationAttempts[key]=(dictationAttempts[key]||0)+1;
    }
 
    saveDictation();
@@ -347,6 +361,28 @@ function renderDictation(q,card){
  };
 
  controls.append(check);
+
+ if(!dictationDone.has(key) && !dictationLocked.has(key) && (dictationAttempts[key]||0)>=2){
+   const lock=document.createElement("button");
+   lock.className="dictation-lock-btn";
+   lock.textContent="🔒 Khóa Dictation & xem Script";
+   lock.onclick=()=>{
+     if(!confirm("Khóa Dictation? Sau khi khóa, bạn sẽ không thể sửa câu này nữa và Script sẽ được mở để đối chiếu."))return;
+     const blanks=parts.filter(x=>x.type==="blank");
+     blanks.forEach(part=>{
+       if(dictationStatus[key][part.index]!=="correct")dictationStatus[key][part.index]="wrong";
+     });
+     dictationLocked.add(key);
+     dictationOpen.delete(key);
+     dictationRevealed.add(key);
+     saveDictation();
+     questions();
+     source();
+     palette();
+   };
+   controls.append(lock);
+ }
+
  box.appendChild(controls);
 
  if(dictationDone.has(key)){
@@ -457,8 +493,8 @@ $("paletteBtn").onclick=openPalette;$("paletteClose").onclick=closePalette;$("pa
 $("resetBtn").onclick=()=>{
  if(!confirm("Bạn có chắc muốn làm lại toàn bộ Practice Unit?"))return;
  answers={};checked=new Set();marked=new Set();
- dictationAnswers={};dictationStatus={};dictationDone=new Set();dictationRevealed=new Set();dictationOpen=new Set();
- [K.a,K.c,K.m,K.da,K.ds,K.dd,K.dr].forEach(k=>sessionStorage.removeItem(k));
+ dictationAnswers={};dictationStatus={};dictationDone=new Set();dictationRevealed=new Set();dictationAttempts={};dictationLocked=new Set();dictationOpen=new Set();
+ [K.a,K.c,K.m,K.da,K.ds,K.dd,K.dr,K.dt,K.dl].forEach(k=>sessionStorage.removeItem(k));
  part=parts[0];exIndex=0;itemIndex=0;focus=null;progress();render()
 };
 
