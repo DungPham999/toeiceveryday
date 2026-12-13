@@ -283,7 +283,7 @@ function renderDictation(q,card){
 
  const note=document.createElement("div");
  note.className="dictation-note";
- note.textContent="Nghe audio phía trên và điền các từ/cụm từ bị khuyết. Hint chỉ hiện sau khi bạn trả lời sai.";
+ note.textContent="Nghe lại và điền các cụm từ bị khuyết. Có thể điền và check nhiều lần đến khi đúng.";
 
  const script=document.createElement("div");
  script.className="dictation-script";
