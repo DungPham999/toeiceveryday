@@ -44,13 +44,13 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "script": [
-                "12 Who is the new marketing team leader?\n(A) Next to Mike’s office.\n(B) Luke Willis.\n(C) ’'m on this team."
+                "12 Who is the new marketing team leader?\n(A) Next to Mike’s office.\n(B) Luke Will is.\n(C) I'm on this team."
               ],
               "dictation": {
-                "text": "12 Who is the {{new marketing team leader}}?\n(A) Next to Mike’s office.\n(B) {{Luke Willis}}.\n(C) ’'m on this team.",
+                "text": "12 Who is the {{new marketing team leader}}?\n(A) Next to Mike’s office.\n(B) {{Luke Will is}}.\n(C) I'm on this team.",
                 "hints": {
                   "new marketing team leader": "n__ m________ t___ l_____",
-                  "Luke Willis": "L___ W_____"
+                  "Luke Will": "L___ W___"
                 }
               }
             },
@@ -86,10 +86,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                "14 Iwish I could go to the concert with you\ntonight.\n(A) It’s a shame you have to work late.\n(B) I really enjoyed myself.\n(C) The concert is at West Cardiff Stadium."
+                "14 I wish I could go to the concert with you tonight.\n(A) It’s a shame you have to work late.\n(B) I really enjoyed myself.\n(C) The concert is at West Cardiff Stadium."
               ],
               "dictation": {
-                "text": "14 Iwish I could go to the {{concert with}} you\n{{tonight}}.\n(A) It’s a shame you have to work late.\n(B) I really enjoyed myself.\n(C) The concert is at West Cardiff Stadium.",
+                "text": "14 I wish I could go to the {{concert with}} you {{tonight}}.\n(A) It’s a shame you have to work late.\n(B) I really enjoyed myself.\n(C) The concert is at West Cardiff Stadium.",
                 "hints": {
                   "concert with": "c______ w___",
                   "tonight": "t______"
@@ -170,10 +170,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                "18 Does this skirt come in any other colors?\n(A) Just gray and black, sorry.\n(B) 1 like the colorful one, too.\n(C) No, it hasn’t arrived yet."
+                "18 Does this skirt come in any other colors?\n(A) Just gray and black, sorry.\n(B) I like the colorful one, too.\n(C) No, it hasn’t arrived yet."
               ],
               "dictation": {
-                "text": "18 Does this skirt come {{in any other colors}}?\n(A) Just {{gray and black, sorry}}.\n(B) 1 like the colorful one, too.\n(C) No, it hasn’t arrived yet.",
+                "text": "18 Does this skirt come {{in any other colors}}?\n(A) Just {{gray and black, sorry}}.\n(B) I like the colorful one, too.\n(C) No, it hasn’t arrived yet.",
                 "hints": {
                   "in any other colors": "i_ a__ o____ c_____",
                   "gray and black, sorry": "g___ a__ b____, s____"
@@ -191,10 +191,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 0,
               "script": [
-                "19 How about trying the new café around the\ncorner?\n(A) Maybe some other time.\n(B) Yes, it’s in the corner.\n(C) II’m trying my best."
+                "19 How about trying the new café around the corner?\n(A) Maybe some other time.\n(B) Yes, it’s in the corner.\n(C) I’m trying my best."
               ],
               "dictation": {
-                "text": "19 How about trying the {{new café around the}}\n{{corner}}?\n(A) Maybe some other time.\n(B) Yes, it’s in the corner.\n(C) II’m trying my best.",
+                "text": "19 How about trying the {{new café around the}}{{corner}}?\n(A) Maybe some other time.\n(B) Yes, it’s in the corner.\n(C) I’m trying my best.",
                 "hints": {
                   "new café around the": "n__ c__é a_____ t__",
                   "corner": "c_____"
@@ -212,10 +212,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "script": [
-                "20 Are you taking your vacation this summer\nor saving your leave for later?\n(A) In my bank account.\n(B) I haven’t decided yet.\n(C) Where are you going?"
+                "20 Are you taking your vacation this summer or saving your leave for later?\n(A) In my bank account.\n(B) I haven’t decided yet.\n(C) Where are you going?"
               ],
               "dictation": {
-                "text": "20 Are you taking {{your vacation this summer}}\nor saving your leave for later?\n(A) {{In my bank account}}.\n(B) I haven’t decided yet.\n(C) Where are you going?",
+                "text": "20 Are you taking {{your vacation this summer}} or saving your leave for later?\n(A) {{In my bank account}}.\n(B) I haven’t decided yet.\n(C) Where are you going?",
                 "hints": {
                   "your vacation this summer": "y___ v_______ t___ s_____",
                   "In my bank account": "I_ m_ b___ a______"
@@ -233,10 +233,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "script": [
-                "21 Why can’t Mr. Watson brief the new staff\nmembers?\n(A) Because of them.\n(B) He’s tied up in a meeting.\n(C) Yes, it will only be a brief introduction."
+                "21 Why can’t Mr. Watson brief the new staff members?\n(A) Because of them.\n(B) He’s tied up in a meeting.\n(C) Yes, it will only be a brief introduction."
               ],
               "dictation": {
-                "text": "21 Why can’t Mr. Watson {{brief the new staff}}\nmembers?\n(A) {{Because of them}}.\n(B) He’s tied up in a meeting.\n(C) Yes, it will only be a brief introduction.",
+                "text": "21 Why can’t Mr. Watson {{brief the new staff}} members?\n(A) {{Because of them}}.\n(B) He’s tied up in a meeting.\n(C) Yes, it will only be a brief introduction.",
                 "hints": {
                   "brief the new staff": "b____ t__ n__ s____",
                   "Because of them": "B______ o_ t___"
