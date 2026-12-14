@@ -1657,7 +1657,7 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 125.41,
-              "end": 180.97,
+              "end": 182.97,
               "dictation": {
                 "text": "M: I'd like to remind you about the {{training session scheduled for two o'clock tomorrow}}.\nW: Yes, that's right. It's going to be held in the {{main conference room}} next to the executive lounge, right?\nM: Yes, but let's {{meet in my office first}}. I'd like to {{go over a couple of things}} {{over a cup of coffee}} before the training session starts.\nW: Sure, I'll be in your office {{right after lunch}}.",
                 "hints": {
@@ -1730,7 +1730,7 @@ window.PRACTICE_DATA = {
               "start": 1621.5,
               "end": 1670.03,
               "dictation": {
-                "text": "The weather outside at the moment is fantastic\nwith {{sunny skies}} and {{mild temperatures}} throughout the city. However, {{by this evening}}, {{rain is expected}} to come our way. Tomorrow, we will have {{beautiful weather again}}. It is going to last throughout the weekend with {{temperatures rising to the mid-20s}} by Saturday afternoon.",
+                "text": "The weather outside at the moment is fantastic with {{sunny skies}} and {{mild temperatures}} throughout the city. However, {{by this evening}}, {{rain is expected}} to come our way. Tomorrow, we will have {{beautiful weather again}}. It is going to last throughout the weekend with {{temperatures rising to the mid-20s}} by Saturday afternoon.",
                 "hints": {
                   "sunny skies": "s____ s____",
                   "mild temperatures": "m___ t___________",
@@ -1784,7 +1784,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1682.78,
+              "start": 1677.78,
               "end": 1737.39,
               "dictation": {
                 "text": "Hello, everyone! We are going to have to {{cancel our trip}} to the beachside today {{because of the rain}} we are getting. However, we will stay here at the civic center and {{have lunch}}. There is a {{food court}} where you can enjoy food from all over the world on the {{first floor}}. You may also want to check out the gift shop and pick up some film and batteries. The {{bus is expected to arrive at 2 o'clock}} to pick us up.",
@@ -1841,7 +1841,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1750.49,
+              "start": 1745.49,
               "end": 1802.53,
               "dictation": {
                 "text": "May I have your attention, staff? We have been told that there is a {{shortage of blood}} at Memorial Hospital, so we have gladly agreed to {{hold a blood drive}} here at our company. {{This Friday}}, {{from 9 o'clock until 12}}, some of the nurses will be here {{collecting blood in the lobby}}. Those who give a pint of blood will be {{given a free lunch}} at the cafeteria. We hope many of you will show up.",
@@ -1898,7 +1898,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1815.03,
+              "start": 1810.03,
               "end": 1873.61,
               "dictation": {
                 "text": "When you come onto the factory floor each morning, you are asked to {{look at the schedule}} to see which {{position you have been assigned to}} on the {{production line}} for that particular day. You must {{punch in your time}} to verify that you are present. Also, don't forget to {{check the notice board}} by the supervisor's office to make sure that there aren't any last minute changes in the day's schedule. Now, before you enter the factory site, pick up a pair of {{safety goggles and gloves}}. Thank you.",
@@ -1955,7 +1955,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1886.33,
+              "start": 1881.33,
               "end": 1946.42,
               "dictation": {
                 "text": "As your manager, I have been working hard to come up with a plan to make this {{sales campaign a success}}. And in order to do that, I have something very special to give to {{each team member}} here today. However, before I give them to you, I want all of you to {{meet someone first}}. Mr. John Lester is a {{leading salesperson}} at our branch office in the York region, and he is here to talk to us about his {{little secrets}} today. Would everyone kindly give a {{warm hand of applause}} for Mr. Lester?",
@@ -2012,7 +2012,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1959.23,
+              "start": 1954.23,
               "end": 2028.55,
               "dictation": {
                 "text": "The next thing on our agenda this evening is the {{presentation of awards}} for the {{hardest-working people}} in our company. Tonight is special because it has been a {{quarter of a century}} since we started giving out this award. The awards will be {{presented to ten of our best people}} who have {{worked at our company for more than ten years}}. The {{first person to get this prestigious award}} is Mary Carlson. Now, let's give a big round of applause for Mary.",
@@ -2069,7 +2069,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 2041.77,
+              "start": 2036.77,
               "end": 2097.01,
               "dictation": {
                 "text": "Come to Bargain City this week, and join us to celebrate our {{tenth year in business}}. {{From Tuesday to Friday}}, {{all nine stores}} throughout the city will be having sales of up to {{25% off the regular prices}} on {{suits and casual clothes}} and {{35% off the regular prices on sportswear}}. So, if you're looking for bargains, don't miss out on this sale of the century at the Bargain City store nearest you.",
@@ -2126,7 +2126,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 2109.83,
+              "start": 2104.83,
               "end": 2167.55,
               "dictation": {
                 "text": "May I have your attention, passengers! Bus number 4-A heading for Boston will be {{boarding in a few minutes}}. Please {{proceed to Gate 2}} at this moment. The bus is {{scheduled to leave in fifteen minutes}} at 10:30. This is also a reminder to all passengers that bus 17 coming from Detroit is {{being delayed 30 minutes}} due to a {{terrible traffic jam}} on the highway. The {{heavy rainstorm is the reason}}. Thank you, and have a nice day.",
@@ -2183,7 +2183,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 2180.61,
+              "start": 2175.61,
               "end": 2240.68,
               "dictation": {
                 "text": "Thank you, John, for the weekend weather update. Now, for our {{traffic update}} around the city. The main highway leading into the downtown area is {{backed up for miles}} due to an {{accident involving a bus and two other vehicles}}. Fortunately, all the drivers {{escaped with only minor cuts}}. According to the police, the {{clean-up will take at least another hour}}. All motorists are asked to avoid Highway 31 until about 5 o'clock. We will be right back with the headline news right after the {{commercial break}}.",
@@ -2240,7 +2240,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 2253.41,
+              "start": 2248.41,
               "end": 2310.71,
               "dictation": {
                 "text": "I'd like to {{apologize for the noise}} the {{construction is making during the day}}. I know this can be somewhat disturbing, but we hope you will bear with it for a short while. As all of you know, we are {{expanding our office space}} to get ready for the expansion that is expected to happen {{early next year}}. The construction of the new offices will be {{completed by next week}}, so we are planning to {{interview candidates for the new project}} starting the Monday after next.",
