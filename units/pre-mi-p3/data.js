@@ -59,7 +59,18 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W: Hi, Mr. Joyce. This is Sally Walker calling from Frohman Publishing. My company has a {{three-page text}} that we need {{translated into Chinese}}. I know you sometimes do these kinds of {{short-term jobs}} for our company.\nM: Yeah, I would be happy to. However, you should know that it is my policy to be {{paid in advance}}. Is that OK?\nW: That's no problem. I'll {{transfer the money}} into your bank account immediately. The {{deadline for this translation}} hasn't been decided yet. Once I know, I will inform you.\nM: Thank you for your understanding. Please e-mail me the document. I'll do my best.",
+                "hints": {
+                  "three-page text": "t____-____ t___",
+                  "translated into Chinese": "t_________ i___ C______",
+                  "short-term jobs": "s____-____ j___",
+                  "paid in advance": "p___ i_ a______",
+                  "transfer the money": "t_______ t__ m____",
+                  "deadline for this translation": "d_______ f__ t___ t__________"
+                }
+              }
             },
             {
               "id": "p3-35",
@@ -108,7 +119,18 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W: Good morning, James. Here is a copy of your {{expense report}} from last month's {{business trip}} to Tokyo.\nM: Thanks, Mary. Oh, while you're here, can you {{leave a message}} in this get-well-soon card for Bryce? He had {{knee surgery}} yesterday and I was thinking this card might cheer him up.\nW: Oh, did he? I didn't even know he was in the hospital. I was out of town yesterday. Is it serious?\nM: Not that I know of. But he said he had to {{stay in the hospital}} for a few days. I'm planning on {{visiting him this evening}} after work.",
+                "hints": {
+                  "expense report": "e______ r_____",
+                  "business trip": "b_______ t___",
+                  "leave a message": "l____ a m______",
+                  "knee surgery": "k___ s______",
+                  "stay in the hospital": "s___ i_ t__ h_______",
+                  "visiting him this evening": "v_______ h__ t___ e______"
+                }
+              }
             },
             {
               "id": "p3-38",
@@ -156,7 +178,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W: I need to talk to you about the {{interior decorations}} we are carrying out at the Carleton's property. They are a {{major client}}, so we need to make sure that they are completely satisfied. Have you consulted with them about the furniture for the {{master bedroom}}?\nM: I have. They agreed on all of our plans except for the choice for the master bed. They're worried it is too big and will occupy {{too much space}}, so I'm looking for {{something smaller}} that still fits the color scheme of the room.\nW: OK. I was planning on ordering all the furniture today, but I think we'll have to wait until we {{get their permission}}.",
+                "hints": {
+                  "interior decorations": "i_______ d__________",
+                  "major client": "m____ c_____",
+                  "master bedroom": "m_____ b______",
+                  "too much space": "t__ m___ s____",
+                  "something smaller": "s________ s______",
+                  "get their permission": "g__ t____ p_________"
+                }
+              }
             },
             {
               "id": "p3-41",
@@ -205,7 +238,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W: Hi, I'd like to {{adopt a pet}} that doesn't have a home. I live alone and feel that a dog would be great company.\nM: You came to the right place. We have many cute dogs here who were {{rescued from the street}} and don't have a home. What kind of dog are you looking for specifically?\nW: Well, my house is not that big, so I was hoping for a dog {{small enough}} to {{hold in my lap}}.\nM: All right. Before we can allow you to adopt a dog, we need you to {{complete some official paperwork}}. If you have a seat in the lobby, I'll {{bring you the documents}} immediately.",
+                "hints": {
+                  "adopt a pet": "a____ a p__",
+                  "rescued from the street": "r______ f___ t__ s_____",
+                  "small enough": "s____ e_____",
+                  "hold in my lap": "h___ i_ m_ l__",
+                  "complete some official paperwork": "c_______ s___ o_______ p________",
+                  "bring you the documents": "b____ y__ t__ d________"
+                }
+              }
             },
             {
               "id": "p3-44",
@@ -254,7 +298,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M: Hello, this is David Wright. I represent the guitar player Joe Jackson, who will be {{performing at your venue}} this weekend. I wanted to remind you that Mr. Jackson requests that {{no cameras be allowed}} during the duration of his performance.\nW: Yes, I remember. We have {{posted flyers}} at the entrance prohibiting cameras and have asked our staff to remind guests that {{photography is not allowed}}.\nM: Thank you for your cooperation. As you know, Mr. Jackson is very sensitive when he plays.\nW: I'll {{make an announcement}} onstage before the show to inform the audience one more time {{about this restriction}}.",
+                "hints": {
+                  "performing at your venue": "p_________ a_ y___ v____",
+                  "no cameras be allowed": "n_ c______ b_ a______",
+                  "posted flyers": "p_____ f_____",
+                  "photography is not allowed": "p__________ i_ n__ a______",
+                  "make an announcement": "m___ a_ a___________",
+                  "about this restriction": "a____ t___ r__________"
+                }
+              }
             },
             {
               "id": "p3-47",
@@ -302,7 +357,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M: Hi, Kelly. Did you see our {{advertisement}} in this month's issue of Fishing Fanatic? The accompanying graphic shows how our {{fishing rods}} are {{stronger than any other product}} on the market.\nW: Yeah, I saw it this morning. I'm hoping the advertisement will help convince customers to purchase our {{newest line of fishing rods}}.\nM: I'm sure it will. I'll get in touch with the {{advertising agency}} and request that the ad be placed in {{other magazines}} as well.",
+                "hints": {
+                  "advertisement": "a____________",
+                  "fishing rods": "f______ r___",
+                  "stronger than any other product": "s_______ t___ a__ o____ p______",
+                  "newest line of fishing rods": "n_____ l___ o_ f______ r___",
+                  "advertising agency": "a__________ a_____",
+                  "other magazines": "o____ m________"
+                }
+              }
             },
             {
               "id": "p3-50",
@@ -355,7 +421,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M1: Heights Department Store, Michael speaking, how can I help you?\nW: Hi, this is Sarah. I purchased a Regan {{cashmere coat}} from you {{two weeks ago}}, but I {{still haven't received it}} yet. I was told that I'd get it in {{2–3 days}}.\nM1: Hold on a second, you'll need to speak with a representative from the Regan boutique. I'll {{transfer your call}}.\nW: No problem.\nM2: Hello, this is Regan Luxury Boutique, Brian speaking, what can I help you with?\nW: Yes, Brian, this is Sarah. I bought a coat from you two weeks ago and I'm wondering what happened to the shipment.\nM2: Oh, hello Sarah, I'm sorry to hear that you haven't received it yet. Let me check the computer here. Can you give me your {{full name}}?\nW: Sure, it's Sarah Jane Park.",
+                "hints": {
+                  "cashmere coat": "c_______ c___",
+                  "two weeks ago": "t__ w____ a__",
+                  "still haven't received it": "s____ h____'_ r_______ i_",
+                  "2–3 days": "2–3 d___",
+                  "transfer your call": "t_______ y___ c___",
+                  "full name": "f___ n___"
+                }
+              }
             },
             {
               "id": "p3-53",
@@ -406,7 +483,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M: Hi, Mrs. West. Everything is setup for your {{anniversary party}} tonight. If you can arrive at about {{6:00 P.M.}}, that would be great.\nW: 6:00 P.M.? I have {{meetings until 8:00 P.M.}} tonight. You know we are {{merging with another company}} at the moment; it's a very important time for our company.\nM: Oh no... I've scheduled the band to play from six to ten o'clock. And dinner will be served at seven o'clock.\nW: Well, I wish you would have told me about this earlier.\nM: But it's your fifth year anniversary party...\nW: OK. I will {{cancel my last meeting}} tonight and {{arrive around six thirty}}. So don't worry; everything will be fine. I will just be a little late.",
+                "hints": {
+                  "anniversary party": "a__________ p____",
+                  "6:00 P.M.": "6:0_ P.M.",
+                  "meetings until 8:00 P.M.": "m_______ u____ 8:0_ P.M.",
+                  "merging with another company": "m______ w___ a______ c______",
+                  "cancel my last meeting": "c_____ m_ l___ m______",
+                  "arrive around six thirty": "a_____ a_____ s__ t_____"
+                }
+              }
             },
             {
               "id": "p3-56",
@@ -456,7 +544,18 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M: Hi, Susan. This is Rob. Did you get the {{flowers I sent you}}?\nW: Yes, I did, but unfortunately, I'm {{allergic to sunflowers}}. I had to {{go to the hospital}} because they were in my office for several hours.\nM: Oh, I thought you would like them.\nW: You know I'm {{allergic to pollen}} Rob. How could you forget? You should take me to {{dinner tomorrow night}} to apologize.\nM: OK. I will! I'll take you {{somewhere nice}}. Sorry about the flowers!",
+                "hints": {
+                  "flowers I sent you": "f______ I s___ y__",
+                  "allergic to sunflowers": "a_______ t_ s_________",
+                  "go to the hospital": "g_ t_ t__ h_______",
+                  "allergic to pollen": "a_______ t_ p_____",
+                  "dinner tomorrow night": "d_____ t_______ n____",
+                  "somewhere nice": "s________ n___"
+                }
+              }
             },
             {
               "id": "p3-59",
@@ -506,7 +605,18 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": ""
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M1: Hi Bob, hi Karen. The reason I called you in is to talk about the {{budget for the last two months}}. This biggest issue is that our {{entertainment expenses}} are way too high. I think we need to {{reduce the amount}} we are spending on company lunches and dinners.\nW: Yes, I agree. I think we need to start {{paying for our own lunches}}.\nM2: I agree with both of you, but I think we need to keep {{entertaining clients}}. I think if we pay for our own lunches, then that will leave money to take clients out for dinner.\nM1: That's a pretty good idea Bob. Karen, does that sound OK with you?\nW: I think that's a great compromise Bob. I will make a {{monthly budget plan}} and e-mail it to you this afternoon.",
+                "hints": {
+                  "budget for the last two months": "b_____ f__ t__ l___ t__ m_____",
+                  "entertainment expenses": "e____________ e_______",
+                  "reduce the amount": "r_____ t__ a_____",
+                  "paying for our own lunches": "p_____ f__ o__ o__ l______",
+                  "entertaining clients": "e___________ c______",
+                  "monthly budget plan": "m______ b_____ p___"
+                }
+              }
             },
             {
               "id": "p3-62",
@@ -557,7 +667,18 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "graphic": "assets/images/g62.png"
+              "graphic": "assets/images/g62.png",
+              "dictation": {
+                "text": "W: Do you know why the {{lifts will be out of order}} next week?\nM: Last week, Harriet saw that there were some inspectors in the building next door. Our {{maintenance checks}} aren't up to date so if we get inspected, the building manager might be in trouble.\nW: Oh, OK. But did you see the {{time schedule}}? The busiest wing in the hospital will be {{closed from 8-9 A.M.}} So many people will be arriving to work at that time. I don't understand why they would schedule the North Wing repair at that time.\nM: Hmm... Yes, you're right. I think we should talk to Dr. Franklin about this. I'm sure he can get the {{schedule changed}}.\nW: I better do it now so the technicians have {{time to reschedule}}.",
+                "hints": {
+                  "lifts will be out of order": "l____ w___ b_ o__ o_ o____",
+                  "maintenance checks": "m__________ c_____",
+                  "time schedule": "t___ s_______",
+                  "closed from 8-9 A.M.": "c_____ f___ 8-_ A.M.",
+                  "schedule changed": "s_______ c______",
+                  "time to reschedule": "t___ t_ r_________"
+                }
+              }
             },
             {
               "id": "p3-65",
@@ -609,7 +730,18 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "graphic": "assets/images/g65.png"
+              "graphic": "assets/images/g65.png",
+              "dictation": {
+                "text": "W: Good morning, this is Hardy's All Purpose. How can I help you?\nM: Hello. I picked up a {{camping pack}} this morning but it's {{missing some of the items}}.\nW: Do you know which items aren't there?\nM: I have the {{mats, sleeping bags and the carry bag}}. I thought there was supposed to be {{one more item}} in there.\nW: Ah yes, I know what it is. Are you able to drop in the store today? I will give you a {{15% refund}} because of the mistake.\nM: Oh, really? That's very kind of you. I'll {{come this afternoon}} and pick it up.",
+                "hints": {
+                  "camping pack": "c______ p___",
+                  "missing some of the items": "m______ s___ o_ t__ i____",
+                  "mats, sleeping bags and the carry bag": "m___, s_______ b___ a__ t__ c____ b__",
+                  "one more item": "o__ m___ i___",
+                  "15% refund": "1_% r_____",
+                  "come this afternoon": "c___ t___ a________"
+                }
+              }
             },
             {
               "id": "p3-68",
@@ -660,7 +792,18 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "graphic": "assets/images/g68.png"
+              "graphic": "assets/images/g68.png",
+              "dictation": {
+                "text": "M: Hi, I have a carpet that is identical to this one here. I {{need it cleaned}} as I'm going to be {{selling my office}} soon. There are 3 rooms.\nW: {{Three rooms}} of that carpet would cost {{seven-hundred and fifty}}.\nM: Oh really? I thought you were advertising a {{15% discount}} on all your carpets?\nW: That discount only covers our frieze and shag pile carpets.\nM: Hmm... I see. OK. I will need some time to {{think about it}} and I will come back.",
+                "hints": {
+                  "need it cleaned": "n___ i_ c______",
+                  "selling my office": "s______ m_ o_____",
+                  "Three rooms": "T____ r____",
+                  "seven-hundred and fifty": "s____-_______ a__ f____",
+                  "15% discount": "1_% d_______",
+                  "think about it": "t____ a____ i_"
+                }
+              }
             }
           ]
         }
