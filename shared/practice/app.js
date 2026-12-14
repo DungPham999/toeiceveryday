@@ -72,15 +72,26 @@ function makeHint(answer){
  }).join(" ");
 }
 
-function dictationState(q){
- if(!q?.dictation?.text)return null;
- const key=String(q.n);
+const dictationKey=target=>target?.n!=null?String(target.n):`set:${String(target?.id??"")}`;
+
+function dictationState(target,keyOverride){
+ if(!target?.dictation?.text)return null;
+ const key=keyOverride||dictationKey(target);
  if(dictationDone.has(key))return "correct";
  if(dictationLocked.has(key))return "wrong";
  const st=dictationStatus[key]||[];
  if(st.some(x=>x==="wrong"))return "wrong";
  if((dictationAnswers[key]||[]).some(x=>String(x||"").trim()))return "started";
  return "todo";
+}
+
+function collectDictationUnits(){
+ const units=[];
+ exercises.forEach(e=>items(e).forEach(it=>{
+   if(it?.dictation?.text)units.push({target:it,key:dictationKey(it),e,it});
+   (it.questions||[]).forEach(q=>{if(q?.dictation?.text)units.push({target:q,key:dictationKey(q),e,it})});
+ }));
+ return units;
 }
 
 function saveDictation(){
@@ -107,7 +118,7 @@ function saveDictation(){
  .dictation-box{margin-top:14px;padding:16px;border:1px solid #ead7b5;border-radius:14px;background:#fffaf3}
  .dictation-title{font-weight:800;color:#8b4b00;margin-bottom:6px}
  .dictation-note{font-size:13px;color:#796957;margin-bottom:14px}
- .dictation-script{font-size:17px;line-height:2.35}
+ .dictation-script{font-size:17px;line-height:2.35;white-space:pre-wrap}
  .dictation-blank-wrap{display:inline-flex;flex-direction:column;vertical-align:middle;margin:0 4px;min-width:105px}
  .dictation-inline-input{width:100%;min-width:105px;box-sizing:border-box;border:0;border-bottom:2px solid #c6a66e;background:transparent;
    text-align:center;font-size:16px;padding:2px 5px;outline:none}
@@ -207,7 +218,15 @@ drawWave();
        (!dictationOpen.has(key) && (!q?.dictation?.text || dictationDone.has(key) || dictationRevealed.has(key)))
      )showScript();
    }else if([3,4].includes(part)&&checked.has(currentItem.id)){
-     showScript();
+     const key=dictationKey(currentItem);
+     const hasDictation=!!currentItem?.dictation?.text;
+     // Part 3–4: một Dictation cho cả conversation/talk. Khi đang làm thì ẩn full script.
+     // Nếu không có Dictation, hoặc đã bỏ qua/hoàn thành/khóa, script hoạt động như bình thường.
+     if(
+       !hasDictation ||
+       dictationLocked.has(key) ||
+       (!dictationOpen.has(key) && (dictationDone.has(key) || dictationRevealed.has(key)))
+     )showScript();
    }
 } else if([6,7].includes(part)){
   $("passageWrap").classList.remove("hidden");
@@ -230,9 +249,10 @@ drawWave();
 }
 }
 
-function renderDictation(q,card){
- if(!q?.dictation?.text)return;
- const key=String(q.n);
+function renderDictation(target,card,keyOverride){
+ if(!target?.dictation?.text)return;
+ const key=keyOverride||dictationKey(target);
+ const dictation=target.dictation;
 
  const topActions=document.createElement("div");
  topActions.className="dictation-actions-top";
@@ -288,7 +308,7 @@ function renderDictation(q,card){
  const script=document.createElement("div");
  script.className="dictation-script";
 
- const parts=parseDictation(q.dictation.text);
+ const parts=parseDictation(dictation.text);
  if(!dictationAnswers[key])dictationAnswers[key]=[];
  if(!dictationStatus[key])dictationStatus[key]=[];
 
@@ -300,6 +320,8 @@ function renderDictation(q,card){
 
    const wrap=document.createElement("span");
    wrap.className="dictation-blank-wrap";
+   // Cụm P3–P4 có thể dài hơn keyword P1–P2, nên nới ô vừa đủ nhưng không chiếm cả dòng.
+   wrap.style.minWidth=Math.max(105,Math.min(280,part.answer.length*9+24))+"px";
 
    const input=document.createElement("input");
    input.type="text";
@@ -327,7 +349,7 @@ function renderDictation(q,card){
    if(status==="wrong"){
      const hint=document.createElement("span");
      hint.className="dictation-hint";
-     hint.textContent=q.dictation.hints?.[part.answer]||makeHint(part.answer);
+     hint.textContent=dictation.hints?.[part.answer]||makeHint(part.answer);
      wrap.appendChild(hint);
    }
 
@@ -428,6 +450,19 @@ function questions(){
    if(qc&&q.dictation?.text)renderDictation(q,card);
    area.appendChild(card)
  });
+
+ // Part 3–4: sau khi Check 3 câu trắc nghiệm, hiện một Dictation duy nhất cho toàn bộ conversation/talk.
+ if([3,4].includes(part)&&checked.has(currentItem.id)&&currentItem?.dictation?.text){
+   const card=document.createElement("div");
+   card.className="question-card dictation-set-card";
+   const top=document.createElement("div");top.className="q-title-row";
+   const title=document.createElement("div");title.className="q-title";
+   title.textContent=part===3?"Listening Dictation – Conversation":"Listening Dictation – Talk";
+   top.appendChild(title);card.appendChild(top);
+   renderDictation(currentItem,card,dictationKey(currentItem));
+   area.appendChild(card);
+ }
+
  if([3,4,6,7].includes(part)&&!checked.has(currentItem.id)){
    const w=document.createElement("div");w.className="check-wrap";const b=document.createElement("button");b.className="check-btn";b.disabled=!itemDone(currentItem);b.textContent=itemDone(currentItem)?"Check":`Chọn đủ ${currentItem.questions.length} câu để Check`;
    b.onclick=()=>{if(itemDone(currentItem)){checked.add(currentItem.id);save();questions();source();dots()}};w.appendChild(b);area.appendChild(w)
@@ -454,8 +489,8 @@ function palette(){
  if(accuracyText)accuracyText.textContent=`Tỷ lệ đúng: ${accuracy.toFixed(2).replace(".",",")}% (${c}/${totalChecked} câu đã kiểm tra)`;
  if(accuracyBar)accuracyBar.style.width=accuracy+"%";
 
- const dictQs=all.filter(x=>x.q?.dictation?.text);
- if(dictQs.length){
+ const dictUnits=collectDictationUnits();
+ if(dictUnits.length){
    let ds=$("dictationStats");
    if(!ds){
      ds=document.createElement("div");
@@ -464,26 +499,30 @@ function palette(){
      $("paletteSections").parentNode.insertBefore(ds,$("paletteSections"));
    }
    let dc=0,dw=0;
-   dictQs.forEach(x=>{
-     const state=dictationState(x.q);
+   dictUnits.forEach(x=>{
+     const state=dictationState(x.target,x.key);
      if(state==="correct")dc++;
      else if(state==="wrong")dw++;
    });
    const attempted=dc+dw;
    const da=attempted?dc/attempted*100:0;
-   ds.innerHTML=`<b>DICTATION</b><br>✓ ${dc} đúng · ✗ ${dw} sai · ${dictQs.length-attempted} chưa hoàn thành<br>Tỷ lệ đúng: ${da.toFixed(2).replace(".",",")}%`;
+   ds.innerHTML=`<b>DICTATION</b><br>✓ ${dc} đúng · ✗ ${dw} sai · ${dictUnits.length-attempted} chưa hoàn thành<br>Tỷ lệ đúng: ${da.toFixed(2).replace(".",",")}%`;
+ }else{
+   $("dictationStats")?.remove();
  }
 
  const box=$("paletteSections");box.innerHTML="";
  parts.forEach(p=>{let sec=document.createElement("section");sec.className="palette-section";sec.innerHTML=`<h3>Part ${p}</h3>`;
    exs(p).forEach((e,ei)=>{let lab=document.createElement("div");lab.className="palette-exercise";lab.textContent=e.label||`Exercise ${ei+1}`;sec.appendChild(lab);let grid=document.createElement("div");grid.className="palette-grid";
-     items(e).forEach((it,ii)=>it.questions.forEach(q=>{
+     items(e).forEach((it,ii)=>it.questions.forEach((q,qi)=>{
        let b=document.createElement("button");b.className="palette-tile";
        const num=document.createElement("span");num.textContent=q.n;b.appendChild(num);
        if(correct(q,it,e))b.classList.add("correct");else if(wrong(q,it,e))b.classList.add("wrong");else b.classList.add("todo");
        if(marked.has(q.n))b.classList.add("marked");
-       if(q?.dictation?.text){
-         const d=document.createElement("span"),state=dictationState(q);
+       // P1–P2: badge theo câu. P3–P4: một Dictation/set, badge đặt ở câu đầu của nhóm.
+       const dictTarget=q?.dictation?.text?q:(qi===0&&it?.dictation?.text?it:null);
+       if(dictTarget){
+         const d=document.createElement("span"),state=dictationState(dictTarget,dictationKey(dictTarget));
          d.className="dictation-badge "+(state==="correct"?"correct":state==="wrong"?"wrong":"todo");
          d.textContent=state==="correct"?"D✓":state==="wrong"?"D✗":"D";
          b.appendChild(d);
