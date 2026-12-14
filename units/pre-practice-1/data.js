@@ -29,7 +29,16 @@ window.PRACTICE_DATA = {
                 "(B) Some books are being placed on a cart.",
                 "(C) The people are kneeling in front of a shelf.",
                 "(D) The people are visiting a library."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The people are watching a {{presentation}}.\n(B) Some books are being placed on a {{cart}}.\n(C) The people are kneeling in front of a {{shelf}}.\n(D) The people are visiting a {{library}}.",
+                "hints": {
+                  "presentation": "p___________",
+                  "cart": "c___",
+                  "shelf": "s____",
+                  "library": "l______"
+                }
+              }
             },
             {
               "number": 2,
@@ -48,7 +57,16 @@ window.PRACTICE_DATA = {
                 "(B) The women are walking together.",
                 "(C) One of the women is removing an item from her purse.",
                 "(D) One of the women is drinking from a coffee cup."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) The women are {{facing}} each other.\n(B) The women are {{walking}} together.\n(C) One of the women is removing an item from her {{purse}}.\n(D) One of the women is drinking from a {{coffee}} cup.",
+                "hints": {
+                  "facing": "f_____",
+                  "walking": "w______",
+                  "purse": "p____",
+                  "coffee": "c_____"
+                }
+              }
             },
             {
               "number": 3,
@@ -67,7 +85,16 @@ window.PRACTICE_DATA = {
                 "(B) They’re waiting in line at a checkout counter.",
                 "(C) One of the men is pointing at some flowers.",
                 "(D) They’re selecting some fruits and vegetables."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) One of the men is emptying out a plastic {{bag}}.\n(B) They’re waiting in line at a checkout {{counter}}.\n(C) One of the men is pointing at some {{flowers}}.\n(D) They’re selecting some fruits and {{vegetables}}.",
+                "hints": {
+                  "bag": "b__",
+                  "counter": "c______",
+                  "flowers": "f______",
+                  "vegetables": "v_________"
+                }
+              }
             },
             {
               "number": 4,
@@ -86,7 +113,16 @@ window.PRACTICE_DATA = {
                 "(B) The woman is leaning against a windowsill.",
                 "(C) Some cabinets have been opened at a workstation.",
                 "(D) The woman is reading a billboard."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Some {{plants}} have been arranged in a row.\n(B) The woman is leaning against a {{windowsill}}.\n(C) Some {{cabinets}} have been opened at a workstation.\n(D) The woman is reading a {{billboard}}.",
+                "hints": {
+                  "plants": "p_____",
+                  "windowsill": "w_________",
+                  "cabinets": "c_______",
+                  "billboard": "b________"
+                }
+              }
             },
             {
               "number": 5,
@@ -105,7 +141,16 @@ window.PRACTICE_DATA = {
                 "(B) Ducks are swimming in a lake.",
                 "(C) A bridge crosses over a river.",
                 "(D) Some trees border a pond."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) A house overlooks a fishing {{pier}}.\n(B) {{Ducks}} are swimming in a lake.\n(C) A {{bridge}} crosses over a river.\n(D) Some trees border a {{pond}}.",
+                "hints": {
+                  "pier": "p___",
+                  "Ducks": "D____",
+                  "bridge": "b_____",
+                  "pond": "p___"
+                }
+              }
             },
             {
               "number": 6,
@@ -124,7 +169,16 @@ window.PRACTICE_DATA = {
                 "(B) One of the women is holding a notebook under her arm.",
                 "(C) One of the women is standing in the doorway.",
                 "(D) One of the women is posting a sign on the wall."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) One of the women is picking up a {{suitcase}}.\n(B) One of the women is holding a {{notebook}} under her arm.\n(C) One of the women is standing in the {{doorway}}.\n(D) One of the women is posting a {{sign}} on the wall.",
+                "hints": {
+                  "suitcase": "s_______",
+                  "notebook": "n_______",
+                  "doorway": "d______",
+                  "sign": "s___"
+                }
+              }
             }
           ]
         }
@@ -154,7 +208,15 @@ window.PRACTICE_DATA = {
                 "(A) The local park is nice",
                 "(B) Behind the office building",
                 "(C) During his commute to work"
-              ]
+              ],
+              "dictation": {
+                "text": "{{Where}} is the {{parking garage}}?\n(A) The local park is nice\n(B) {{Behind the office building}}\n(C) During his commute to work",
+                "hints": {
+                  "Where": "W____",
+                  "parking garage": "p______ g_____",
+                  "Behind the office building": "B_____ t__ o_____ b_______"
+                }
+              }
             },
             {
               "number": 8,
@@ -171,7 +233,15 @@ window.PRACTICE_DATA = {
                 "(A) No, I ordered five.",
                 "(B) Sometime next month.",
                 "(C) On top of the cabinet."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When}} will the {{design team meet}}?\n(A) No, I ordered five.\n(B) {{Sometime next month}}.\n(C) On top of the cabinet.",
+                "hints": {
+                  "When": "W___",
+                  "design team meet": "d_____ t___ m___",
+                  "Sometime next month": "S_______ n___ m____"
+                }
+              }
             },
             {
               "number": 9,
@@ -188,7 +258,15 @@ window.PRACTICE_DATA = {
                 "(A) Mr. Lee’s responsible for that.",
                 "(B) Can I pay with my credit card?",
                 "(C) There’s a sales event at the store."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who’s}} {{in charge of training the new salespeople}}?\n(A) Mr. Lee’s {{responsible for that}}.\n(B) Can I pay with my credit card?\n(C) There’s a sales event at the store.",
+                "hints": {
+                  "Who’s": "W__’_",
+                  "in charge of training the new salespeople": "i_ c_____ o_ t_______ t__ n__ s__________",
+                  "responsible for that": "r__________ f__ t___"
+                }
+              }
             },
             {
               "number": 10,
@@ -205,7 +283,15 @@ window.PRACTICE_DATA = {
                 "(A) On the eighteenth floor.",
                 "(B) An apartment complex.",
                 "(C) I shop there on the weekends."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What}} are they {{building near the shopping center}}?\n(A) On the eighteenth floor.\n(B) An {{apartment complex}}.\n(C) I shop there on the weekends.",
+                "hints": {
+                  "What": "W___",
+                  "building near the shopping center": "b_______ n___ t__ s_______ c_____",
+                  "apartment complex": "a________ c______"
+                }
+              }
             },
             {
               "number": 11,
@@ -222,7 +308,15 @@ window.PRACTICE_DATA = {
                 "(A) I like that idea.",
                 "(B) By taxicab.",
                 "(C) It was excellent."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} did you {{like the meal}}?\n(A) I like that idea.\n(B) By taxicab.\n(C) It {{was excellent}}.",
+                "hints": {
+                  "How": "H__",
+                  "like the meal": "l___ t__ m___",
+                  "was excellent": "w__ e________"
+                }
+              }
             },
             {
               "number": 12,
@@ -239,7 +333,15 @@ window.PRACTICE_DATA = {
                 "(A) Yes, I'm sure.",
                 "(B) Because she wants me to work late.",
                 "(C) Do you have any stamps?"
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} did the {{manager e-mail you}}?\n(A) Yes, I'm sure.\n(B) Because she {{wants me to work late}}.\n(C) Do you have any stamps?",
+                "hints": {
+                  "Why": "W__",
+                  "manager e-mail you": "m______ e-____ y__",
+                  "wants me to work late": "w____ m_ t_ w___ l___"
+                }
+              }
             },
             {
               "number": 13,
@@ -256,7 +358,15 @@ window.PRACTICE_DATA = {
                 "(A) Our biggest customers.",
                 "(B) Can I join you?",
                 "(C) It went very well."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} did your {{presentation for the client go}}?\n(A) Our biggest customers.\n(B) Can I join you?\n(C) It {{went very well}}.",
+                "hints": {
+                  "How": "H__",
+                  "presentation for the client go": "p___________ f__ t__ c_____ g_",
+                  "went very well": "w___ v___ w___"
+                }
+              }
             },
             {
               "number": 14,
@@ -273,7 +383,15 @@ window.PRACTICE_DATA = {
                 "(A) The prices are all displayed.",
                 "(B) Because we're waiting for a storm to pass.",
                 "(C) Two hours and forty-five minutes."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} is the {{flight delayed}}?\n(A) The prices are all displayed.\n(B) Because we're {{waiting for a storm to pass}}.\n(C) Two hours and forty-five minutes.",
+                "hints": {
+                  "Why": "W__",
+                  "flight delayed": "f_____ d______",
+                  "waiting for a storm to pass": "w______ f__ a s____ t_ p___"
+                }
+              }
             },
             {
               "number": 15,
@@ -290,7 +408,15 @@ window.PRACTICE_DATA = {
                 "(A) The printer is down that hall.",
                 "(B) Because some updates are being installed.",
                 "(C) Next year’s computer seminar."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} is my {{computer so slow today}}?\n(A) The printer is down that hall.\n(B) Because some {{updates are being installed}}.\n(C) Next year’s computer seminar.",
+                "hints": {
+                  "Why": "W__",
+                  "computer so slow today": "c_______ s_ s___ t____",
+                  "updates are being installed": "u______ a__ b____ i________"
+                }
+              }
             },
             {
               "number": 16,
@@ -307,7 +433,15 @@ window.PRACTICE_DATA = {
                 "(A) The overnight workers will do it.",
                 "(B) No, I haven’t gone yet.",
                 "(C) To make room for more items."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who’s}} going to {{stock these shelves}}?\n(A) The {{overnight workers will do it}}.\n(B) No, I haven’t gone yet.\n(C) To make room for more items.",
+                "hints": {
+                  "Who’s": "W__’_",
+                  "stock these shelves": "s____ t____ s______",
+                  "overnight workers will do it": "o________ w______ w___ d_ i_"
+                }
+              }
             },
             {
               "number": 17,
@@ -324,7 +458,15 @@ window.PRACTICE_DATA = {
                 "(A) About two pages long.",
                 "(B) It had some interesting articles.",
                 "(C) Please seal the envelope."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What}} did you {{think of the company newsletter}}?\n(A) About two pages long.\n(B) It {{had some interesting articles}}.\n(C) Please seal the envelope.",
+                "hints": {
+                  "What": "W___",
+                  "think of the company newsletter": "t____ o_ t__ c______ n_________",
+                  "had some interesting articles": "h__ s___ i__________ a_______"
+                }
+              }
             },
             {
               "number": 18,
@@ -341,7 +483,15 @@ window.PRACTICE_DATA = {
                 "(A) The company newsletter.",
                 "(B) I’ve prepared some questions.",
                 "(C) Three candidates."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How many}} {{people did you interview}}?\n(A) The company newsletter.\n(B) I’ve prepared some questions.\n(C) {{Three candidates}}.",
+                "hints": {
+                  "How many": "H__ m___",
+                  "people did you interview": "p_____ d__ y__ i________",
+                  "Three candidates": "T____ c_________"
+                }
+              }
             },
             {
               "number": 19,
@@ -358,7 +508,15 @@ window.PRACTICE_DATA = {
                 "(A) Two weeks ago.",
                 "(B) It’s just been signed.",
                 "(C) He found a different job."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} did Mr. Harrison {{resign from his position}}?\n(A) Two weeks ago.\n(B) It’s just been signed.\n(C) He {{found a different job}}.",
+                "hints": {
+                  "Why": "W__",
+                  "resign from his position": "r_____ f___ h__ p_______",
+                  "found a different job": "f____ a d________ j__"
+                }
+              }
             },
             {
               "number": 20,
@@ -375,7 +533,15 @@ window.PRACTICE_DATA = {
                 "(A) They talked about the upcoming merger.",
                 "(B) Just a light breakfast.",
                 "(C) The Greendale Company representative."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Which}} {{client are we meeting with tomorrow morning}}?\n(A) They talked about the upcoming merger.\n(B) Just a light breakfast.\n(C) The {{Greendale Company representative}}.",
+                "hints": {
+                  "Which": "W____",
+                  "client are we meeting with tomorrow morning": "c_____ a__ w_ m______ w___ t_______ m______",
+                  "Greendale Company representative": "G________ C______ r_____________"
+                }
+              }
             },
             {
               "number": 21,
@@ -392,7 +558,15 @@ window.PRACTICE_DATA = {
                 "(A) Actually, only the charts are in color.",
                 "(B) It’s in the file cabinet.",
                 "(C) The company newsletter."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Where}} did you {{put my copy of our project proposal}}?\n(A) Actually, only the charts are in color.\n(B) It’s {{in the file cabinet}}.\n(C) The company newsletter.",
+                "hints": {
+                  "Where": "W____",
+                  "put my copy of our project proposal": "p__ m_ c___ o_ o__ p______ p_______",
+                  "in the file cabinet": "i_ t__ f___ c______"
+                }
+              }
             },
             {
               "number": 22,
@@ -409,7 +583,15 @@ window.PRACTICE_DATA = {
                 "(A) Alyssa can do it.",
                 "(B) The conference registration fee.",
                 "(C) Yes, we’ve got them all."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who}} {{knows how to start the conference call}}?\n(A) {{Alyssa can do it}}.\n(B) The conference registration fee.\n(C) Yes, we’ve got them all.",
+                "hints": {
+                  "Who": "W__",
+                  "knows how to start the conference call": "k____ h__ t_ s____ t__ c_________ c___",
+                  "Alyssa can do it": "A_____ c__ d_ i_"
+                }
+              }
             },
             {
               "number": 23,
@@ -426,7 +608,15 @@ window.PRACTICE_DATA = {
                 "(A) Leave them on my desk.",
                 "(B) No, they shouldn’t.",
                 "(C) Around four thirty."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What}} should I {{do with the extra training materials}}?\n(A) {{Leave them on my desk}}.\n(B) No, they shouldn’t.\n(C) Around four thirty.",
+                "hints": {
+                  "What": "W___",
+                  "do with the extra training materials": "d_ w___ t__ e____ t_______ m________",
+                  "Leave them on my desk": "L____ t___ o_ m_ d___"
+                }
+              }
             },
             {
               "number": 24,
@@ -443,7 +633,15 @@ window.PRACTICE_DATA = {
                 "(A) Please group the shirts by price.",
                 "(B) About two hours long.",
                 "(C) I just saw Alexi with them."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who’s}} {{leading today’s tour group}}?\n(A) Please group the shirts by price.\n(B) About two hours long.\n(C) I just {{saw Alexi with them}}.",
+                "hints": {
+                  "Who’s": "W__’_",
+                  "leading today’s tour group": "l______ t____’_ t___ g____",
+                  "saw Alexi with them": "s__ A____ w___ t___"
+                }
+              }
             },
             {
               "number": 25,
@@ -460,7 +658,15 @@ window.PRACTICE_DATA = {
                 "(A) Yes, you can leave it on the floor.",
                 "(B) At eleven o’clock.",
                 "(C) We have a party of 25 coming in."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How many}} {{servers do we need waiting tables}} on Saturday?\n(A) Yes, you can leave it on the floor.\n(B) At eleven o’clock.\n(C) We have a {{party of 25 coming in}}.",
+                "hints": {
+                  "How many": "H__ m___",
+                  "servers do we need waiting tables": "s______ d_ w_ n___ w______ t_____",
+                  "party of 25 coming in": "p____ o_ 2_ c_____ i_"
+                }
+              }
             },
             {
               "number": 26,
@@ -477,7 +683,15 @@ window.PRACTICE_DATA = {
                 "(A) I still have a month left of school.",
                 "(B) It’s been here since last winter.",
                 "(C) Of course I’d be willing to do that."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When}} will you be {{available to start the position}}?\n(A) I still have a {{month left of school}}.\n(B) It’s been here since last winter.\n(C) Of course I’d be willing to do that.",
+                "hints": {
+                  "When": "W___",
+                  "available to start the position": "a________ t_ s____ t__ p_______",
+                  "month left of school": "m____ l___ o_ s_____"
+                }
+              }
             },
             {
               "number": 27,
@@ -494,7 +708,15 @@ window.PRACTICE_DATA = {
                 "(A) Could you turn the volume down please?",
                 "(B) Yes, an auto repair shop.",
                 "(C) I like mystery novels."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What kinds}} of {{audiobooks do you listen to}}?\n(A) Could you turn the volume down please?\n(B) Yes, an auto repair shop.\n(C) I {{like mystery novels}}.",
+                "hints": {
+                  "What kinds": "W___ k____",
+                  "audiobooks do you listen to": "a_________ d_ y__ l_____ t_",
+                  "like mystery novels": "l___ m______ n_____"
+                }
+              }
             },
             {
               "number": 28,
@@ -511,7 +733,15 @@ window.PRACTICE_DATA = {
                 "(A) I haven’t been trained yet.",
                 "(B) Yes, he got a full-time job.",
                 "(C) I completely agree with you."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When}} do you want to {{work on this new project}}?\n(A) I {{haven’t been trained yet}}.\n(B) Yes, he got a full-time job.\n(C) I completely agree with you.",
+                "hints": {
+                  "When": "W___",
+                  "work on this new project": "w___ o_ t___ n__ p______",
+                  "haven’t been trained yet": "h____’_ b___ t______ y__"
+                }
+              }
             },
             {
               "number": 29,
@@ -528,7 +758,15 @@ window.PRACTICE_DATA = {
                 "(A) It’s not supposed to rain today.",
                 "(B) An exhibit on ancient Egypt.",
                 "(C) I see a long line of people over there."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Where’s}} the {{main entrance to the museum}}?\n(A) It’s not supposed to rain today.\n(B) An exhibit on ancient Egypt.\n(C) I {{see a long line of people over there}}.",
+                "hints": {
+                  "Where’s": "W____’_",
+                  "main entrance to the museum": "m___ e_______ t_ t__ m_____",
+                  "see a long line of people over there": "s__ a l___ l___ o_ p_____ o___ t____"
+                }
+              }
             },
             {
               "number": 30,
@@ -545,7 +783,15 @@ window.PRACTICE_DATA = {
                 "(A) It’s on the fifth floor.",
                 "(B) I thought it was on sale.",
                 "(C) We use a lot of paper for printing."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} can we {{cut office expenses}}?\n(A) It’s on the fifth floor.\n(B) I thought it was on sale.\n(C) We {{use a lot of paper for printing}}.",
+                "hints": {
+                  "How": "H__",
+                  "cut office expenses": "c__ o_____ e_______",
+                  "use a lot of paper for printing": "u__ a l__ o_ p____ f__ p_______"
+                }
+              }
             },
             {
               "number": 31,
@@ -562,7 +808,15 @@ window.PRACTICE_DATA = {
                 "(A) Didn’t you get a copy of the updated schedule?",
                 "(B) Yes, at the next station.",
                 "(C) There’s a repair shop on Lancaster Avenue."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} aren’t the {{trainees in the computer lab now}}?\n(A) Didn’t you {{get a copy of the updated schedule}}?\n(B) Yes, at the next station.\n(C) There’s a repair shop on Lancaster Avenue.",
+                "hints": {
+                  "Why": "W__",
+                  "trainees in the computer lab now": "t_______ i_ t__ c_______ l__ n__",
+                  "get a copy of the updated schedule": "g__ a c___ o_ t__ u______ s_______"
+                }
+              }
             }
           ]
         }
