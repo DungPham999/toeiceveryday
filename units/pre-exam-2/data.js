@@ -26,18 +26,18 @@ window.PRACTICE_DATA = {
               "script": [
                 "(A) There is one hand.",
                 "(B) This is a keyboard.",
-                "(C) This is a hoard.",
+                "(C) This is a board.",
                 "(D) There are two computers."
               ],
               "start": 85.34,
               "end": 104.53,
               "image": "assets/images/q01.png",
               "dictation": {
-                "text": "(A) There is one {{hand}}.\n(B) This is a {{keyboard}}.\n(C) This is a {{hoard}}.\n(D) There are two {{computers}}.",
+                "text": "(A) There is one {{hand}}.\n(B) This is a {{keyboard}}.\n(C) This is a {{board}}.\n(D) There are two {{computers}}.",
                 "hints": {
                   "hand": "h___",
                   "keyboard": "k_______",
-                  "hoard": "h____",
+                  "board": "b____",
                   "computers": "c________"
                 }
               }
