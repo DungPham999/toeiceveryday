@@ -1,7 +1,7 @@
 window.PRACTICE_DATA = {
   "title": "Pre-Exam 3",
   "storageKey": "practice-pre-exam-3",
-  "sourceNote": "Exam Master 3 – TOEIC PRE. Original MP3; estimated timestamps. Part 3 questions 62–70: temporary synthesized audio from supplied transcript because source MP3 appears to omit these sets. Reading explanations pending.",
+  "sourceNote": "Exam Master 3 – TOEIC PRE",
   "sections": [
     {
       "label": "Part 1",
