@@ -219,7 +219,22 @@
   "description": "Exercise 1-5",
   "status": "active"
 },
-    
+    {
+  "id": "pre-mi-p1",
+  "title": "Pre - Mini Test - Part 1",
+  "group": "Pre",
+  "parts": [1,2],
+  "description": "Practice Part 1 & 2",
+  "status": "active"
+},
+        {
+  "id": "pre-mi-p2",
+  "title": "Pre - Mini Test - Part 2",
+  "group": "Pre",
+  "parts": [1,2],
+  "description": "Practice Part 1 & 2",
+  "status": "active"
+},
             {
   "id": "pre-mi-p3",
   "title": "Pre - Mini Test - Part 3",
