@@ -28,8 +28,8 @@ window.PRACTICE_DATA = {
                 "(C) The man is lounging in a shaded area.",
                 "(D) The man is picking up a rock."
               ],
-              "start": 88.88,
-              "end": 117.02,
+              "start": 91.88,
+              "end": 115.02,
               "image": "assets/images/q01.png",
               "dictation": {
                 "text": "(A) The man is climbing a {{ladder}}.\n(B) The man is wearing a {{backpack}}.\n(C) The man is lounging in a {{shaded}} area.\n(D) The man is picking up a {{rock}}.",
