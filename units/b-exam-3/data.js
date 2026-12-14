@@ -217,11 +217,11 @@ window.PRACTICE_DATA = {
               "start": 291.76,
               "end": 310.06,
               "dictation": {
-                "text": "Which {{theater}} did you go to?\n(A) No, it wasn't.\n(B) The {{one}} on Oak Ridge Road.\n(C) At six {{o'clock}}.",
+                "text": "{{Which}} theater did you {{go to}}?\n(A) No, it wasn't.\n(B) {{The one on Oak Ridge Road}}.\n(C) At six o'clock.",
                 "hints": {
-                  "theater": "t______",
-                  "one": "o__",
-                  "o'clock": "o'_____"
+                  "Which": "W____",
+                  "go to": "g_ t_",
+                  "The one on Oak Ridge Road": "T__ o__ o_ O__ R____ R___"
                 }
               }
             },
@@ -243,11 +243,11 @@ window.PRACTICE_DATA = {
               "start": 310.16,
               "end": 328.89,
               "dictation": {
-                "text": "What's the last day to complete the {{survey}}?\n(A) The customer service number.\n(B) We have a new {{supplier}}.\n(C) {{Wednesday}}.",
+                "text": "{{What's}} the last day to {{complete the survey}}?\n(A) The customer service number.\n(B) We have a new supplier.\n(C) {{Wednesday}}.",
                 "hints": {
-                  "survey": "s_____",
-                  "Wednesday": "W________",
-                  "supplier": "s_______"
+                  "What's": "W___'_",
+                  "complete the survey": "c_______ t__ s_____",
+                  "Wednesday": "W________"
                 }
               }
             },
@@ -269,11 +269,11 @@ window.PRACTICE_DATA = {
               "start": 328.99,
               "end": 348.24,
               "dictation": {
-                "text": "When are you planning to move out of your {{apartment}}?\n(A) Move it to the right, please.\n(B) At the end of next {{month}}.\n(C) Here's the floor {{plan}}.",
+                "text": "{{When}} are you planning to {{move out of your apartment}}?\n(A) Move it to the right, please.\n(B) At the {{end of next month}}.\n(C) Here's the floor plan.",
                 "hints": {
-                  "apartment": "a________",
-                  "month": "m____",
-                  "plan": "p___"
+                  "When": "W___",
+                  "move out of your apartment": "m___ o__ o_ y___ a________",
+                  "end of next month": "e__ o_ n___ m____"
                 }
               }
             },
@@ -295,11 +295,11 @@ window.PRACTICE_DATA = {
               "start": 348.34,
               "end": 366.54,
               "dictation": {
-                "text": "When does the {{show}} begin?\n(A) Yes, I showed her already.\n(B) In the third {{row}}.\n(C) It starts in an {{hour}}.",
+                "text": "{{When}} does the {{show begin}}?\n(A) Yes, I showed her already.\n(B) In the third row.\n(C) It {{starts in an hour}}.",
                 "hints": {
-                  "show": "s___",
-                  "hour": "h___",
-                  "row": "r__"
+                  "When": "W___",
+                  "show begin": "s___ b____",
+                  "starts in an hour": "s_____ i_ a_ h___"
                 }
               }
             },
@@ -321,11 +321,11 @@ window.PRACTICE_DATA = {
               "start": 366.64,
               "end": 385.03,
               "dictation": {
-                "text": "Who will be {{leading}} the new team?\n(A) Thomas has been {{selected}}.\n(B) The news {{release}}.\n(C) A brand-new screen.",
+                "text": "{{Who}} will be {{leading the new team}}?\n(A) Thomas {{has been selected}}.\n(B) The news release.\n(C) A brand-new screen.",
                 "hints": {
-                  "leading": "l______",
-                  "selected": "s_______",
-                  "release": "r______"
+                  "Who": "W__",
+                  "leading the new team": "l______ t__ n__ t___",
+                  "has been selected": "h__ b___ s_______"
                 }
               }
             },
@@ -347,11 +347,11 @@ window.PRACTICE_DATA = {
               "start": 385.13,
               "end": 405.17,
               "dictation": {
-                "text": "Why was your {{flight}} delayed?\n(A) Because there was bad {{weather}}.\n(B) We can reschedule the {{electrician's}} visit.\n(C) At the municipal airport.",
+                "text": "{{Why}} was your {{flight delayed}}?\n(A) Because there was {{bad weather}}.\n(B) We can reschedule the electrician's visit.\n(C) At the municipal airport.",
                 "hints": {
-                  "flight": "f_____",
-                  "weather": "w______",
-                  "electrician's": "e__________'_"
+                  "Why": "W__",
+                  "flight delayed": "f_____ d______",
+                  "bad weather": "b__ w______"
                 }
               }
             },
@@ -373,11 +373,11 @@ window.PRACTICE_DATA = {
               "start": 405.27,
               "end": 424.78,
               "dictation": {
-                "text": "Where are you planning to open your next {{store}}?\n(A) Next {{January}}.\n(B) Yes, in the floor plans.\n(C) Near the city {{center}}.",
+                "text": "{{Where}} are you planning to {{open your next store}}?\n(A) Next January.\n(B) Yes, in the floor plans.\n(C) Near the {{city center}}.",
                 "hints": {
-                  "store": "s____",
-                  "center": "c_____",
-                  "January": "J______"
+                  "Where": "W____",
+                  "open your next store": "o___ y___ n___ s____",
+                  "city center": "c___ c_____"
                 }
               }
             },
@@ -399,11 +399,11 @@ window.PRACTICE_DATA = {
               "start": 424.88,
               "end": 443.98,
               "dictation": {
-                "text": "Who designed the {{uniforms}}?\n(A) You can {{sign}} in here.\n(B) Yes, we wear them for work.\n(C) A {{company}} in Chicago.",
+                "text": "{{Who}} {{designed the uniforms}}?\n(A) You can sign in here.\n(B) Yes, we wear them for work.\n(C) {{A company in Chicago}}.",
                 "hints": {
-                  "uniforms": "u_______",
-                  "company": "c______",
-                  "sign": "s___"
+                  "Who": "W__",
+                  "designed the uniforms": "d_______ t__ u_______",
+                  "A company in Chicago": "A c______ i_ C______"
                 }
               }
             },
@@ -425,11 +425,10 @@ window.PRACTICE_DATA = {
               "start": 444.08,
               "end": 463.84,
               "dictation": {
-                "text": "I recommend the {{vegetarian}} dinner special.\n(A) OK, I'll {{have}} that.\n(B) Two bags of {{limes}}.\n(C) Right by the elevator.",
+                "text": "I {{recommend the vegetarian dinner special}}.\n(A) OK, {{I'll have that}}.\n(B) Two bags of limes.\n(C) Right by the elevator.",
                 "hints": {
-                  "vegetarian": "v_________",
-                  "have": "h___",
-                  "limes": "l____"
+                  "recommend the vegetarian dinner special": "r________ t__ v_________ d_____ s______",
+                  "I'll have that": "I'__ h___ t___"
                 }
               }
             },
@@ -451,11 +450,11 @@ window.PRACTICE_DATA = {
               "start": 463.94,
               "end": 485.1,
               "dictation": {
-                "text": "How will we get this {{order}} filled in time?\n(A) Would you like soup or {{salad}}?\n(B) Maria goes there, too.\n(C) We'll have to work extra {{hours}}.",
+                "text": "{{How}} will we {{get this order filled}} in time?\n(A) Would you like soup or salad?\n(B) Maria goes there, too.\n(C) We'll have to {{work extra hours}}.",
                 "hints": {
-                  "order": "o____",
-                  "hours": "h____",
-                  "salad": "s____"
+                  "How": "H__",
+                  "get this order filled": "g__ t___ o____ f_____",
+                  "work extra hours": "w___ e____ h____"
                 }
               }
             },
@@ -477,11 +476,10 @@ window.PRACTICE_DATA = {
               "start": 485.2,
               "end": 504.72,
               "dictation": {
-                "text": "Do you have the gate {{code}}, or should I look it up?\n(A) It was recently painted.\n(B) I have the {{number}}.\n(C) A two-year {{lease}}.",
+                "text": "Do you {{have the gate code}}, or should I look it up?\n(A) It was recently painted.\n(B) I {{have the number}}.\n(C) A two-year lease.",
                 "hints": {
-                  "code": "c___",
-                  "number": "n_____",
-                  "lease": "l____"
+                  "have the gate code": "h___ t__ g___ c___",
+                  "have the number": "h___ t__ n_____"
                 }
               }
             },
@@ -503,11 +501,10 @@ window.PRACTICE_DATA = {
               "start": 504.82,
               "end": 526.22,
               "dictation": {
-                "text": "Should we visit the {{warehouse}} this week or next week?\n(A) I'll be at corporate {{headquarters}} next week.\n(B) Wow, that's a lot of {{space}}!\n(C) A visitor's pass.",
+                "text": "Should we {{visit the warehouse}} this week or next week?\n(A) I'll be at {{corporate headquarters next week}}.\n(B) Wow, that's a lot of space!\n(C) A visitor's pass.",
                 "hints": {
-                  "warehouse": "w________",
-                  "headquarters": "h___________",
-                  "space": "s____"
+                  "visit the warehouse": "v____ t__ w________",
+                  "corporate headquarters next week": "c________ h___________ n___ w___"
                 }
               }
             },
@@ -529,11 +526,10 @@ window.PRACTICE_DATA = {
               "start": 526.32,
               "end": 546.99,
               "dictation": {
-                "text": "Don't you want to come to the employee {{luncheon}}?\n(A) Yes, I'm looking {{forward}} to it.\n(B) The largest conference room.\n(C) A variety of {{sandwiches}}.",
+                "text": "Don't you want to {{come to the employee luncheon}}?\n(A) Yes, I'm {{looking forward to it}}.\n(B) The largest conference room.\n(C) A variety of sandwiches.",
                 "hints": {
-                  "luncheon": "l_______",
-                  "forward": "f______",
-                  "sandwiches": "s_________"
+                  "come to the employee luncheon": "c___ t_ t__ e_______ l_______",
+                  "looking forward to it": "l______ f______ t_ i_"
                 }
               }
             },
@@ -555,11 +551,10 @@ window.PRACTICE_DATA = {
               "start": 547.09,
               "end": 570.46,
               "dictation": {
-                "text": "Could you recommend a local hair {{salon}}?\n(A) I'll need your receipt to process the {{refund}}.\n(B) Yes, the weather's supposed to be nice all week.\n(C) There's a good {{stylist}} on Fourteenth Street.",
+                "text": "Could you {{recommend a local hair salon}}?\n(A) I'll need your receipt to process the refund.\n(B) Yes, the weather's supposed to be nice all week.\n(C) There's a {{good stylist}} on Fourteenth Street.",
                 "hints": {
-                  "salon": "s____",
-                  "stylist": "s______",
-                  "refund": "r_____"
+                  "recommend a local hair salon": "r________ a l____ h___ s____",
+                  "good stylist": "g___ s______"
                 }
               }
             },
@@ -581,11 +576,10 @@ window.PRACTICE_DATA = {
               "start": 570.56,
               "end": 591.15,
               "dictation": {
-                "text": "I have some {{documents}} here for you to sign.\n(A) It's at four {{tomorrow}}.\n(B) I like the design too.\n(C) All right, let me take a {{look}}.",
+                "text": "I have some {{documents here for you to sign}}.\n(A) It's at four tomorrow.\n(B) I like the design too.\n(C) All right, let me {{take a look}}.",
                 "hints": {
-                  "documents": "d________",
-                  "look": "l___",
-                  "tomorrow": "t_______"
+                  "documents here for you to sign": "d________ h___ f__ y__ t_ s___",
+                  "take a look": "t___ a l___"
                 }
               }
             },
@@ -607,11 +601,10 @@ window.PRACTICE_DATA = {
               "start": 591.25,
               "end": 613.29,
               "dictation": {
-                "text": "Are you planning to dine in, or would you like to take your {{food}} with you?\n(A) Yes, it was {{delicious}}.\n(B) Just a little late.\n(C) I should probably get back to the {{office}}.",
+                "text": "Are you planning to dine in, or would you like to {{take your food with you}}?\n(A) Yes, it was delicious.\n(B) Just a little late.\n(C) I should probably {{get back to the office}}.",
                 "hints": {
-                  "food": "f___",
-                  "office": "o_____",
-                  "delicious": "d________"
+                  "take your food with you": "t___ y___ f___ w___ y__",
+                  "get back to the office": "g__ b___ t_ t__ o_____"
                 }
               }
             },
@@ -633,11 +626,10 @@ window.PRACTICE_DATA = {
               "start": 613.39,
               "end": 634.2,
               "dictation": {
-                "text": "Is this {{carpet}} the right size for the room?\n(A) I'll turn it off when I'm finished.\n(B) I {{measured}} it three times.\n(C) The {{warehouse}} is on River Street.",
+                "text": "Is this {{carpet the right size}} for the room?\n(A) I'll turn it off when I'm finished.\n(B) I {{measured it three times}}.\n(C) The warehouse is on River Street.",
                 "hints": {
-                  "carpet": "c_____",
-                  "measured": "m_______",
-                  "warehouse": "w________"
+                  "carpet the right size": "c_____ t__ r____ s___",
+                  "measured it three times": "m_______ i_ t____ t____"
                 }
               }
             },
@@ -659,11 +651,10 @@ window.PRACTICE_DATA = {
               "start": 634.3,
               "end": 657.88,
               "dictation": {
-                "text": "You're aware that it's been six months since we've done {{inventory}}, aren't you?\n(A) Can you introduce me to Victoria?\n(B) That bottle goes on the top {{shelf}}.\n(C) Yes, we're doing it once a {{year}} now.",
+                "text": "You're aware that it's been six months since we've {{done inventory}}, aren't you?\n(A) Can you introduce me to Victoria?\n(B) That bottle goes on the top shelf.\n(C) Yes, we're {{doing it once a year}} now.",
                 "hints": {
-                  "inventory": "i________",
-                  "year": "y___",
-                  "shelf": "s____"
+                  "done inventory": "d___ i________",
+                  "doing it once a year": "d____ i_ o___ a y___"
                 }
               }
             },
@@ -685,11 +676,11 @@ window.PRACTICE_DATA = {
               "start": 657.98,
               "end": 680.28,
               "dictation": {
-                "text": "I need to know who's {{attending}} the exposition.\n(A) Try turning the {{valve}} to the left.\n(B) Registrations aren't due until {{Friday}}.\n(C) There are samples at booth 215.",
+                "text": "I need to know {{who's}} {{attending the exposition}}.\n(A) Try turning the valve to the left.\n(B) {{Registrations aren't due until Friday}}.\n(C) There are samples at booth 215.",
                 "hints": {
-                  "attending": "a________",
-                  "Friday": "F_____",
-                  "valve": "v____"
+                  "who's": "w__'_",
+                  "attending the exposition": "a________ t__ e_________",
+                  "Registrations aren't due until Friday": "R____________ a___'_ d__ u____ F_____"
                 }
               }
             },
@@ -711,11 +702,10 @@ window.PRACTICE_DATA = {
               "start": 680.38,
               "end": 699.42,
               "dictation": {
-                "text": "This computer is becoming quite {{slow}}.\n(A) Please slow down.\n(B) A computer {{company}}.\n(C) Here, you can use {{mine}}.",
+                "text": "This {{computer is becoming quite slow}}.\n(A) Please slow down.\n(B) A computer company.\n(C) Here, you can {{use mine}}.",
                 "hints": {
-                  "slow": "s___",
-                  "mine": "m___",
-                  "company": "c______"
+                  "computer is becoming quite slow": "c_______ i_ b_______ q____ s___",
+                  "use mine": "u__ m___"
                 }
               }
             },
@@ -737,11 +727,10 @@ window.PRACTICE_DATA = {
               "start": 699.52,
               "end": 722.88,
               "dictation": {
-                "text": "Do you know if these towels are 100 percent {{cotton}}?\n(A) These T-shirts should be folded for {{display}}.\n(B) Production increased by 80 percent.\n(C) There should be a {{label}} stitched on the edge.",
+                "text": "Do you know if these {{towels are 100 percent cotton}}?\n(A) These T-shirts should be folded for display.\n(B) Production increased by 80 percent.\n(C) There should be a {{label stitched on the edge}}.",
                 "hints": {
-                  "cotton": "c_____",
-                  "label": "l____",
-                  "display": "d______"
+                  "towels are 100 percent cotton": "t_____ a__ 1__ p______ c_____",
+                  "label stitched on the edge": "l____ s_______ o_ t__ e___"
                 }
               }
             },
@@ -763,11 +752,10 @@ window.PRACTICE_DATA = {
               "start": 722.98,
               "end": 743.78,
               "dictation": {
-                "text": "Shouldn't you send these {{manuscripts}} to your editor?\n(A) Four hundred pages.\n(B) I already {{e-mailed}} them to her.\n(C) I should've brought my {{umbrella}}.",
+                "text": "Shouldn't you {{send these manuscripts to your editor}}?\n(A) Four hundred pages.\n(B) I already {{e-mailed them to her}}.\n(C) I should've brought my umbrella.",
                 "hints": {
-                  "manuscripts": "m__________",
-                  "e-mailed": "e-______",
-                  "umbrella": "u_______"
+                  "send these manuscripts to your editor": "s___ t____ m__________ t_ y___ e_____",
+                  "e-mailed them to her": "e-______ t___ t_ h__"
                 }
               }
             },
@@ -789,11 +777,10 @@ window.PRACTICE_DATA = {
               "start": 743.88,
               "end": 766.88,
               "dictation": {
-                "text": "I don't think Mr. Chen is back from his business {{trip}} yet.\n(A) Yes, the waiting room is {{upstairs}}.\n(B) I thought check-out time was at noon.\n(C) I saw him just {{yesterday}} at the supermarket.",
+                "text": "I don't think Mr. Chen is {{back from his business trip}} yet.\n(A) Yes, the waiting room is upstairs.\n(B) I thought check-out time was at noon.\n(C) I {{saw him just yesterday}} at the supermarket.",
                 "hints": {
-                  "trip": "t___",
-                  "yesterday": "y________",
-                  "upstairs": "u_______"
+                  "back from his business trip": "b___ f___ h__ b_______ t___",
+                  "saw him just yesterday": "s__ h__ j___ y________"
                 }
               }
             },
@@ -815,11 +802,11 @@ window.PRACTICE_DATA = {
               "start": 766.98,
               "end": 787.45,
               "dictation": {
-                "text": "Where is Barbara's {{office}}?\n(A) Some office {{supplies}}, please.\n(B) Oh, the sales team moved {{downstairs}}.\n(C) A recent city election.",
+                "text": "{{Where}} is {{Barbara's office}}?\n(A) Some office supplies, please.\n(B) Oh, the {{sales team moved downstairs}}.\n(C) A recent city election.",
                 "hints": {
-                  "office": "o_____",
-                  "downstairs": "d_________",
-                  "supplies": "s_______"
+                  "Where": "W____",
+                  "Barbara's office": "B______'_ o_____",
+                  "sales team moved downstairs": "s____ t___ m____ d_________"
                 }
               }
             },
@@ -841,11 +828,10 @@ window.PRACTICE_DATA = {
               "start": 787.55,
               "end": 813.22,
               "dictation": {
-                "text": "The stage {{entrance}} to the theater was moved to Fourteenth Street, wasn't it?\n(A) Oh, I really like that director's work.\n(B) Sure, I can hand out the {{programs}}.\n(C) I know they did some {{renovations}} recently.",
+                "text": "The {{stage entrance to the theater was moved}} to Fourteenth Street, wasn't it?\n(A) Oh, I really like that director's work.\n(B) Sure, I can hand out the programs.\n(C) I know they {{did some renovations}} recently.",
                 "hints": {
-                  "entrance": "e_______",
-                  "renovations": "r__________",
-                  "programs": "p_______"
+                  "stage entrance to the theater was moved": "s____ e_______ t_ t__ t______ w__ m____",
+                  "did some renovations": "d__ s___ r__________"
                 }
               }
             }
