@@ -29,11 +29,20 @@ window.PRACTICE_DATA = {
                 "(B) He's lying on a sofa.",
                 "(C) He's reaching for a book.",
                 "(D) He's putting on a sweater."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) He's working on a {{puzzle}}.\n(B) He's lying on a {{sofa}}.\n(C) He's reaching for a {{book}}.\n(D) He's putting on a {{sweater}}.",
+                "hints": {
+                  "puzzle": "p_____",
+                  "sofa": "s___",
+                  "book": "b___",
+                  "sweater": "s______"
+                }
+              }
             },
             {
               "number": 2,
-           "start": 115.681,
+              "start": 115.681,
               "end": 135.395,
               "image": "assets/images/q02.jpg",
               "choices": [
@@ -48,11 +57,20 @@ window.PRACTICE_DATA = {
                 "(B) She's buying a toothbrush.",
                 "(C) She's holding some products.",
                 "(D) She's talking to a store employee."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) She's organizing some {{books}}.\n(B) She's buying a {{toothbrush}}.\n(C) She's holding some {{products}}.\n(D) She's talking to a store {{employee}}.",
+                "hints": {
+                  "books": "b____",
+                  "toothbrush": "t_________",
+                  "products": "p_______",
+                  "employee": "e_______"
+                }
+              }
             },
             {
               "number": 3,
-                "start": 147.203,
+              "start": 147.203,
               "end": 166.106,
               "image": "assets/images/q03.jpg",
               "choices": [
@@ -67,11 +85,20 @@ window.PRACTICE_DATA = {
                 "(B) He's cleaning some equipment.",
                 "(C) He's picking up a hammer.",
                 "(D) He's laying stones on a driveway."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) He's wearing safety {{glasses}}.\n(B) He's cleaning some {{equipment}}.\n(C) He's picking up a {{hammer}}.\n(D) He's laying stones on a {{driveway}}.",
+                "hints": {
+                  "glasses": "g______",
+                  "equipment": "e________",
+                  "hammer": "h_____",
+                  "driveway": "d_______"
+                }
+              }
             },
             {
               "number": 4,
-                 "start": 171.191,
+              "start": 171.191,
               "end": 191.861,
               "image": "assets/images/q04.jpg",
               "choices": [
@@ -86,11 +113,20 @@ window.PRACTICE_DATA = {
                 "(B) The gate of a fence was left open.",
                 "(C) Some stairway railings are being installed.",
                 "(D) The building entrance has columns."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Some {{flowerpots}} have been placed along a walkway.\n(B) The {{gate}} of a fence was left open.\n(C) Some stairway {{railings}} are being installed.\n(D) The building entrance has {{columns}}.",
+                "hints": {
+                  "flowerpots": "f_________",
+                  "gate": "g___",
+                  "railings": "r_______",
+                  "columns": "c______"
+                }
+              }
             },
             {
               "number": 5,
-               "start": 196.909,
+              "start": 196.909,
               "end": 218.778,
               "image": "assets/images/q05.jpg",
               "choices": [
@@ -105,11 +141,20 @@ window.PRACTICE_DATA = {
                 "(B) Two people are having a meal together.",
                 "(C) A server is bringing dishes to a customer.",
                 "(D) A server is pouring water into glasses."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Two people are standing around a buffet {{counter}}.\n(B) Two people are having a {{meal}} together.\n(C) A server is bringing {{dishes}} to a customer.\n(D) A server is pouring water into {{glasses}}.",
+                "hints": {
+                  "counter": "c______",
+                  "meal": "m___",
+                  "dishes": "d_____",
+                  "glasses": "g______"
+                }
+              }
             },
             {
               "number": 6,
-             "start": 223.851,
+              "start": 223.851,
               "end": 245.745,
               "image": "assets/images/q06.jpg",
               "choices": [
@@ -124,7 +169,16 @@ window.PRACTICE_DATA = {
                 "(B) Stools have been placed around the room.",
                 "(C) Cabinets are being emptied.",
                 "(D) The floor of the workshop is being swept."
-              ]
+              ],
+              "dictation": {
+                "text": "(A) Electrical {{cables}} have been stacked on the floor.\n(B) {{Stools}} have been placed around the room.\n(C) {{Cabinets}} are being emptied.\n(D) The floor of the workshop is being {{swept}}.",
+                "hints": {
+                  "cables": "c_____",
+                  "Stools": "S_____",
+                  "Cabinets": "C_______",
+                  "swept": "s____"
+                }
+              }
             }
           ]
         }
@@ -171,7 +225,16 @@ window.PRACTICE_DATA = {
                 "(A) The gym opens early.",
                 "(B) I've been working here since March.",
                 "(C) About an hour lately."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} long does your {{commute}} take?\n(A) The {{gym}} opens early.\n(B) I've been working here since March.\n(C) About an {{hour}} lately.",
+                "hints": {
+                  "How": "H__",
+                  "commute": "c______",
+                  "hour": "h___",
+                  "gym": "g__"
+                }
+              }
             },
             {
               "number": 9,
@@ -188,7 +251,16 @@ window.PRACTICE_DATA = {
                 "(A) I recommend the coffee and baked goods.",
                 "(B) Your food is on the way.",
                 "(C) It was sent this morning."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What's}} good to order at this {{café}}?\n(A) I {{recommend}} the coffee and baked goods.\n(B) Your food is on the way.\n(C) It was {{sent}} this morning.",
+                "hints": {
+                  "What's": "W___'_",
+                  "café": "c___",
+                  "recommend": "r________",
+                  "sent": "s___"
+                }
+              }
             },
             {
               "number": 10,
@@ -205,7 +277,16 @@ window.PRACTICE_DATA = {
                 "(A) At the end of the report.",
                 "(B) I already finished the revision.",
                 "(C) It'll be here next week."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When's}} the new office {{furniture}} going to be delivered?\n(A) At the end of the {{report}}.\n(B) I already finished the revision.\n(C) It'll be here next {{week}}.",
+                "hints": {
+                  "When's": "W___'_",
+                  "furniture": "f________",
+                  "week": "w___",
+                  "report": "r_____"
+                }
+              }
             },
             {
               "number": 11,
@@ -222,7 +303,16 @@ window.PRACTICE_DATA = {
                 "(A) Marcela's leading it.",
                 "(B) I exercise regularly.",
                 "(C) He was late today."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who's}} holding the {{training}} session on Thursday?\n(A) Marcela's {{leading}} it.\n(B) I {{exercise}} regularly.\n(C) He was late today.",
+                "hints": {
+                  "Who's": "W__'_",
+                  "training": "t_______",
+                  "leading": "l______",
+                  "exercise": "e_______"
+                }
+              }
             },
             {
               "number": 12,
@@ -239,7 +329,16 @@ window.PRACTICE_DATA = {
                 "(A) A helpful assistant.",
                 "(B) A fun party.",
                 "(C) As soon as possible."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When}} should we hire extra help for the {{holidays}}?\n(A) A helpful {{assistant}}.\n(B) A fun party.\n(C) As soon as {{possible}}.",
+                "hints": {
+                  "When": "W___",
+                  "holidays": "h_______",
+                  "possible": "p_______",
+                  "assistant": "a________"
+                }
+              }
             },
             {
               "number": 13,
@@ -256,7 +355,16 @@ window.PRACTICE_DATA = {
                 "(A) Because it matches our uniforms.",
                 "(B) I will pick it up tomorrow.",
                 "(C) Not until we know the menu options."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} did you pick the color green for the product {{packaging}}?\n(A) Because it {{matches}} our uniforms.\n(B) I will pick it up {{tomorrow}}.\n(C) Not until we know the menu options.",
+                "hints": {
+                  "Why": "W__",
+                  "packaging": "p________",
+                  "matches": "m______",
+                  "tomorrow": "t_______"
+                }
+              }
             },
             {
               "number": 14,
@@ -273,7 +381,16 @@ window.PRACTICE_DATA = {
                 "(A) Sounds too expensive.",
                 "(B) By end of day on Friday.",
                 "(C) I can pay you back tomorrow."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When's}} the {{budget}} report due?\n(A) Sounds too {{expensive}}.\n(B) By end of day on {{Friday}}.\n(C) I can pay you back tomorrow.",
+                "hints": {
+                  "When's": "W___'_",
+                  "budget": "b_____",
+                  "Friday": "F_____",
+                  "expensive": "e________"
+                }
+              }
             },
             {
               "number": 15,
@@ -290,7 +407,16 @@ window.PRACTICE_DATA = {
                 "(A) Just outside the store.",
                 "(B) The large one.",
                 "(C) No, it isn't."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Which}} shopping {{bag}} should I bring?\n(A) Just outside the {{store}}.\n(B) The {{large}} one.\n(C) No, it isn't.",
+                "hints": {
+                  "Which": "W____",
+                  "bag": "b__",
+                  "large": "l____",
+                  "store": "s____"
+                }
+              }
             },
             {
               "number": 16,
@@ -307,7 +433,15 @@ window.PRACTICE_DATA = {
                 "(A) Probably the yoga class.",
                 "(B) No, they didn't.",
                 "(C) OK, I'll do that now."
-              ]
+              ],
+              "dictation": {
+                "text": "Don't forget to add another {{table}} to the conference room.\n(A) Probably the {{yoga}} class.\n(B) No, they didn't.\n(C) OK, I'll do that {{now}}.",
+                "hints": {
+                  "table": "t____",
+                  "now": "n__",
+                  "yoga": "y___"
+                }
+              }
             },
             {
               "number": 17,
@@ -324,7 +458,16 @@ window.PRACTICE_DATA = {
                 "(A) I am enjoying our new assignment.",
                 "(B) At the hotel downtown.",
                 "(C) Leslie and her support staff."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who}} from our office is going to the {{conference}}?\n(A) I am enjoying our new assignment.\n(B) At the {{hotel}} downtown.\n(C) Leslie and her {{support}} staff.",
+                "hints": {
+                  "Who": "W__",
+                  "conference": "c_________",
+                  "support": "s______",
+                  "hotel": "h____"
+                }
+              }
             },
             {
               "number": 18,
@@ -341,7 +484,16 @@ window.PRACTICE_DATA = {
                 "(A) We are advertising a fifteen percent discount.",
                 "(B) On the porch.",
                 "(C) I didn't know we had sold those items."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Where}} are the {{signs}} for the sale?\n(A) We are advertising a fifteen percent {{discount}}.\n(B) On the {{porch}}.\n(C) I didn't know we had sold those items.",
+                "hints": {
+                  "Where": "W____",
+                  "signs": "s____",
+                  "porch": "p____",
+                  "discount": "d_______"
+                }
+              }
             },
             {
               "number": 19,
@@ -358,7 +510,15 @@ window.PRACTICE_DATA = {
                 "(A) That's not what happened.",
                 "(B) No, I already have a subscription.",
                 "(C) Our budget is quite limited this month."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you think we should place an {{advertisement}} in the newspaper?\n(A) That's not what happened.\n(B) No, I already have a {{subscription}}.\n(C) Our budget is quite {{limited}} this month.",
+                "hints": {
+                  "advertisement": "a____________",
+                  "limited": "l______",
+                  "subscription": "s___________"
+                }
+              }
             },
             {
               "number": 20,
@@ -375,7 +535,15 @@ window.PRACTICE_DATA = {
                 "(A) My calendar is up-to-date.",
                 "(B) I can look around for it.",
                 "(C) I don't think that's the best idea."
-              ]
+              ],
+              "dictation": {
+                "text": "I don't remember where I put my copy of the {{contract}}.\n(A) My {{calendar}} is up-to-date.\n(B) I can {{look}} around for it.\n(C) I don't think that's the best idea.",
+                "hints": {
+                  "contract": "c_______",
+                  "look": "l___",
+                  "calendar": "c_______"
+                }
+              }
             },
             {
               "number": 21,
@@ -392,7 +560,16 @@ window.PRACTICE_DATA = {
                 "(A) Yes, I ate some of that yesterday.",
                 "(B) I'd like something we haven't tried before.",
                 "(C) That makes sense to me."
-              ]
+              ],
+              "dictation": {
+                "text": "{{What}} should we order for {{dinner}}?\n(A) Yes, I ate some of that {{yesterday}}.\n(B) I'd like something we haven't {{tried}} before.\n(C) That makes sense to me.",
+                "hints": {
+                  "What": "W___",
+                  "dinner": "d_____",
+                  "tried": "t____",
+                  "yesterday": "y________"
+                }
+              }
             },
             {
               "number": 22,
@@ -409,7 +586,15 @@ window.PRACTICE_DATA = {
                 "(A) Yes, you're right.",
                 "(B) An old computer.",
                 "(C) The ones on the counter."
-              ]
+              ],
+              "dictation": {
+                "text": "I thought the new safety {{training}} was supposed to start tomorrow.\n(A) Yes, you're {{right}}.\n(B) An old {{computer}}.\n(C) The ones on the counter.",
+                "hints": {
+                  "training": "t_______",
+                  "right": "r____",
+                  "computer": "c_______"
+                }
+              }
             },
             {
               "number": 23,
@@ -426,7 +611,15 @@ window.PRACTICE_DATA = {
                 "(A) The Web site is working now.",
                 "(B) You can buy them at any store.",
                 "(C) Most of our staff travel a lot."
-              ]
+              ],
+              "dictation": {
+                "text": "Should we buy desktop {{computers}} or laptops for the office?\n(A) The Web {{site}} is working now.\n(B) You can buy them at any store.\n(C) Most of our staff {{travel}} a lot.",
+                "hints": {
+                  "computers": "c________",
+                  "travel": "t_____",
+                  "site": "s___"
+                }
+              }
             },
             {
               "number": 24,
@@ -443,7 +636,15 @@ window.PRACTICE_DATA = {
                 "(A) Just another day or so.",
                 "(B) Can you remind me what the topic is?",
                 "(C) I heard that they ran out of them."
-              ]
+              ],
+              "dictation": {
+                "text": "Will you be attending the {{reception}} tomorrow?\n(A) Just another {{day}} or so.\n(B) Can you remind me what the {{topic}} is?\n(C) I heard that they ran out of them.",
+                "hints": {
+                  "reception": "r________",
+                  "topic": "t____",
+                  "day": "d__"
+                }
+              }
             },
             {
               "number": 25,
@@ -460,7 +661,15 @@ window.PRACTICE_DATA = {
                 "(A) Sure, after the game is over.",
                 "(B) I thought admission was free.",
                 "(C) A sports tournament."
-              ]
+              ],
+              "dictation": {
+                "text": "Did you buy your {{ticket}} to the baseball game?\n(A) Sure, after the game is over.\n(B) I thought admission was {{free}}.\n(C) A sports {{tournament}}.",
+                "hints": {
+                  "ticket": "t_____",
+                  "free": "f___",
+                  "tournament": "t_________"
+                }
+              }
             },
             {
               "number": 26,
@@ -477,7 +686,16 @@ window.PRACTICE_DATA = {
                 "(A) A phone number is included in the invitation.",
                 "(B) The chef is from Italy.",
                 "(C) Where is the employment office?"
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} can I get more {{information}} about the employee party?\n(A) A phone number is included in the {{invitation}}.\n(B) The {{chef}} is from Italy.\n(C) Where is the employment office?",
+                "hints": {
+                  "How": "H__",
+                  "information": "i__________",
+                  "invitation": "i_________",
+                  "chef": "c___"
+                }
+              }
             },
             {
               "number": 27,
@@ -494,7 +712,15 @@ window.PRACTICE_DATA = {
                 "(A) No, it's the other one.",
                 "(B) Let me just finish this first.",
                 "(C) Sure, that seems like a reasonable price."
-              ]
+              ],
+              "dictation": {
+                "text": "Could you show me how to {{transfer}} funds?\n(A) No, it's the other one.\n(B) Let me just {{finish}} this first.\n(C) Sure, that seems like a {{reasonable}} price.",
+                "hints": {
+                  "transfer": "t_______",
+                  "finish": "f_____",
+                  "reasonable": "r_________"
+                }
+              }
             },
             {
               "number": 28,
@@ -511,7 +737,15 @@ window.PRACTICE_DATA = {
                 "(A) They just saw that.",
                 "(B) About our manager.",
                 "(C) That's what I was told."
-              ]
+              ],
+              "dictation": {
+                "text": "Will our gym {{memberships}} renew automatically?\n(A) They just saw that.\n(B) About our {{manager}}.\n(C) That's what I was {{told}}.",
+                "hints": {
+                  "memberships": "m__________",
+                  "told": "t___",
+                  "manager": "m______"
+                }
+              }
             },
             {
               "number": 29,
@@ -528,7 +762,15 @@ window.PRACTICE_DATA = {
                 "(A) Yes, he just arrived.",
                 "(B) The price hasn't changed.",
                 "(C) How much does it cost?"
-              ]
+              ],
+              "dictation": {
+                "text": "Isn't Shinji scheduled to work at the cash {{register}}?\n(A) Yes, he just {{arrived}}.\n(B) The {{price}} hasn't changed.\n(C) How much does it cost?",
+                "hints": {
+                  "register": "r_______",
+                  "arrived": "a______",
+                  "price": "p____"
+                }
+              }
             },
             {
               "number": 30,
@@ -545,7 +787,15 @@ window.PRACTICE_DATA = {
                 "(A) We will plant a garden soon.",
                 "(B) Yes, my oven is working again.",
                 "(C) I need to buy some onions."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you have all the {{ingredients}} for the recipe?\n(A) We will plant a garden soon.\n(B) Yes, my {{oven}} is working again.\n(C) I need to buy some {{onions}}.",
+                "hints": {
+                  "ingredients": "i__________",
+                  "onions": "o_____",
+                  "oven": "o___"
+                }
+              }
             },
             {
               "number": 31,
@@ -562,7 +812,15 @@ window.PRACTICE_DATA = {
                 "(A) The coupons are on the kitchen counter.",
                 "(B) We have all the supplies we need.",
                 "(C) Horatio is the one you want to talk to."
-              ]
+              ],
+              "dictation": {
+                "text": "You're in charge of the {{supplier}} discount program, right?\n(A) The {{coupons}} are on the kitchen counter.\n(B) We have all the supplies we need.\n(C) Horatio is the one you want to {{talk}} to.",
+                "hints": {
+                  "supplier": "s_______",
+                  "talk": "t___",
+                  "coupons": "c______"
+                }
+              }
             }
           ]
         }
@@ -623,7 +881,18 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Hi, Martin. It’s Lillian. Are you still planning to read from your {{book of poetry}} at the {{arts festival next weekend}}? You’re one of this publishing company’s most accomplished writers.\nM-Cn: I just need {{directions}} to the festival site. It’s in a park, right?\nW-Br: Yes. Just know that once you get there, our table will be the one {{closest to the entrance}}. I can {{text you the address}} when we {{finish this call}}.",
+                "hints": {
+                  "book of poetry": "b___ o_ p_____",
+                  "arts festival next weekend": "a___ f_______ n___ w______",
+                  "directions": "d_________",
+                  "closest to the entrance": "c______ t_ t__ e_______",
+                  "text you the address": "t___ y__ t__ a______",
+                  "finish this call": "f_____ t___ c___"
+                }
+              }
             },
             {
               "id": "part3-35-37",
@@ -672,7 +941,18 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Mr. Guzman? I’m calling from Powell Advertising. As I’m sure you know, your {{contract with us expires next month}}. I was hoping we could take some time to discuss {{renewal terms}}.\nM-Au: Quite honestly, we’re not seeing the {{increase in sales}} we were hoping for. Advertising in {{buses and trains}} just isn't working for us.\nW-Br: Hmm. I know you’ve been hesitant to get into {{Web advertising}}. But maybe now the time is right.\nM-Au: OK. Let’s set up a time to talk about this. I’m going to ask a few of my colleagues here to {{join us}}.",
+                "hints": {
+                  "contract with us expires next month": "c_______ w___ u_ e______ n___ m____",
+                  "renewal terms": "r______ t____",
+                  "increase in sales": "i_______ i_ s____",
+                  "buses and trains": "b____ a__ t_____",
+                  "Web advertising": "W__ a__________",
+                  "join us": "j___ u_"
+                }
+              }
             },
             {
               "id": "part3-38-40",
@@ -722,7 +1002,18 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": "Answer key: A. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am , Did Mr. Okamura really order {{all these carrots}} for the café? I {{signed for the delivery}}, but now I’m worried that {{there was a mistake}}.\nW-Br I don’t know, Miho. I saw the list of specials we’re offering this weekend and didn't see anything that has a lot of carrots in it.\nM-Cn It's OK. Mr. Okamura told me that we need them for a {{special private dinner}} tonight. I’ll {{start preparing them now}}.\nW-Am OK. Once I {{finish the baking}}, I should be able to do some.\nM-Cn Thanks, Miho.",
+                "hints": {
+                  "all these carrots": "a__ t____ c______",
+                  "signed for the delivery": "s_____ f__ t__ d_______",
+                  "there was a mistake": "t____ w__ a m______",
+                  "special private dinner": "s______ p______ d_____",
+                  "start preparing them now": "s____ p________ t___ n__",
+                  "finish the baking": "f_____ t__ b_____"
+                }
+              }
             },
             {
               "id": "part3-41-43",
@@ -772,7 +1063,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am Hi. I’m calling from Dr. Jankovic’s office to {{confirm your appointment}} {{tomorrow morning}}.\nM-Au Sure. I’ll be there at {{eleven o’clock}}.\nW-Am Since you’re a new patient, please {{complete all the online forms}} before you arrive. I sent you an e-mail last week with the link to our medical portal.\nM-Au Oh, I must have missed it. Sorry about that. I’ll do it right away.\nW-Am No problem. And one reminder: our regular {{parking area is unavailable}} because it’s {{being renovated}}. You can park in front of the insurance company next door to us. We have an agreement with them.",
+                "hints": {
+                  "confirm your appointment": "c______ y___ a__________",
+                  "tomorrow morning": "t_______ m______",
+                  "eleven o’clock": "e_____ o’_____",
+                  "complete all the online forms": "c_______ a__ t__ o_____ f____",
+                  "parking area is unavailable": "p______ a___ i_ u__________",
+                  "being renovated": "b____ r________"
+                }
+              }
             },
             {
               "id": "part3-44-46",
@@ -823,7 +1125,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": "Answer key: C. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Hi. I’m flying to Munich. The name’s Goldenberg. I have {{one suitcase}}.\nM-Cn: I see your reservation, Ms. Goldenberg. I’ll print your {{boarding pass}}.\nW-Br: Actually, I was wondering if you could {{change my seat}}. I’d rather have {{an aisle one}}. It’s easier if I have to move around.\nM-Cn: Unfortunately, this {{flight is full}}. In fact, it’s overbooked. So, if you’re interested, I can offer you an aisle seat on tomorrow’s flight and {{upgrade you to business class}}.\nW-Br: Tomorrow? I’m the guest speaker at a conference.\nM-Cn OK. We’ll ask some other passengers. Here’s your boarding pass. Have a good trip!",
+                "hints": {
+                  "one suitcase": "o__ s_______",
+                  "boarding pass": "b_______ p___",
+                  "change my seat": "c_____ m_ s___",
+                  "an aisle one": "a_ a____ o__",
+                  "flight is full": "f_____ i_ f___",
+                  "upgrade you to business class": "u______ y__ t_ b_______ c____"
+                }
+              }
             },
             {
               "id": "part3-47-49",
@@ -871,7 +1184,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": "Answer key: C. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au Hi, I’m calling from Gwan Construction. We were originally scheduled to {{transport the tower crane}} to your building this weekend for {{upcoming construction}}. As you know, we will use it to {{lift large steel beams}} onto the roof for renovations on the top floor. But I’m afraid we’re going to have to bring it and set it up {{this Wednesday instead}}.\nW-Am Well, the weekend would have been better, since most of the offices are usually empty. But if you have to, I’ll send a notice that employees should use the {{side-street entrance}}.\nM-Au OK. I’ll go ahead and {{contact the city}} to request a change to the start date of our construction permit.",
+                "hints": {
+                  "transport the tower crane": "t________ t__ t____ c____",
+                  "upcoming construction": "u_______ c___________",
+                  "lift large steel beams": "l___ l____ s____ b____",
+                  "this Wednesday instead": "t___ W________ i______",
+                  "side-street entrance": "s___-______ e_______",
+                  "contact the city": "c______ t__ c___"
+                }
+              }
             },
             {
               "id": "part3-50-52",
@@ -920,7 +1244,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": "Answer key: C. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au As you all know, our bookstore has a {{new inventory system}} for keeping track of what books we have in the store. We were going to start using it just after the holidays when the store is closed to customers, but we need to {{start using it now}}.\nW-Br Mr. Jones, you mean we’ll be {{entering inventory}} into the system and helping customers at the same time? That’s a lot.\nM-Au I understand your concern, but Marc has been {{attending training}} and will be able to {{lead the transition}} so that salespeople can concentrate on customer service. Marc, anything you want to say?\nM-Cn The system isn’t difficult to use. And most importantly, I think it will make filling {{online orders much quicker}}.",
+                "hints": {
+                  "new inventory system": "n__ i________ s_____",
+                  "start using it now": "s____ u____ i_ n__",
+                  "entering inventory": "e_______ i________",
+                  "attending training": "a________ t_______",
+                  "lead the transition": "l___ t__ t_________",
+                  "online orders much quicker": "o_____ o_____ m___ q______"
+                }
+              }
             },
             {
               "id": "part3-53-55",
@@ -970,7 +1305,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br Hi, I’m Tina Mackin, from the television program Sunrise Scotland. I just received an e-mail with information on the {{musical that’s opening next month}}, The Fields of Dumbarton.\nM-Cn Yes, the director asked me to send that—some {{photos and information}}. So you got the e-mail with all the attachments?\nW-Br I did, but I was expecting a {{short video}} from one of the rehearsals. We’d like to show a clip on our {{morning television program}}.\nM-Cn I wasn’t aware of that. I’ll talk to the musical’s director, Michael Byrne.\nW-Br OK. And when you speak to him, please advise him to {{arrive early}} for his appearance on our show this Friday. There’s {{road construction}} around the studio, so it may take longer to get here than he expects.",
+                "hints": {
+                  "musical that’s opening next month": "m______ t___’_ o______ n___ m____",
+                  "photos and information": "p_____ a__ i__________",
+                  "short video": "s____ v____",
+                  "morning television program": "m______ t_________ p______",
+                  "arrive early": "a_____ e____",
+                  "road construction": "r___ c___________"
+                }
+              }
             },
             {
               "id": "part3-56-58",
@@ -1021,7 +1367,18 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am Have you had a chance to look at the {{survey results}}?\nM-Au I wasn’t surprised. , We’ve known for a while that our customers really {{don’t like the music}} in our video games.\nW-Am The trend is to have {{popular music with vocals}} rather than the electronic sounds we’ve always used.\nM-Au I’m sure using popular music in our games will {{increase sales}}. , I think we should start to {{make this change now}}, don’t you?\nW-Am Well, what’s popular today may not be popular tomorrow, and we want our games to keep selling for a long time. So, let’s {{not rush this decision}}.\nM-Au I see, OK. Let’s discuss this further with our division leaders.",
+                "hints": {
+                  "survey results": "s_____ r______",
+                  "don’t like the music": "d__’_ l___ t__ m____",
+                  "popular music with vocals": "p______ m____ w___ v_____",
+                  "increase sales": "i_______ s____",
+                  "make this change now": "m___ t___ c_____ n__",
+                  "not rush this decision": "n__ r___ t___ d_______"
+                }
+              }
             },
             {
               "id": "part3-59-61",
@@ -1071,7 +1428,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Cn Good morning, Dr. An! In case you have forgotten, today I am going to start transferring patients’ {{paper records}} to {{electronic files}}.\nW-Am Oh, right! Thanks! Who will be {{handling phone calls}} and greeting patients while you’re in the back office?\nM-Cn I arranged for a {{temporary office assistant}} to come in and help out.\nW-Am OK. , But the system we use for {{scheduling appointments}} can be tricky to operate.\nM-Cn Well, the office assistant is coming from an agency that specializes in the {{medical profession}}, so I think we should be fine.",
+                "hints": {
+                  "paper records": "p____ r______",
+                  "electronic files": "e_________ f____",
+                  "handling phone calls": "h_______ p____ c____",
+                  "temporary office assistant": "t________ o_____ a________",
+                  "scheduling appointments": "s_________ a___________",
+                  "medical profession": "m______ p_________"
+                }
+              }
             },
             {
               "id": "part3-62-64",
@@ -1123,7 +1491,18 @@ window.PRACTICE_DATA = {
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
               ],
-                  "image": "assets/images/p3-q62-64-graphic.jpg"
+              "image": "assets/images/p3-q62-64-graphic.jpg",
+              "dictation": {
+                "text": "W-Am Hi, Ian. This is Michelle from Michelle’s Flower Shop. We just received our {{wholesale order}}, but the {{tulips are missing}}.\nM-Cn Oh sorry, I forgot to let you know that my supplier can’t get them to me {{until tomorrow}}.\nW-Am I’ve had a number of customers {{requesting tulips}} recently. So could you please ship them as soon as you can?\nM-Cn Absolutely. I’ll send the truck back to you tomorrow with the tulips.\nW-Am And actually, I’ve ordered 100 flowers, but could you {{double that}}, please? I’m sure I’ll need at least 200.\nM-Cn Sure. And I’ll send you a {{revised invoice}} as well.",
+                "hints": {
+                  "wholesale order": "w________ o____",
+                  "tulips are missing": "t_____ a__ m______",
+                  "until tomorrow": "u____ t_______",
+                  "requesting tulips": "r_________ t_____",
+                  "double that": "d_____ t___",
+                  "revised invoice": "r______ i______"
+                }
+              }
             },
             {
               "id": "part3-65-67",
@@ -1173,7 +1552,18 @@ window.PRACTICE_DATA = {
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
               ],
-              "image": "assets/images/p3-q65-67-graphic.jpg"
+              "image": "assets/images/p3-q65-67-graphic.jpg",
+              "dictation": {
+                "text": "W-Am I hear that we’ve {{received complaints}} about the {{display panel}} on the Handimax coffee maker we just introduced. Have you looked into it?\nM-Au , It’s the {{warning light}} that lets people know that {{more water needs to be added}}. On the Handimax, it’s right next to the Keep Warm light and some customers become confused when using the machine.\nW-Am The warning light was {{much bigger}} on previous models, which made it easier to see. Should we enlarge it? Would that solve the problem?\nM-Au I think we should {{move the warning light}} to the right of the words Add Water. That could avoid the issue.",
+                "hints": {
+                  "received complaints": "r_______ c_________",
+                  "display panel": "d______ p____",
+                  "warning light": "w______ l____",
+                  "more water needs to be added": "m___ w____ n____ t_ b_ a____",
+                  "much bigger": "m___ b_____",
+                  "move the warning light": "m___ t__ w______ l____"
+                }
+              }
             },
             {
               "id": "part3-68-70",
@@ -1223,7 +1613,18 @@ window.PRACTICE_DATA = {
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
               ],
-                "image": "assets/images/p3-q68-70-graphic.jpg"
+              "image": "assets/images/p3-q68-70-graphic.jpg",
+              "dictation": {
+                "text": "M-Cn Thanks for stopping by, Petra. Last week, I got the schedule for the rollout of Langenfeld’s {{new oatmeal raisin cookies}}.\nW-Br Oh, yes. It’s about time. Customers have been complaining about {{how dry the current ones are}}.\nM-Cn Well, I just got an e-mail update from headquarters. , They want to {{extend the window of time}} the {{product will be discounted}}. We had originally planned to offer the discount only two days—March fifth and sixth, but now they’d like to extend that window by {{two more days}}.\nW-Br OK, that should help win back some customers. We should also post about the change on our {{social media accounts}}.",
+                "hints": {
+                  "new oatmeal raisin cookies": "n__ o______ r_____ c______",
+                  "how dry the current ones are": "h__ d__ t__ c______ o___ a__",
+                  "extend the window of time": "e_____ t__ w_____ o_ t___",
+                  "product will be discounted": "p______ w___ b_ d_________",
+                  "two more days": "t__ m___ d___",
+                  "social media accounts": "s_____ m____ a_______"
+                }
+              }
             }
           ]
         }
@@ -1282,7 +1683,18 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Hi, Chara. This is Joe. I found a very {{nice space for your restaurant}}. It has everything you’re looking for, including an {{outdoor terrace}}. It’s a bit {{over your budget}}, but don’t worry. The owners like the idea that you’re such a successful chef. So they are willing to sit down and {{come to a compromise}} {{on the rent}}. This place is not downtown, but it’s located in the neighborhood of Peckham, which, as you know, is a {{busy, vibrant area}}. I think you’ll like it.",
+                "hints": {
+                  "nice space for your restaurant": "n___ s____ f__ y___ r_________",
+                  "outdoor terrace": "o______ t______",
+                  "over your budget": "o___ y___ b_____",
+                  "come to a compromise": "c___ t_ a c_________",
+                  "on the rent": "o_ t__ r___",
+                  "busy, vibrant area": "b___, v______ a___"
+                }
+              }
             },
             {
               "id": "part4-74-76",
@@ -1328,7 +1740,18 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Good morning, new Catrin’s Fitness staff! Having you working on a rotating basis at the {{front desk in the mornings}} will be really helpful! Plan to {{arrive at five A.M.}} to turn on the lights and the {{exercise machines}}. Oh, be sure to turn on the steam rooms in the men’s and women’s locker rooms. The {{steam rooms can malfunction}} as they warm up, and members have been complaining, so I always {{double-check}} that the steam is working OK just before we open. Please unlock the entrance at about five twenty-five and be ready to {{scan IDs}} as the guests come in.",
+                "hints": {
+                  "front desk in the mornings": "f____ d___ i_ t__ m_______",
+                  "arrive at five A.M.": "a_____ a_ f___ A.M.",
+                  "exercise machines": "e_______ m_______",
+                  "steam rooms can malfunction": "s____ r____ c__ m__________",
+                  "double-check": "d_____-_____",
+                  "scan IDs": "s___ I__"
+                }
+              }
             },
             {
               "id": "part4-77-79",
@@ -1374,7 +1797,18 @@ window.PRACTICE_DATA = {
                   "answer": 2,
                   "explanation": "Answer key: C. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Welcome back. I’m Hongwei Shen, back with you live for today’s airing of Science Today. From biology to physics, Science Today is your source of {{accurate science news}}. We’ve been talking about the {{meteor shower}} that will be visible in the night sky on {{Saturday and Sunday}}. It’s going to be a big event, and I hope you have the chance to see it. I’m going to {{open the line to callers}} now. If you have a {{question about astronomy}} and this weekend’s event—and I’m going to {{restrict questions}} to those topics only—the number is 555-0156.",
+                "hints": {
+                  "accurate science news": "a_______ s______ n___",
+                  "meteor shower": "m_____ s_____",
+                  "Saturday and Sunday": "S_______ a__ S_____",
+                  "open the line to callers": "o___ t__ l___ t_ c______",
+                  "question about astronomy": "q_______ a____ a________",
+                  "restrict questions": "r_______ q________"
+                }
+              }
             },
             {
               "id": "part4-80-82",
@@ -1420,11 +1854,22 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Good afternoon, everyone, and welcome to the Panecks Corporation’s {{ten-year anniversary luncheon}}. We have had so many achievements: just this past year we sold our {{five millionth unit}}. That makes {{five million cars}} on the road today equipped with Panecks radios. As you might know, our president, Mr. Strohmeyer, has been in Japan all this month negotiating with Navasota Motors. He couldn’t be here today, but he sent a {{video greeting}} to thank you for all your {{hard work}}. We have {{three monitors}} here in the front of the room. Let’s get started.",
+                "hints": {
+                  "ten-year anniversary luncheon": "t__-____ a__________ l_______",
+                  "five millionth unit": "f___ m________ u___",
+                  "five million cars": "f___ m______ c___",
+                  "video greeting": "v____ g_______",
+                  "hard work": "h___ w___",
+                  "three monitors": "t____ m_______"
+                }
+              }
             },
             {
               "id": "part4-83-85",
-             "start": 2249.949,
+              "start": 2249.949,
               "end": 2319.881,
               "script": [
                 "Thanks for attending this all-staff meeting today. First on the agenda is our new restaurant reservation app, Faster Now. We have competition from other technology companies, but our app is the only one that specializes in business luncheons. You’ll see that the app will allow the user not only to reserve a table but also to make menu choices in advance. That way, when people get to the restaurant, they won’t have to wait long for their meal. Here’s Johanna, our lead IT researcher, who’ll describe the app specifications and show us how it works."
@@ -1466,13 +1911,23 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": "Answer key: A. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Thanks for attending this all-staff meeting today. First on the agenda is our new {{restaurant reservation app}}, Faster Now. We have competition from other technology companies, but our app is the only one that specializes in {{business luncheons}}. You’ll see that the app will allow the user not only to {{reserve a table}} but also to make {{menu choices in advance}}. That way, when people get to the restaurant, they won’t have to {{wait long for their meal}}. Here’s Johanna, our lead IT researcher, who’ll describe the app specifications and {{show us how it works}}.",
+                "hints": {
+                  "restaurant reservation app": "r_________ r__________ a__",
+                  "business luncheons": "b_______ l________",
+                  "reserve a table": "r______ a t____",
+                  "menu choices in advance": "m___ c______ i_ a______",
+                  "wait long for their meal": "w___ l___ f__ t____ m___",
+                  "show us how it works": "s___ u_ h__ i_ w____"
+                }
+              }
             },
             {
               "id": "part4-86-88",
-                "start": 2328.012,
+              "start": 2328.012,
               "end": 2404.64,
-              
               "script": [
                 "I called this meeting because next week this team is scheduled to begin installing windows in the new building on Bellevue Avenue. Originally, you were going to install the M-FIT on all floors. Our supplier just raised the price on those frames, so we had to change them. The new type, the M-25, has the same dimensions, but it’s installed differently. I’ll send a link to the supplier’s Web site where you’re going to sign up to watch a video demonstration on how to install this model. I know this is a last-minute request. Still, this way we’ll stay on budget."
               ],
@@ -1513,13 +1968,23 @@ window.PRACTICE_DATA = {
                   "answer": 1,
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "I called this meeting because next week this team is scheduled to begin {{installing windows}} in the new building on Bellevue Avenue. Originally, you were going to install the M-FIT on all floors. Our supplier just {{raised the price}} on those frames, so we had to change them. The new type, the M-25, has the {{same dimensions}}, but it’s {{installed differently}}. I’ll send a link to the supplier’s Web site where you’re going to sign up to watch a {{video demonstration}} on how to install this model. I know this is a last-minute request. Still, this way we’ll {{stay on budget}}.",
+                "hints": {
+                  "installing windows": "i_________ w______",
+                  "raised the price": "r_____ t__ p____",
+                  "same dimensions": "s___ d_________",
+                  "installed differently": "i________ d__________",
+                  "video demonstration": "v____ d____________",
+                  "stay on budget": "s___ o_ b_____"
+                }
+              }
             },
             {
               "id": "part4-89-91",
               "start": 2412.721,
               "end": 2485.947,
-              
               "script": [
                 "Thank you for calling Forest Apartments. Press one to speak to our on-site manager. All residents should be aware that next week we will start updating the laundry facilities in each of our buildings. While the work is going on, tenants will not be able to access the laundry facilities in their building. The Maple building will be first. Tenants of the Maple building may use the laundry room in any other building while their facilities are being renovated. Please note that new doors and locks will also be installed, so all tenants will need a new key. Please stop at the main office to pick that up."
               ],
@@ -1560,14 +2025,23 @@ window.PRACTICE_DATA = {
                   "answer": 3,
                   "explanation": "Answer key: D. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "Thank you for calling Forest Apartments. Press one to speak to our on-site manager. All residents should be aware that next week we will start {{updating the laundry facilities}} in each of our buildings. While the work is going on, tenants will {{not be able to access}} the laundry facilities in their building. The Maple building will be first. Tenants of the Maple building may use the laundry room in any other building while their facilities are {{being renovated}}. Please note that {{new doors and locks}} will also be installed, so all tenants will {{need a new key}}. Please stop at the {{main office}} to pick that up.",
+                "hints": {
+                  "updating the laundry facilities": "u_______ t__ l______ f_________",
+                  "not be able to access": "n__ b_ a___ t_ a_____",
+                  "being renovated": "b____ r________",
+                  "new doors and locks": "n__ d____ a__ l____",
+                  "need a new key": "n___ a n__ k__",
+                  "main office": "m___ o_____"
+                }
+              }
             },
             {
               "id": "part4-92-94",
-               "start": 2494.022,
+              "start": 2494.022,
               "end": 2565.505,
-
-              
               "script": [
                 "This message is for Mr. Yun. I’m calling from the rental office. I received the signed contract, and as we confirmed earlier, your rental of the retail space here in the shopping center will begin on the first of October. There are a few more things. You need to schedule a city inspection before the electricity can be turned on. And the owner has agreed to your request to add a storage room, and construction will begin within the week. I think everything can be done by the first of October, and you can open your doors and welcome new customers."
               ],
@@ -1608,14 +2082,23 @@ window.PRACTICE_DATA = {
                   "answer": 0,
                   "explanation": "Answer key: A. The transcript supports this answer."
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "This message is for Mr. Yun. I’m calling from the rental office. I received the {{signed contract}}, and as we confirmed earlier, your {{rental of the retail space}} here in the shopping center will begin on the {{first of October}}. There are a few more things. You need to {{schedule a city inspection}} before the electricity can be turned on. And the owner has agreed to your request to {{add a storage room}}, and construction will begin within the week. I think everything can be done by the first of October, and you can {{open your doors}} and welcome new customers.",
+                "hints": {
+                  "signed contract": "s_____ c_______",
+                  "rental of the retail space": "r_____ o_ t__ r_____ s____",
+                  "first of October": "f____ o_ O______",
+                  "schedule a city inspection": "s_______ a c___ i_________",
+                  "add a storage room": "a__ a s______ r___",
+                  "open your doors": "o___ y___ d____"
+                }
+              }
             },
             {
               "id": "part4-95-97",
-
-                "start": 2573.712,
+              "start": 2573.712,
               "end": 2649.508,
-              
               "script": [
                 "Greetings, Carsin’s cashiers! Let’s take a look at the coupon we just mailed out to rewards members this week. Our local rival, Gilroy’s, has been offering a similar discount to its customers, and business there has been booming. So it’s time we try something similar—but, of course, even better! Our discount offer is ten percent, while theirs is only five percent. Please spend some time looking over the four rules of use at the bottom.",
                 "We may need to revisit the one about using multiple discounts. Our customers do love manufacturer coupons! We will monitor customer complaints."
@@ -1658,11 +2141,21 @@ window.PRACTICE_DATA = {
                   "explanation": "Answer key: C. The transcript supports this answer."
                 }
               ],
-              "image": "assets/images/p4-q95-97-graphic.jpg"
+              "image": "assets/images/p4-q95-97-graphic.jpg",
+              "dictation": {
+                "text": "Greetings, Carsin’s cashiers! Let’s take a look at the {{coupon}} we just mailed out to {{rewards members}} this week. Our local rival, Gilroy’s, has been offering a {{similar discount}} to its customers, and business there has been booming. So it’s time we try something similar—but, of course, even better! Our discount offer is {{ten percent}}, while theirs is only five percent. Please spend some time looking over the {{four rules of use}} at the bottom.\nWe may need to revisit the one about using {{multiple discounts}}. Our customers do love manufacturer coupons! We will monitor customer complaints.",
+                "hints": {
+                  "coupon": "c_____",
+                  "rewards members": "r______ m______",
+                  "similar discount": "s______ d_______",
+                  "ten percent": "t__ p______",
+                  "four rules of use": "f___ r____ o_ u__",
+                  "multiple discounts": "m_______ d________"
+                }
+              }
             },
             {
               "id": "part4-98-100",
-              
               "start": 2660.712,
               "end": 2732.508,
               "script": [
@@ -1706,7 +2199,18 @@ window.PRACTICE_DATA = {
                   "explanation": "Answer key: B. The transcript supports this answer."
                 }
               ],
-              "image": "assets/images/p4-q98-100-graphic.jpg"
+              "image": "assets/images/p4-q98-100-graphic.jpg",
+              "dictation": {
+                "text": "Good morning. I hope you are settling in to your {{new offices}} here at Golden Glove Insurance Company. Let’s plan something fun to get to know each other. On the wall, there’s a list of {{team-building activities}}. After this meeting, put a check mark next to the activity you want to do together {{next Friday afternoon}}. It would be energizing and fun to use our {{volleyball court}}, but I shouldn’t influence you! Please {{make your own choice}}, and we’ll do the one with the {{most votes}}.",
+                "hints": {
+                  "new offices": "n__ o______",
+                  "team-building activities": "t___-________ a_________",
+                  "next Friday afternoon": "n___ F_____ a________",
+                  "volleyball court": "v_________ c____",
+                  "make your own choice": "m___ y___ o__ c_____",
+                  "most votes": "m___ v____"
+                }
+              }
             }
           ]
         }
@@ -2313,7 +2817,6 @@ window.PRACTICE_DATA = {
       ]
     },
     {
-      
       "label": "Part 7",
       "exercises": [
         {
@@ -2323,10 +2826,8 @@ window.PRACTICE_DATA = {
           "sets": [
             {
               "id": "part7-147-148",
-                    "passageTitle": "Questions 147-148 refer to the following article.",
-
-      "passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85\"> <strong> Mayor Lizette Set to Deliver State of the City Address</strong><br> <strong>FALCON HEIGHTS (21 April)– </strong> Mayor Loretta Lizette will deliver her fifth State of the City address at Falcon Heights City Hall, Room 101, on Wednesday, 30 April, beginning at 7:00 PM. The event is open to the public, but seating is first come, first served.<br>Mayor Lizette, who was reelected to her second four-year term last month, will discuss her vision for the future of the city. One issue on her agenda is the controversial application by Panhandle Eatery, a fast-food restaurant, to open a location on historic Hedgerow Boulevard. The speech will be followed by a question-and-answer period. Doors open at 6:30 PM.</div></div>",
-
+              "passageTitle": "Questions 147-148 refer to the following article.",
+              "passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85\"> <strong> Mayor Lizette Set to Deliver State of the City Address</strong><br> <strong>FALCON HEIGHTS (21 April)– </strong> Mayor Loretta Lizette will deliver her fifth State of the City address at Falcon Heights City Hall, Room 101, on Wednesday, 30 April, beginning at 7:00 PM. The event is open to the public, but seating is first come, first served.<br>Mayor Lizette, who was reelected to her second four-year term last month, will discuss her vision for the future of the city. One issue on her agenda is the controversial application by Panhandle Eatery, a fast-food restaurant, to open a location on historic Hedgerow Boulevard. The speech will be followed by a question-and-answer period. Doors open at 6:30 PM.</div></div>",
               "questions": [
                 {
                   "number": 147,
@@ -2356,11 +2857,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-149-150",
-             "passageTitle": "Questions 149-150 refer to the following invitation.",
-
-"passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85; text-align:center;\"><strong>YOU’RE INVITED!</strong><br><br><strong>Corozal Digital’s<br>Tenth Anniversary</strong><br><br>Join us to celebrate your hard work and dedication<br>that got us to this milestone!<br><br>Saturday, June 15<br><br>6:00 p.m. Appetizers and Music<br>7:00 p.m. Dinner<br><br>Bayshore Hotel<br>22 Atlantic Avenue<br><br>RSVP by June 1 to j.bovel@corozaldigital.com.</div></div>",
-
-
+              "passageTitle": "Questions 149-150 refer to the following invitation.",
+              "passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85; text-align:center;\"><strong>YOU’RE INVITED!</strong><br><br><strong>Corozal Digital’s<br>Tenth Anniversary</strong><br><br>Join us to celebrate your hard work and dedication<br>that got us to this milestone!<br><br>Saturday, June 15<br><br>6:00 p.m. Appetizers and Music<br>7:00 p.m. Dinner<br><br>Bayshore Hotel<br>22 Atlantic Avenue<br><br>RSVP by June 1 to j.bovel@corozaldigital.com.</div></div>",
               "questions": [
                 {
                   "number": 149,
@@ -2390,9 +2888,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-151-152",
-                    "passageTitle": "Questions 151-152 refer to the following Web page.",
-"passageHtml": "<div class=\"source-doc\"><div style=\"border:1px solid #888; background:#e5e5e5; padding:8px 12px; font-family:Arial,sans-serif;\"><div style=\"background:#fff; border:1px solid #aaa; padding:6px 10px; margin-bottom:8px; font-size:15px;\">https://www.firststreetcinema.com/classic_film</div><div style=\"display:flex; border:1px solid #888; background:#f5f5f5; text-align:center; font-size:14px;\"><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888;\">Season Program</div><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888; font-weight:bold; background:#fff;\">News</div><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888;\">Tickets</div><div style=\"flex:1; padding:8px 3px;\">Contact</div></div><div style=\"background:#fff; border:1px solid #888; padding:12px;\"><h3>Classic Film Festival</h3><p>The new First Street Cinema is celebrating its opening in June by welcoming filmgoers with these free screenings for fans of classic films. The films will start at 7:00 p.m. Seating is limited, and guests are asked to reserve tickets on our Web site, as tickets will not be offered on-site.</p><p><strong><em>The Hillside Farm</em> — Saturday, June 2</strong><br>The story features a mysterious farm on a hill and three generations of the family living there.</p><p><strong><em>Just Two Wheels</em> — Saturday, June 9</strong><br>A young cyclist spends years preparing for an elite race. This is a heartwarming story of overcoming adversity.</p><p><strong><em>The Missing Papers</em> — Saturday, June 16</strong><br>The puzzling theft of a writer’s manuscript causes a search for the culprit.</p><p><strong><em>A Rambling Homecoming</em> — Saturday, June 23</strong><br>The Khan’s family reunion celebration is marked by a series of comical incidents and misunderstandings. If you need a good laugh, this is the film for you.</p></div></div></div>",
-
+              "passageTitle": "Questions 151-152 refer to the following Web page.",
+              "passageHtml": "<div class=\"source-doc\"><div style=\"border:1px solid #888; background:#e5e5e5; padding:8px 12px; font-family:Arial,sans-serif;\"><div style=\"background:#fff; border:1px solid #aaa; padding:6px 10px; margin-bottom:8px; font-size:15px;\">https://www.firststreetcinema.com/classic_film</div><div style=\"display:flex; border:1px solid #888; background:#f5f5f5; text-align:center; font-size:14px;\"><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888;\">Season Program</div><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888; font-weight:bold; background:#fff;\">News</div><div style=\"flex:1; padding:8px 3px; border-right:1px solid #888;\">Tickets</div><div style=\"flex:1; padding:8px 3px;\">Contact</div></div><div style=\"background:#fff; border:1px solid #888; padding:12px;\"><h3>Classic Film Festival</h3><p>The new First Street Cinema is celebrating its opening in June by welcoming filmgoers with these free screenings for fans of classic films. The films will start at 7:00 p.m. Seating is limited, and guests are asked to reserve tickets on our Web site, as tickets will not be offered on-site.</p><p><strong><em>The Hillside Farm</em> — Saturday, June 2</strong><br>The story features a mysterious farm on a hill and three generations of the family living there.</p><p><strong><em>Just Two Wheels</em> — Saturday, June 9</strong><br>A young cyclist spends years preparing for an elite race. This is a heartwarming story of overcoming adversity.</p><p><strong><em>The Missing Papers</em> — Saturday, June 16</strong><br>The puzzling theft of a writer’s manuscript causes a search for the culprit.</p><p><strong><em>A Rambling Homecoming</em> — Saturday, June 23</strong><br>The Khan’s family reunion celebration is marked by a series of comical incidents and misunderstandings. If you need a good laugh, this is the film for you.</p></div></div></div>",
               "questions": [
                 {
                   "number": 151,
@@ -2422,9 +2919,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-153-156",
-                    "passageTitle": "Questions 153-156 refer to the following online chat discussion.",
-      "passageHtml": "<div class=\"source-doc\"><h3>Online Chat Discussion</h3><p><strong>Aisa Ito [10:08 A.M.]</strong> I'm so glad I found this forum for users of Canomatik products! Has anyone tried the S20 can opener? The electric can opener I've had for years finally broke.</p><p><strong>Tanveer Kumar [10:10 A.M.]</strong> I bought one several years ago, but I don’t think it was worth the money I spent.</p><p><strong>Ingrid Vogel [11:15 A.M.]</strong> I like mine. I used to struggle opening cans. This one makes it easier to open cans of all sizes.</p><p><strong>Laurie Jacobs [2:12 P.M.]</strong> The commercial version is expensive, but there is also a consumer version that costs less.</p><p><strong>John Burwood [2:14 P.M.]</strong> I ordered mine online, and it was defective. I contacted the company’s customer service department, and they sent me a new one that works just fine.</p><p><strong>Laurie Jacobs [2:16 P.M.]</strong> I used to be a cook at a restaurant years ago, and we had a commercial-grade Canomatik can opener back then. I've been using the consumer version at home for nearly a decade. It opens cans safely and easily.</p><p><strong>Aisa Ito [5:15 P.M.]</strong> Thanks, everyone. I'll give it a try.</p></div>",
-
+              "passageTitle": "Questions 153-156 refer to the following online chat discussion.",
+              "passageHtml": "<div class=\"source-doc\"><h3>Online Chat Discussion</h3><p><strong>Aisa Ito [10:08 A.M.]</strong> I'm so glad I found this forum for users of Canomatik products! Has anyone tried the S20 can opener? The electric can opener I've had for years finally broke.</p><p><strong>Tanveer Kumar [10:10 A.M.]</strong> I bought one several years ago, but I don’t think it was worth the money I spent.</p><p><strong>Ingrid Vogel [11:15 A.M.]</strong> I like mine. I used to struggle opening cans. This one makes it easier to open cans of all sizes.</p><p><strong>Laurie Jacobs [2:12 P.M.]</strong> The commercial version is expensive, but there is also a consumer version that costs less.</p><p><strong>John Burwood [2:14 P.M.]</strong> I ordered mine online, and it was defective. I contacted the company’s customer service department, and they sent me a new one that works just fine.</p><p><strong>Laurie Jacobs [2:16 P.M.]</strong> I used to be a cook at a restaurant years ago, and we had a commercial-grade Canomatik can opener back then. I've been using the consumer version at home for nearly a decade. It opens cans safely and easily.</p><p><strong>Aisa Ito [5:15 P.M.]</strong> Thanks, everyone. I'll give it a try.</p></div>",
               "questions": [
                 {
                   "number": 153,
@@ -2478,10 +2974,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-157-158",
-                    "passageTitle": "Questions 157-158 refer to the following text-message chain.",
-
-      "passageHtml": "<div class=\"source-doc\"><h3>Text-Message Chain</h3><p><strong>Gerald Anast [8:58 A.M.]</strong> Hi, Laura. You have enough people to work in our showroom this morning, right?</p><p><strong>Laura Huu [8:59 A.M.]</strong> I do. Brenda, our part-time helper, is here now.</p><p><strong>Gerald Anast [9:01 A.M.]</strong> Good. I’m at the distributor’s warehouse on Crosby Street. It turns out they have the exact style of pendant lights we need for our latest client, Alsford Guesthouse.</p><p><strong>Laura Huu [9:02 A.M.]</strong> I’m surprised you had to go there. We have such a large variety of styles here.</p><p><strong>Gerald Anast [9:04 A.M.]</strong> Well, Alsford’s management was very specific about their design preference. I’m just glad we'll be able to get those lights. I should be back by late morning. Have you looked over our purchase orders and inventory spreadsheets?</p><p><strong>Laura Huu [9:05 A.M.]</strong> I've only been here about ten minutes.</p><p><strong>Gerald Anast [9:06 A.M.]</strong> No problem. When you are caught up, let me know if we're short on any items.</p><p><strong>Laura Huu [9:07 A.M.]</strong> Will do.</p></div>",
-
+              "passageTitle": "Questions 157-158 refer to the following text-message chain.",
+              "passageHtml": "<div class=\"source-doc\"><h3>Text-Message Chain</h3><p><strong>Gerald Anast [8:58 A.M.]</strong> Hi, Laura. You have enough people to work in our showroom this morning, right?</p><p><strong>Laura Huu [8:59 A.M.]</strong> I do. Brenda, our part-time helper, is here now.</p><p><strong>Gerald Anast [9:01 A.M.]</strong> Good. I’m at the distributor’s warehouse on Crosby Street. It turns out they have the exact style of pendant lights we need for our latest client, Alsford Guesthouse.</p><p><strong>Laura Huu [9:02 A.M.]</strong> I’m surprised you had to go there. We have such a large variety of styles here.</p><p><strong>Gerald Anast [9:04 A.M.]</strong> Well, Alsford’s management was very specific about their design preference. I’m just glad we'll be able to get those lights. I should be back by late morning. Have you looked over our purchase orders and inventory spreadsheets?</p><p><strong>Laura Huu [9:05 A.M.]</strong> I've only been here about ten minutes.</p><p><strong>Gerald Anast [9:06 A.M.]</strong> No problem. When you are caught up, let me know if we're short on any items.</p><p><strong>Laura Huu [9:07 A.M.]</strong> Will do.</p></div>",
               "questions": [
                 {
                   "number": 157,
@@ -2511,9 +3005,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-159-161",
-                    "passageTitle": "Questions 159-161 refer to the following e-mail.",
-      "passageHtml": "<div class=\"source-doc\"><div><strong>To:</strong> Nick Foster<br><strong>From:</strong> Natural Spring Garden Products Customer Support<br><strong>Subject:</strong> <strong>Follow-up</strong><br><strong>Date:</strong> October 28</div><p>Dear Mr. Foster,</p><p>Thank you for your recent purchase of a Serene Bird Bath from Natural Spring Garden Products. Its steady, cascading flow of water down several levels will attract native birds to your garden and is sure to provide a cool, calming environment.</p><p>I see that your order was placed on October 21 and arrived on October 24. I hope that you have been pleased with the product thus far. Please remember that your purchase is covered by a three-year warranty. If you experience any issues with its operation, feel free to reach out to our customer service team at 1-800-555-0168.</p><p>Would you mind taking two minutes to complete a brief survey? Your responses will enable us to learn more about our customers so that we can more effectively market our products and services. To access the survey, please visit our Web site at www.naturalspringgardenproducts.com/review.</p><p>Sincerely,<br>Ken Iwata<br>Customer Support, Natural Spring Garden Products</p></div>",
-   
+              "passageTitle": "Questions 159-161 refer to the following e-mail.",
+              "passageHtml": "<div class=\"source-doc\"><div><strong>To:</strong> Nick Foster<br><strong>From:</strong> Natural Spring Garden Products Customer Support<br><strong>Subject:</strong> <strong>Follow-up</strong><br><strong>Date:</strong> October 28</div><p>Dear Mr. Foster,</p><p>Thank you for your recent purchase of a Serene Bird Bath from Natural Spring Garden Products. Its steady, cascading flow of water down several levels will attract native birds to your garden and is sure to provide a cool, calming environment.</p><p>I see that your order was placed on October 21 and arrived on October 24. I hope that you have been pleased with the product thus far. Please remember that your purchase is covered by a three-year warranty. If you experience any issues with its operation, feel free to reach out to our customer service team at 1-800-555-0168.</p><p>Would you mind taking two minutes to complete a brief survey? Your responses will enable us to learn more about our customers so that we can more effectively market our products and services. To access the survey, please visit our Web site at www.naturalspringgardenproducts.com/review.</p><p>Sincerely,<br>Ken Iwata<br>Customer Support, Natural Spring Garden Products</p></div>",
               "questions": [
                 {
                   "number": 159,
@@ -2555,9 +3048,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-162-164",
-      "passageTitle": "Questions 162-164 refer to the following article.",
-      "passageHtml": "<div class=\"source-doc\"><h3>Home Style Clothing Line Debuts</h3><p>MANILA (September 18)—Inspired by the handmade crafts of the Philippines, local designer Maritess Bautista has introduced Home Style, a clothing brand that features fabrics woven by area artisans using traditional practices.</p><p>Bautista first learned basic weaving techniques from her mother and aunts in her youth and built on that knowledge as she studied at the Manila School of Fashion Design. —[1]—. She then spent the next ten years working as a junior designer for Trendy Today. —[2]—. Finally, she returned to her hometown of San Jacinto to found Home Style.</p><p>Home Style’s debut collection includes clothing and hair accessories that utilize the weaving techniques and designs that the area is known for. —[3]—. Ms. Bautista purchases all the textiles she uses from local craftspeople.</p><p>Currently, Home Style merchandise is available only in select San Jacinto-area stores. —[4]—.</p><p>“I want to keep production local,” said Ms. Bautista. “That’s good for the artisans, and it’s authentic. But I don’t want the products to remain local. I want to bring our designs to the whole country—maybe even the world.”</p></div>",
-    
+              "passageTitle": "Questions 162-164 refer to the following article.",
+              "passageHtml": "<div class=\"source-doc\"><h3>Home Style Clothing Line Debuts</h3><p>MANILA (September 18)—Inspired by the handmade crafts of the Philippines, local designer Maritess Bautista has introduced Home Style, a clothing brand that features fabrics woven by area artisans using traditional practices.</p><p>Bautista first learned basic weaving techniques from her mother and aunts in her youth and built on that knowledge as she studied at the Manila School of Fashion Design. —[1]—. She then spent the next ten years working as a junior designer for Trendy Today. —[2]—. Finally, she returned to her hometown of San Jacinto to found Home Style.</p><p>Home Style’s debut collection includes clothing and hair accessories that utilize the weaving techniques and designs that the area is known for. —[3]—. Ms. Bautista purchases all the textiles she uses from local craftspeople.</p><p>Currently, Home Style merchandise is available only in select San Jacinto-area stores. —[4]—.</p><p>“I want to keep production local,” said Ms. Bautista. “That’s good for the artisans, and it’s authentic. But I don’t want the products to remain local. I want to bring our designs to the whole country—maybe even the world.”</p></div>",
               "questions": [
                 {
                   "number": 162,
@@ -2599,9 +3091,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-165-167",
-      "passageTitle": "Questions 165-167 refer to the following Web page.",
-"passageHtml": "<div class=\"source-doc\" style=\"border:3px solid #555; padding:0; background:#fff; font-family:Arial,sans-serif; color:#222;\"><div style=\"background:#ddd; padding:10px 20px; border-bottom:3px solid #555;\"><div style=\"display:flex; align-items:center; gap:8px;\"><div style=\"flex:1; border:2px solid #555; border-radius:22px; background:#fff; padding:5px 12px; font-size:16px;\">https://www.brandmarkproductsinc.com</div><div style=\"width:36px; height:36px; border:2px solid #555; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px;\">▶</div></div></div><div style=\"display:flex; text-align:center; border-bottom:3px solid #555; font-size:16px;\"><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555; background:#fff; font-weight:bold; text-decoration:underline;\">About</div><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555;\">Products</div><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555;\">Start Here</div><div style=\"flex:1; padding:6px 2px;\">Contact Us</div></div><div style=\"padding:22px 20px 24px; font-size:16px; line-height:1.38;\"><p style=\"text-align:center; font-style:italic; margin:0 0 14px;\">Make your mark with your logo on our products!</p><p style=\"margin:0 0 14px;\">There is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.</p><p style=\"margin:0 0 14px;\">Our 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.</p><p style=\"margin:0;\">To place an order, use the “Start Here” tab or call 1-800-555-0155 to speak with a customer service representative.</p></div></div>",
- 
+              "passageTitle": "Questions 165-167 refer to the following Web page.",
+              "passageHtml": "<div class=\"source-doc\" style=\"border:3px solid #555; padding:0; background:#fff; font-family:Arial,sans-serif; color:#222;\"><div style=\"background:#ddd; padding:10px 20px; border-bottom:3px solid #555;\"><div style=\"display:flex; align-items:center; gap:8px;\"><div style=\"flex:1; border:2px solid #555; border-radius:22px; background:#fff; padding:5px 12px; font-size:16px;\">https://www.brandmarkproductsinc.com</div><div style=\"width:36px; height:36px; border:2px solid #555; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px;\">▶</div></div></div><div style=\"display:flex; text-align:center; border-bottom:3px solid #555; font-size:16px;\"><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555; background:#fff; font-weight:bold; text-decoration:underline;\">About</div><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555;\">Products</div><div style=\"flex:1; padding:6px 2px; border-right:2px solid #555;\">Start Here</div><div style=\"flex:1; padding:6px 2px;\">Contact Us</div></div><div style=\"padding:22px 20px 24px; font-size:16px; line-height:1.38;\"><p style=\"text-align:center; font-style:italic; margin:0 0 14px;\">Make your mark with your logo on our products!</p><p style=\"margin:0 0 14px;\">There is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.</p><p style=\"margin:0 0 14px;\">Our 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.</p><p style=\"margin:0;\">To place an order, use the “Start Here” tab or call 1-800-555-0155 to speak with a customer service representative.</p></div></div>",
               "questions": [
                 {
                   "number": 165,
@@ -2643,9 +3134,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-168-171",
-          "passageTitle": "Questions 168-171 refer to the following Web page.",
-"passageHtml": "<div class=\"source-doc\" style=\"border:4px ridge #888; padding:8px; background:#fff; font-family:Arial,sans-serif; color:#333; box-sizing:border-box;\"><div style=\"border:2px solid #777; padding:6px 16px; background:#eee;\"><div style=\"border:1.5px solid #555; border-radius:12px; background:#fff; padding:9px 12px; font-size:16px;\">https://www.clarrellestate.com.au/about</div></div><div style=\"display:flex; text-align:center; border:2px solid #777; border-top:0; font-size:16px; background:#fff;\"><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777; font-weight:bold;\">About</div><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777;\">Events</div><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777;\">Photos</div><div style=\"flex:1; padding:8px 3px;\">The Foundation</div></div><div style=\"border:2px solid #777; border-top:0; padding:30px 16px 36px; font-size:16px; line-height:1.25; background:#fff;\"><p style=\"margin:0 0 30px;\">Welcome to the Clarrell Estate—Ballarton’s premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.</p><p style=\"margin:0 0 30px;\">The Clarrell Estate’s museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists’ curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.</p><p style=\"margin:0;\">Join the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.</p></div></div>",
-
+              "passageTitle": "Questions 168-171 refer to the following Web page.",
+              "passageHtml": "<div class=\"source-doc\" style=\"border:4px ridge #888; padding:8px; background:#fff; font-family:Arial,sans-serif; color:#333; box-sizing:border-box;\"><div style=\"border:2px solid #777; padding:6px 16px; background:#eee;\"><div style=\"border:1.5px solid #555; border-radius:12px; background:#fff; padding:9px 12px; font-size:16px;\">https://www.clarrellestate.com.au/about</div></div><div style=\"display:flex; text-align:center; border:2px solid #777; border-top:0; font-size:16px; background:#fff;\"><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777; font-weight:bold;\">About</div><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777;\">Events</div><div style=\"flex:1; padding:8px 3px; border-right:2px solid #777;\">Photos</div><div style=\"flex:1; padding:8px 3px;\">The Foundation</div></div><div style=\"border:2px solid #777; border-top:0; padding:30px 16px 36px; font-size:16px; line-height:1.25; background:#fff;\"><p style=\"margin:0 0 30px;\">Welcome to the Clarrell Estate—Ballarton’s premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.</p><p style=\"margin:0 0 30px;\">The Clarrell Estate’s museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists’ curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.</p><p style=\"margin:0;\">Join the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.</p></div></div>",
               "questions": [
                 {
                   "number": 168,
@@ -2656,7 +3146,7 @@ window.PRACTICE_DATA = {
                     "A local gardening club",
                     "An opportunity to buy art"
                   ],
-                  "answer":0,
+                  "answer": 0,
                   "explanation": "According to the supplied answer key, the correct answer is A. Review the information in the passage that directly supports this choice."
                 },
                 {
@@ -2699,9 +3189,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-172-175",
-      "passageTitle": "Questions 172-175 refer to the following job advertisement.",
-      "passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85\"> <strong>Finance Director</strong> <br><br>The Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. —[1]—. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. —[3]—. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.<br><br>Preference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.</div></div>",
-    
+              "passageTitle": "Questions 172-175 refer to the following job advertisement.",
+              "passageHtml": "<div class=\"source-doc\"><div style=\"line-height:1.85\"> <strong>Finance Director</strong> <br><br>The Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. —[1]—. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. —[3]—. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.<br><br>Preference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.</div></div>",
               "questions": [
                 {
                   "number": 172,
@@ -2755,9 +3244,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-176-180",
-      "passageTitle": "Questions 176-180 refer to the following e-mails.",
-"passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.3;\"><div style=\"border:3px ridge #888;background:#eee;padding:10px 14px;margin-bottom:55px;\"><div style=\"display:grid;grid-template-columns:145px 1fr;gap:5px 10px;font-size:16px;margin-bottom:10px;font-family:Arial,sans-serif;\"><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">To:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Bridget Morandi</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">From:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Marybeth Wright</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Date:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">March 23</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Subject:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Refund request</div></div><div style=\"height:300px;overflow-y:auto;border:1px solid #777;background:#fff;padding:5px 12px;font-size:16px;line-height:1.3;\"><p style=\"margin:0 0 16px;\">Hi Bridget,</p><p style=\"margin:0 0 18px;\">I was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.</p><p style=\"margin:0 0 18px;\">She said she hasn’t received her refund yet. Did she contact you?</p><p style=\"margin:0 0 16px;\">Best,</p><p style=\"margin:0;\">Marybeth Wright</p></div></div><div style=\"border:3px ridge #888;background:#eee;padding:10px 14px;\"><div style=\"display:grid;grid-template-columns:145px 1fr;gap:5px 10px;font-size:16px;margin-bottom:10px;font-family:Arial,sans-serif;\"><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">To:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Marybeth Wright</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">From:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Bridget Morandi</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Date:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">March 24</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Subject:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Re: Refund request</div></div><div style=\"height:350px;overflow-y:auto;border:1px solid #777;background:#fff;padding:5px 12px;font-size:16px;line-height:1.3;\"><p style=\"margin:0 0 16px;\">Hi Marybeth,</p><p style=\"margin:0 0 18px;\">The name is familiar, but Ms. Reddy hasn’t been in touch with me personally. Actually, I’m not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.</p><p style=\"margin:0 0 18px;\">I don’t know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.</p><p style=\"margin:0 0 18px;\">Maybe Ms. Reddy can attend your second semester class instead of this semester’s. That would be my suggestion.</p><p style=\"margin:0;\">Bridget Morandi</p></div></div></div>",
-
+              "passageTitle": "Questions 176-180 refer to the following e-mails.",
+              "passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.3;\"><div style=\"border:3px ridge #888;background:#eee;padding:10px 14px;margin-bottom:55px;\"><div style=\"display:grid;grid-template-columns:145px 1fr;gap:5px 10px;font-size:16px;margin-bottom:10px;font-family:Arial,sans-serif;\"><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">To:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Bridget Morandi</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">From:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Marybeth Wright</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Date:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">March 23</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Subject:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Refund request</div></div><div style=\"height:300px;overflow-y:auto;border:1px solid #777;background:#fff;padding:5px 12px;font-size:16px;line-height:1.3;\"><p style=\"margin:0 0 16px;\">Hi Bridget,</p><p style=\"margin:0 0 18px;\">I was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.</p><p style=\"margin:0 0 18px;\">She said she hasn’t received her refund yet. Did she contact you?</p><p style=\"margin:0 0 16px;\">Best,</p><p style=\"margin:0;\">Marybeth Wright</p></div></div><div style=\"border:3px ridge #888;background:#eee;padding:10px 14px;\"><div style=\"display:grid;grid-template-columns:145px 1fr;gap:5px 10px;font-size:16px;margin-bottom:10px;font-family:Arial,sans-serif;\"><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">To:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Marybeth Wright</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">From:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Bridget Morandi</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Date:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">March 24</div><div style=\"background:#ddd;border:1px solid #999;padding:3px 7px;font-weight:bold;\">Subject:</div><div style=\"background:#fff;border:1px solid #555;padding:3px 10px;font-family:Georgia,serif;font-weight:normal;\">Re: Refund request</div></div><div style=\"height:350px;overflow-y:auto;border:1px solid #777;background:#fff;padding:5px 12px;font-size:16px;line-height:1.3;\"><p style=\"margin:0 0 16px;\">Hi Marybeth,</p><p style=\"margin:0 0 18px;\">The name is familiar, but Ms. Reddy hasn’t been in touch with me personally. Actually, I’m not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.</p><p style=\"margin:0 0 18px;\">I don’t know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.</p><p style=\"margin:0 0 18px;\">Maybe Ms. Reddy can attend your second semester class instead of this semester’s. That would be my suggestion.</p><p style=\"margin:0;\">Bridget Morandi</p></div></div></div>",
               "questions": [
                 {
                   "number": 176,
@@ -2823,9 +3311,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-181-185",
-      "passageTitle": "Questions 181-185 refer to the following article and letter to the editor.",
-"passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.2;\"><h2 style=\"text-align:center;font-size:28px;font-weight:bold;margin:0 0 2px;letter-spacing:1px;\">New Bakery Coming to Town</h2><div style=\"height:5px;background:#ccc;margin:0 0 24px;\"></div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:16px;align-items:start;\"><div><p style=\"margin:0 0 14px;\">OREVALE CITY (October 14)—A Cresson’s Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain’s first within the city limits. Like all Cresson’s Bakery stores, it will operate seven days a week.</p><p style=\"margin:0;\">The only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson’s Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.</p></div><div><p style=\"margin:0 0 14px;\">The bakery will occupy Canton Avenue’s smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.</p><p style=\"margin:0 0 14px;\">Gina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.</p><p style=\"margin:0;\">Cresson’s Bakery is slated to welcome its first customers in early March.</p></div></div><div style=\"margin:105px 12px 0;border:2px solid #555;padding:8px 48px 22px;font-size:15px;line-height:1.12;\"><p style=\"margin:0 0 14px;\">Dear Editor,</p><p style=\"margin:0 0 16px;\">As a lifelong resident of Orevale City, I appreciate your coverage of Cresson’s Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city’s Historic Preservation Committee, I was primarily concerned about the bakery’s architecture. The initial building design for Cresson’s Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.</p><p style=\"margin:0;\">Sincerely,<br>Gina Holton</p></div></div>",
-              
+              "passageTitle": "Questions 181-185 refer to the following article and letter to the editor.",
+              "passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.2;\"><h2 style=\"text-align:center;font-size:28px;font-weight:bold;margin:0 0 2px;letter-spacing:1px;\">New Bakery Coming to Town</h2><div style=\"height:5px;background:#ccc;margin:0 0 24px;\"></div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:16px;align-items:start;\"><div><p style=\"margin:0 0 14px;\">OREVALE CITY (October 14)—A Cresson’s Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain’s first within the city limits. Like all Cresson’s Bakery stores, it will operate seven days a week.</p><p style=\"margin:0;\">The only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson’s Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.</p></div><div><p style=\"margin:0 0 14px;\">The bakery will occupy Canton Avenue’s smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.</p><p style=\"margin:0 0 14px;\">Gina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.</p><p style=\"margin:0;\">Cresson’s Bakery is slated to welcome its first customers in early March.</p></div></div><div style=\"margin:105px 12px 0;border:2px solid #555;padding:8px 48px 22px;font-size:15px;line-height:1.12;\"><p style=\"margin:0 0 14px;\">Dear Editor,</p><p style=\"margin:0 0 16px;\">As a lifelong resident of Orevale City, I appreciate your coverage of Cresson’s Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city’s Historic Preservation Committee, I was primarily concerned about the bakery’s architecture. The initial building design for Cresson’s Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.</p><p style=\"margin:0;\">Sincerely,<br>Gina Holton</p></div></div>",
               "questions": [
                 {
                   "number": 181,
@@ -2891,9 +3378,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-186-190",
-    "passageTitle": "Questions 186-190 refer to the following letter, article, and notice.",
-"passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.2;\"><div style=\"max-width:100%;margin:0 0 65px;padding:22px 8%;font-size:15px;border:2px solid #777;background:#fff;box-sizing:border-box;\">Brandy Mortimer<br>Raxconnect, Inc.<br>620 Weir Road<br>Glasgow G91 9HX</p><p style=\"margin:0 0 20px;\">11 March</p><p style=\"margin:0 0 16px;\">Alyssa Susilo<br>29 Lefroy Street<br>Glasgow G3 7BQ</p><p style=\"margin:0 0 16px;\">Dear Ms. Susilo,</p><p style=\"margin:0 0 16px;\">As you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.</p><p style=\"margin:0 0 16px;\">Raxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.</p><p style=\"margin:0;\">Sincerely,</p><p style=\"margin:12px 0 0;font-style:italic;font-size:19px;\">Brandy Mortimer</p><p style=\"margin:0;\">Brandy Mortimer, Utilities Adviser</p></div><div style=\"width:44%;margin:0 auto 55px;font-size:14px;line-height:1.22;\"><h3 style=\"text-align:center;font-size:21px;margin:0 0 8px;padding-bottom:5px;border-bottom:3px solid #555;\">Raxconnect Expands Service</h3><p style=\"margin:0 0 14px;text-align:justify;\">GLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.</p><p style=\"margin:0 0 14px;text-align:justify;\">For the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.</p><p style=\"margin:0;text-align:justify;\">The moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.</p><div style=\"border-bottom:3px solid #555;margin-top:6px;\"></div></div><div style=\"border:2px solid #777;padding:10px 5.5%;font-size:15px;line-height:1.25;\"><h3 style=\"text-align:center;font-size:18px;font-weight:normal;margin:0 0 16px;\">Notice of Temporary Road Closure</h3><p style=\"margin:0;text-align:justify;\">Please be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.</p></div></div>",
-  
+              "passageTitle": "Questions 186-190 refer to the following letter, article, and notice.",
+              "passageHtml": "<div class=\"source-doc\" style=\"font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.2;\"><div style=\"max-width:100%;margin:0 0 65px;padding:22px 8%;font-size:15px;border:2px solid #777;background:#fff;box-sizing:border-box;\">Brandy Mortimer<br>Raxconnect, Inc.<br>620 Weir Road<br>Glasgow G91 9HX</p><p style=\"margin:0 0 20px;\">11 March</p><p style=\"margin:0 0 16px;\">Alyssa Susilo<br>29 Lefroy Street<br>Glasgow G3 7BQ</p><p style=\"margin:0 0 16px;\">Dear Ms. Susilo,</p><p style=\"margin:0 0 16px;\">As you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.</p><p style=\"margin:0 0 16px;\">Raxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.</p><p style=\"margin:0;\">Sincerely,</p><p style=\"margin:12px 0 0;font-style:italic;font-size:19px;\">Brandy Mortimer</p><p style=\"margin:0;\">Brandy Mortimer, Utilities Adviser</p></div><div style=\"width:44%;margin:0 auto 55px;font-size:14px;line-height:1.22;\"><h3 style=\"text-align:center;font-size:21px;margin:0 0 8px;padding-bottom:5px;border-bottom:3px solid #555;\">Raxconnect Expands Service</h3><p style=\"margin:0 0 14px;text-align:justify;\">GLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.</p><p style=\"margin:0 0 14px;text-align:justify;\">For the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.</p><p style=\"margin:0;text-align:justify;\">The moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.</p><div style=\"border-bottom:3px solid #555;margin-top:6px;\"></div></div><div style=\"border:2px solid #777;padding:10px 5.5%;font-size:15px;line-height:1.25;\"><h3 style=\"text-align:center;font-size:18px;font-weight:normal;margin:0 0 16px;\">Notice of Temporary Road Closure</h3><p style=\"margin:0;text-align:justify;\">Please be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.</p></div></div>",
               "questions": [
                 {
                   "number": 186,
@@ -2959,10 +3445,8 @@ window.PRACTICE_DATA = {
             },
             {
               "id": "part7-191-195",
-      "passageTitle": "Questions 191-195 refer to the following press release, e-mail, and review.",
-"passageHtml": "<div class=\"source-doc\" style=\"font-family:Arial,sans-serif;color:#333;line-height:1.3;\"><div style=\"border:2px solid #777;padding:14px 5.5%;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\"><h3 style=\"font-size:16px;font-weight:bold;margin:0 0 14px;\">FOR IMMEDIATE RELEASE</h3><p style=\"margin:0 0 14px;\"><strong>Contact:</strong> Kevin Oessenich, kevin.o@albertandannies.com.au</p><p style=\"margin:0 0 14px;text-align:justify;\">GOOLWA (2 November)—Yesterday, Albert and Annie’s, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.</p><p style=\"margin:0;text-align:justify;\">The company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie’s products in mid-December.</p></div><div style=\"border:2px solid #999;background:#eee;padding:10px 16px;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\"><div style=\"display:grid;grid-template-columns:105px minmax(0,1fr);gap:5px 10px;margin-bottom:8px;\"><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">To:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Kevin Oessenich &lt;kevin.o@albertandannies.com.au&gt;</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">From:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Skye Botha &lt;sbotha@westerncapeeats.co.za&gt;</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">Date:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">3 November</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">Subject:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Interview request</div></div><div style=\"background:#fff;border:1px solid #888;padding:10px 10px 14px;line-height:1.25;\"><p style=\"margin:0 0 18px;\">Dear Mr. Oessenich,</p><p style=\"margin:0 0 18px;\">I am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company’s founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie’s will be promoting itself at this year’s Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.</p><p style=\"margin:0 0 18px;\">The interview can be conducted by phone or video chat. I look forward to your reply.</p><p style=\"margin:0 0 18px;\">Sincerely,</p><p style=\"margin:0;\">Skye Botha</p></div></div><div style=\"border:2px solid #777;margin:0 auto;font-family:Arial,sans-serif;font-size:15px;line-height:1.35;background:#fff;\"><div style=\"border-bottom:2px solid #888;background:#eee;padding:8px 10px;\"><div style=\"border:1px solid #888;border-radius:8px;background:#fff;padding:6px 10px;overflow-wrap:anywhere;\">https://www.westerncapeeats.co.za/reviews</div></div><div style=\"display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid #888;text-align:center;\"><div style=\"padding:8px 3px;border-right:1px solid #888;\">About</div><div style=\"padding:8px 3px;border-right:1px solid #888;\">News</div><div style=\"padding:8px 3px;border-right:1px solid #888;\">Events</div><div style=\"padding:8px 3px;font-weight:bold;\">Reviews</div></div><div style=\"padding:16px 5%;\"><p style=\"margin:0 0 26px;\">Jim Sato, 31 December</p><p style=\"margin:0;text-align:justify;\">Your article informing me about Albert and Annie’s, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie’s booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can’t wait!</p></div></div></div>",
-  
-              
+              "passageTitle": "Questions 191-195 refer to the following press release, e-mail, and review.",
+              "passageHtml": "<div class=\"source-doc\" style=\"font-family:Arial,sans-serif;color:#333;line-height:1.3;\"><div style=\"border:2px solid #777;padding:14px 5.5%;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\"><h3 style=\"font-size:16px;font-weight:bold;margin:0 0 14px;\">FOR IMMEDIATE RELEASE</h3><p style=\"margin:0 0 14px;\"><strong>Contact:</strong> Kevin Oessenich, kevin.o@albertandannies.com.au</p><p style=\"margin:0 0 14px;text-align:justify;\">GOOLWA (2 November)—Yesterday, Albert and Annie’s, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.</p><p style=\"margin:0;text-align:justify;\">The company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie’s products in mid-December.</p></div><div style=\"border:2px solid #999;background:#eee;padding:10px 16px;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\"><div style=\"display:grid;grid-template-columns:105px minmax(0,1fr);gap:5px 10px;margin-bottom:8px;\"><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">To:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Kevin Oessenich &lt;kevin.o@albertandannies.com.au&gt;</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">From:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Skye Botha &lt;sbotha@westerncapeeats.co.za&gt;</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">Date:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">3 November</div><strong style=\"background:#ddd;border:1px solid #888;padding:3px 6px;\">Subject:</strong><div style=\"background:#fff;border:1px solid #888;padding:3px 8px;\">Interview request</div></div><div style=\"background:#fff;border:1px solid #888;padding:10px 10px 14px;line-height:1.25;\"><p style=\"margin:0 0 18px;\">Dear Mr. Oessenich,</p><p style=\"margin:0 0 18px;\">I am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company’s founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie’s will be promoting itself at this year’s Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.</p><p style=\"margin:0 0 18px;\">The interview can be conducted by phone or video chat. I look forward to your reply.</p><p style=\"margin:0 0 18px;\">Sincerely,</p><p style=\"margin:0;\">Skye Botha</p></div></div><div style=\"border:2px solid #777;margin:0 auto;font-family:Arial,sans-serif;font-size:15px;line-height:1.35;background:#fff;\"><div style=\"border-bottom:2px solid #888;background:#eee;padding:8px 10px;\"><div style=\"border:1px solid #888;border-radius:8px;background:#fff;padding:6px 10px;overflow-wrap:anywhere;\">https://www.westerncapeeats.co.za/reviews</div></div><div style=\"display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid #888;text-align:center;\"><div style=\"padding:8px 3px;border-right:1px solid #888;\">About</div><div style=\"padding:8px 3px;border-right:1px solid #888;\">News</div><div style=\"padding:8px 3px;border-right:1px solid #888;\">Events</div><div style=\"padding:8px 3px;font-weight:bold;\">Reviews</div></div><div style=\"padding:16px 5%;\"><p style=\"margin:0 0 26px;\">Jim Sato, 31 December</p><p style=\"margin:0;text-align:justify;\">Your article informing me about Albert and Annie’s, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie’s booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can’t wait!</p></div></div></div>",
               "questions": [
                 {
                   "number": 191,
@@ -3027,10 +3511,9 @@ window.PRACTICE_DATA = {
               ]
             },
             {
-          "id": "part7-196-200",
-  "passageTitle": "Questions 196-200 refer to the following blog post and online forms.",
-      "passageHtml": "<div class=\"source-doc\" style=\"font-family:Arial,sans-serif;color:#333;line-height:1.3;\"><div style=\"border:2px solid #777;padding:14px 5.5%;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\" ><h3>Ben’s Nonprofit Burst—Resources for those who work in the nonprofit sector</h3><h4>Getting Grants</h4><p>Posted on August 18 by Ben Fineman</p><p>Grant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the $350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.</p> </div> <div> <h3>www.kristinagilliam.ca/feedback — Natalie Ballard</h3><p>Thank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.</p><p><strong>Name:</strong> Natalie Ballard<br><strong>Location:</strong> Winnipeg</p><p><strong>Comment:</strong> Relatively short compared to other writing courses I’ve taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I’m glad to now have her as a resource if I ever get hired as a grant writer. Fortunately, I used Ben’s Nonprofit Burst’s promo code when I registered. Otherwise, I’d have considered the tuition too high. The Website gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.</p><hr><h3>www.kristinagilliam.ca/feedback — Paul Voigt</h3><p>Thank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.</p><p><strong>Name:</strong> Paul Voigt<br><strong>Location:</strong> Toronto</p><p><strong>Comment:</strong> This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.</p></div></div>",
-    
+              "id": "part7-196-200",
+              "passageTitle": "Questions 196-200 refer to the following blog post and online forms.",
+              "passageHtml": "<div class=\"source-doc\" style=\"font-family:Arial,sans-serif;color:#333;line-height:1.3;\"><div style=\"border:2px solid #777;padding:14px 5.5%;margin:0 auto 28px;font-family:Georgia,'Times New Roman',serif;font-size:15px;\" ><h3>Ben’s Nonprofit Burst—Resources for those who work in the nonprofit sector</h3><h4>Getting Grants</h4><p>Posted on August 18 by Ben Fineman</p><p>Grant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the $350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.</p> </div> <div> <h3>www.kristinagilliam.ca/feedback — Natalie Ballard</h3><p>Thank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.</p><p><strong>Name:</strong> Natalie Ballard<br><strong>Location:</strong> Winnipeg</p><p><strong>Comment:</strong> Relatively short compared to other writing courses I’ve taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I’m glad to now have her as a resource if I ever get hired as a grant writer. Fortunately, I used Ben’s Nonprofit Burst’s promo code when I registered. Otherwise, I’d have considered the tuition too high. The Website gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.</p><hr><h3>www.kristinagilliam.ca/feedback — Paul Voigt</h3><p>Thank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.</p><p><strong>Name:</strong> Paul Voigt<br><strong>Location:</strong> Toronto</p><p><strong>Comment:</strong> This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.</p></div></div>",
               "questions": [
                 {
                   "number": 196,
@@ -3097,7 +3580,6 @@ window.PRACTICE_DATA = {
           ]
         }
       ]
-    
     }
   ]
 };
