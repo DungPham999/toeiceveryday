@@ -29,9 +29,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Who hỏi người được mời; mọi người trong danh sách là câu trả lời phù hợp.",
               "dictation": {
-                "text": "Question 7. Who was invited {{to the press conference}}?\n(A) I'd be happy to.\n(B) An e-mail from the director.\n(C) {{Everyone on this list}}.",
+                "text": "Question 7. {{Who}} was {{invited to the press conference}}?\n(A) I'd be happy to.\n(B) An e-mail from the director.\n(C) {{Everyone on this list}}.",
                 "hints": {
-                  "to the press conference": "t_ t__ p____ c_________",
+                  "Who": "W__",
+                  "invited to the press conference": "i______ t_ t__ p____ c_________",
                   "Everyone on this list": "E_______ o_ t___ l___"
                 }
               }
@@ -53,9 +54,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Not that I'm aware of = theo tôi biết thì không. B và C chỉ liên tưởng đến việc di chuyển và nhà máy.",
               "dictation": {
-                "text": "Question 8. Is Mr. Yagami {{thinking about moving}} the factory?\n(A) Not that {{I'm aware}} of.\n(B) Her truck is parked outside.\n(C) The new manufacturing regulations.",
+                "text": "Question 8. Is Mr. Yagami thinking about {{moving the factory}}?\n(A) Not that {{I'm aware}} of.\n(B) Her truck is parked outside.\n(C) The new manufacturing regulations.",
                 "hints": {
-                  "thinking about moving": "t_______ a____ m_____",
+                  "moving the factory": "m_____ t__ f______",
                   "I'm aware": "I'_ a____"
                 }
               }
@@ -77,10 +78,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "When hỏi thời điểm: Khi nào tôi nên dọn món khai vị ra;\n. set và reset là bẫy đồng âm.",
               "dictation": {
-                "text": "Question 9. When should I {{set the appetizers out}}?\n(A) Sure, I'm starting to feel hungry.\n(B) Where is the reset button?\n(C) When most of {{the guests have arrived}}.",
+                "text": "Question 9. {{When}} should I {{set the appetizers out}}?\n(A) Sure, I'm starting to feel hungry.\n(B) Where is the reset button?\n(C) When most of the {{guests have arrived}}.",
                 "hints": {
+                  "When": "W___",
                   "set the appetizers out": "s__ t__ a_________ o__",
-                  "the guests have arrived": "t__ g_____ h___ a______"
+                  "guests have arrived": "g_____ h___ a______"
                 }
               }
             },
@@ -101,9 +103,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Đáp lại đề nghị thảo luận bằng cách hỏi xem hiện tại có thời gian không.",
               "dictation": {
-                "text": "Question 10. Let's discuss {{what the consultant recommended}}.\n(A) It was very helpful, thanks.\n(B) Do you {{have time right now}}?\n(C) Along the hallway.",
+                "text": "Question 10. Let's {{discuss what the consultant recommended}}.\n(A) It was very helpful, thanks.\n(B) Do you {{have time right now}}?\n(C) Along the hallway.",
                 "hints": {
-                  "what the consultant recommended": "w___ t__ c_________ r__________",
+                  "discuss what the consultant recommended": "d______ w___ t__ c_________ r__________",
                   "have time right now": "h___ t___ r____ n__"
                 }
               }
@@ -125,9 +127,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Which hỏi tên hội thảo; A nêu cụ thể chủ đề kế toán thuế. B lặp training, C sai loại câu hỏi.",
               "dictation": {
-                "text": "Question 11. Which training seminar is {{being held this afternoon}}?\n(A) I think it's “{{Basics of Tax Accounting}}.”\n(B) The training company has several instructors.\n(C) No, in the conference room.",
+                "text": "Question 11. {{Which}} {{training seminar is being held}} this afternoon?\n(A) I think it's “{{Basics of Tax Accounting}}.”\n(B) The training company has several instructors.\n(C) No, in the conference room.",
                 "hints": {
-                  "being held this afternoon": "b____ h___ t___ a________",
+                  "Which": "W____",
+                  "training seminar is being held": "t_______ s______ i_ b____ h___",
                   "Basics of Tax Accounting": "B_____ o_ T__ A_________"
                 }
               }
@@ -149,9 +152,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C giải thích gián tiếp rằng quản lý kiểm soát âm lượng. A chỉ nêu loại nhạc; B không giải thích lý do.",
               "dictation": {
-                "text": "Question 12. Why's the music in {{this store so loud}}?\n(A) A collection of pop songs.\n(B) OK, I'll turn them on.\n(C) My {{manager controls the volume}}.",
+                "text": "Question 12. {{Why's}} the {{music in this store}} so loud?\n(A) A collection of pop songs.\n(B) OK, I'll turn them on.\n(C) My {{manager controls the volume}}.",
                 "hints": {
-                  "this store so loud": "t___ s____ s_ l___",
+                  "Why's": "W__'_",
+                  "music in this store": "m____ i_ t___ s____",
                   "manager controls the volume": "m______ c_______ t__ v_____"
                 }
               }
@@ -173,9 +177,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Câu hỏi đuôi xác nhận phòng khám đông; A đồng tình trực tiếp.",
               "dictation": {
-                "text": "Question 13. The {{clinic's busy today, isn't}} it?\n(A) {{It certainly is}}.\n(B) An appointment with Dr. Smith.\n(C) No, my next shift is tomorrow.",
+                "text": "Question 13. The {{clinic's busy today}}, isn't it?\n(A) {{It certainly is}}.\n(B) An appointment with Dr. Smith.\n(C) No, my next shift is tomorrow.",
                 "hints": {
-                  "clinic's busy today, isn't": "c_____'_ b___ t____, i__'_",
+                  "clinic's busy today": "c_____'_ b___ t____",
                   "It certainly is": "I_ c________ i_"
                 }
               }
@@ -197,10 +201,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Why hỏi lý do; việc đi lại giữa nhà và nơi làm việc quá bất tiện. A liên tưởng khu phố; C bẫy new/news.",
               "dictation": {
-                "text": "Question 14. Why are you looking {{for a new apartment}}?\n(A) What neighborhood would you recommend?\n(B) {{Because my commute is}} terrible.\n(C) On a television news program.",
+                "text": "Question 14. {{Why}} are you {{looking for a new apartment}}?\n(A) What neighborhood would you recommend?\n(B) Because my {{commute is terrible}}.\n(C) On a television news program.",
                 "hints": {
-                  "for a new apartment": "f__ a n__ a________",
-                  "Because my commute is": "B______ m_ c______ i_"
+                  "Why": "W__",
+                  "looking for a new apartment": "l______ f__ a n__ a________",
+                  "commute is terrible": "c______ i_ t_______"
                 }
               }
             },
@@ -221,10 +226,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "When hỏi thời điểm; sau khi công ty mở rộng sang lĩnh vực điện tử.",
               "dictation": {
-                "text": "Question 15. When did your company {{update its logo design}}?\n(A) I've already signed the form.\n(B) It looks like most dates are taken.\n(C) {{After we expanded into}} electronics.",
+                "text": "Question 15. {{When}} did your {{company update its logo design}}?\n(A) I've already signed the form.\n(B) It looks like most dates are taken.\n(C) After we {{expanded into electronics}}.",
                 "hints": {
-                  "update its logo design": "u_____ i__ l___ d_____",
-                  "After we expanded into": "A____ w_ e_______ i___"
+                  "When": "W___",
+                  "company update its logo design": "c______ u_____ i__ l___ d_____",
+                  "expanded into electronics": "e_______ i___ e__________"
                 }
               }
             },
@@ -245,9 +251,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Where hỏi địa điểm; đến một phòng ở tầng hầm. A và C không trả lời nơi chốn.",
               "dictation": {
-                "text": "Question 16. Where are the workers {{taking those old files}}?\n(A) No, they haven't.\n(B) To a {{room in the basement}}.\n(C) Sure, I can take a couple.",
+                "text": "Question 16. {{Where}} are the {{workers taking those old files}}?\n(A) No, they haven't.\n(B) To a {{room in the basement}}.\n(C) Sure, I can take a couple.",
                 "hints": {
-                  "taking those old files": "t_____ t____ o__ f____",
+                  "Where": "W____",
+                  "workers taking those old files": "w______ t_____ t____ o__ f____",
                   "room in the basement": "r___ i_ t__ b_______"
                 }
               }
@@ -269,10 +276,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A đề nghị xem lại giấy tờ tùy thân để sửa tên viết sai; B và C không giải quyết vấn đề.",
               "dictation": {
-                "text": "Question 17. You {{spelled my name incorrectly}} here.\n(A) {{Let me see your}} ID again.\n(B) There are paper towels in the cabinet.\n(C) We checked the figures twice.",
+                "text": "Question 17. You {{spelled my name}} incorrectly here.\n(A) Let me {{see your ID}} again.\n(B) There are paper towels in the cabinet.\n(C) We checked the figures twice.",
                 "hints": {
-                  "spelled my name incorrectly": "s______ m_ n___ i__________",
-                  "Let me see your": "L__ m_ s__ y___"
+                  "spelled my name": "s______ m_ n___",
+                  "see your ID": "s__ y___ I_"
                 }
               }
             },
@@ -293,10 +300,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C nêu lý do gián tiếp không thể tham gia phỏng vấn: có nhiệm vụ đến hạn thứ Sáu.",
               "dictation": {
-                "text": "Question 18. Won't you be {{conducting the interviews with}} us?\n(A) No, I'd like a smaller one.\n(B) Because she's an excellent candidate.\n(C) I have an {{assignment due on Friday}}.",
+                "text": "Question 18. Won't you be {{conducting the interviews}} with us?\n(A) No, I'd like a smaller one.\n(B) Because she's an excellent candidate.\n(C) I {{have an assignment}} due on Friday.",
                 "hints": {
-                  "conducting the interviews with": "c_________ t__ i_________ w___",
-                  "assignment due on Friday": "a_________ d__ o_ F_____"
+                  "conducting the interviews": "c_________ t__ i_________",
+                  "have an assignment": "h___ a_ a_________"
                 }
               }
             },
@@ -317,10 +324,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B xác nhận đã sửa sổ tay nhân viên để phản ánh quy định trang phục mới. A và C chỉ liên tưởng từ vựng.",
               "dictation": {
-                "text": "Question 19. You {{revised the employee handbook}}, didn't you?\n(A) A shipment of office supplies.\n(B) Yes, to {{reflect the new dress}} code.\n(C) Return them to their original locations.",
+                "text": "Question 19. You {{revised the employee handbook}}, didn't you?\n(A) A shipment of office supplies.\n(B) Yes, to {{reflect the new dress code}}.\n(C) Return them to their original locations.",
                 "hints": {
                   "revised the employee handbook": "r______ t__ e_______ h_______",
-                  "reflect the new dress": "r______ t__ n__ d____"
+                  "reflect the new dress code": "r______ t__ n__ d____ c___"
                 }
               }
             },
@@ -341,9 +348,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A giải thích gián tiếp vì sao Jin-Ah không thể giúp: đang nghỉ phép tuần này. C bẫy workshop/shopping.",
               "dictation": {
-                "text": "Question 20. Jin-Ah can help {{you plan the workshop}}.\n(A) She's {{on vacation this week}}.\n(B) Yes, they're valuable skills.\n(C) Online shopping is easier.",
+                "text": "Question 20. Jin-Ah can help you {{plan the workshop}}.\n(A) She's {{on vacation this week}}.\n(B) Yes, they're valuable skills.\n(C) Online shopping is easier.",
                 "hints": {
-                  "you plan the workshop": "y__ p___ t__ w_______",
+                  "plan the workshop": "p___ t__ w_______",
                   "on vacation this week": "o_ v_______ t___ w___"
                 }
               }
@@ -365,10 +372,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "How hỏi cách điều chỉnh; B đề nghị chỉ trực tiếp. A nêu độ cao, không nêu cách làm.",
               "dictation": {
-                "text": "Question 21. How do you {{adjust the height}} of these chairs?\n(A) Up to twenty-one inches.\n(B) {{I'll have to show}} you.\n(C) Some more comfortable seating.",
+                "text": "Question 21. {{How}} do you {{adjust the height}} of these chairs?\n(A) Up to twenty-one inches.\n(B) I'll have to {{show you}}.\n(C) Some more comfortable seating.",
                 "hints": {
+                  "How": "H__",
                   "adjust the height": "a_____ t__ h_____",
-                  "I'll have to show": "I'__ h___ t_ s___"
+                  "show you": "s___ y__"
                 }
               }
             },
@@ -389,11 +397,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B đồng tình gián tiếp: tôi cũng đã nói như vậy với người thuyết trình. A bẫy text/textbooks.",
               "dictation": {
-                "text": "Question 22. {{Shouldn't the text}} on these slides be {{in a larger font}}?\n(A) I'll put away the textbooks.\n(B) That's what I told {{the presenter}}.\n(C) Yes, the biggest box you have.",
+                "text": "Question 22. Shouldn't the {{text on these slides}} be in a larger font?\n(A) I'll put away the textbooks.\n(B) That's what I {{told the presenter}}.\n(C) Yes, the biggest box you have.",
                 "hints": {
-                  "Shouldn't the text": "S______'_ t__ t___",
-                  "in a larger font": "i_ a l_____ f___",
-                  "the presenter": "t__ p________"
+                  "text on these slides": "t___ o_ t____ s_____",
+                  "told the presenter": "t___ t__ p________"
                 }
               }
             },
@@ -414,10 +421,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B cho biết nhà rất gần vườn bách thảo, hàm ý có thể thường xuyên đến đó.",
               "dictation": {
-                "text": "Question 23. Do you go to {{the botanical gardens often}}?\n(A) People who love nature.\n(B) My house is just {{a short walk away}}.\n(C) Oh, I'll be out of town then.",
+                "text": "Question 23. Do you {{go to the botanical gardens}} often?\n(A) People who love nature.\n(B) My {{house is just a short walk away}}.\n(C) Oh, I'll be out of town then.",
                 "hints": {
-                  "the botanical gardens often": "t__ b________ g______ o____",
-                  "a short walk away": "a s____ w___ a___"
+                  "go to the botanical gardens": "g_ t_ t__ b________ g______",
+                  "house is just a short walk away": "h____ i_ j___ a s____ w___ a___"
                 }
               }
             },
@@ -438,10 +445,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B cung cấp cách liên hệ người phụ trách để gia nhập câu lạc bộ. C lặp book; A không trả lời cách thức.",
               "dictation": {
-                "text": "Question 24. How do I join {{the company book club}}?\n(A) No, we already paid the membership fee.\n(B) I can give you the {{leader's e-mail address}}.\n(C) She chose a book on teamwork.",
+                "text": "Question 24. {{How}} do I {{join the company book club}}?\n(A) No, we already paid the membership fee.\n(B) I can {{give you the leader's e-mail address}}.\n(C) She chose a book on teamwork.",
                 "hints": {
-                  "the company book club": "t__ c______ b___ c___",
-                  "leader's e-mail address": "l_____'_ e-mail a______"
+                  "How": "H__",
+                  "join the company book club": "j___ t__ c______ b___ c___",
+                  "give you the leader's e-mail address": "g___ y__ t__ l_____'_ e-____ a______"
                 }
               }
             },
@@ -462,10 +470,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A hàm ý đã gần 9 giờ tối nên khả năng ùn tắc thấp. B và C lặp highway/traffic.",
               "dictation": {
-                "text": "Question 25. Isn't there going to be {{traffic on the highway}}?\n(A) {{It's almost nine o'clock}} at night.\n(B) The highway expansion project.\n(C) An air traffic controller.",
+                "text": "Question 25. Isn't there going to be {{traffic on the highway}}?\n(A) It's {{almost nine o'clock}} at night.\n(B) The highway expansion project.\n(C) An air traffic controller.",
                 "hints": {
                   "traffic on the highway": "t______ o_ t__ h______",
-                  "It's almost nine o'clock": "I_'_ a_____ n___ o'_____"
+                  "almost nine o'clock": "a_____ n___ o'_____"
                 }
               }
             },
@@ -486,10 +494,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A giải thích việc dỡ toàn bộ hành lý từ máy bay cần thời gian, phù hợp với tình huống chờ vali.",
               "dictation": {
-                "text": "Question 26. Excuse me—my suitcase still hasn't {{arrived at baggage claim}}.\n(A) It can take a {{while to fully unload}} the plane.\n(B) OK, I'll tie this special tag on it.\n(C) I fly pretty frequently.",
+                "text": "Question 26. Excuse me—my {{suitcase still hasn't arrived}} at baggage claim.\n(A) It can take a while to fully {{unload the plane}}.\n(B) OK, I'll tie this special tag on it.\n(C) I fly pretty frequently.",
                 "hints": {
-                  "arrived at baggage claim": "a______ a_ b______ c____",
-                  "while to fully unload": "w____ t_ f____ u_____"
+                  "suitcase still hasn't arrived": "s_______ s____ h___'_ a______",
+                  "unload the plane": "u_____ t__ p____"
                 }
               }
             },
@@ -510,9 +518,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B từ chối trả lời gián tiếp vì đang trên đường đi họp. A sai dạng hỏi Where; C chỉ liên quan đến tiền.",
               "dictation": {
-                "text": "Question 27. Where should I submit {{my monthly expense report}}?\n(A) No, I haven't.\n(B) I'm on my {{way to a meeting}}, sorry.\n(C) No more than fifty dollars.",
+                "text": "Question 27. {{Where}} should I {{submit my monthly expense report}}?\n(A) No, I haven't.\n(B) I'm on my {{way to a meeting}}, sorry.\n(C) No more than fifty dollars.",
                 "hints": {
-                  "my monthly expense report": "m_ m______ e______ r_____",
+                  "Where": "W____",
+                  "submit my monthly expense report": "s_____ m_ m______ e______ r_____",
                   "way to a meeting": "w__ t_ a m______"
                 }
               }
@@ -534,10 +543,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C yêu cầu gửi đường dẫn để có thể đăng phản hồi. A bẫy review/view, B liên tưởng post/sign.",
               "dictation": {
-                "text": "Question 28. Could you {{post a reply}} to this customer {{review of our caf}}é?\n(A) The patio has a nice view.\n(B) The sign on the front door.\n(C) Can you {{send me the link}}?",
+                "text": "Question 28. Could you {{post a reply}} to this customer review of our café?\n(A) The patio has a nice view.\n(B) The sign on the front door.\n(C) Can you {{send me the link}}?",
                 "hints": {
                   "post a reply": "p___ a r____",
-                  "review of our caf": "r_____ o_ o__ c__",
                   "send me the link": "s___ m_ t__ l___"
                 }
               }
@@ -559,9 +567,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A chọn cả hai món, đáp lại câu hỏi lựa chọn.",
               "dictation": {
-                "text": "Question 29. Shall I {{buy a flower}} arrangement or a nice card?\n(A) Could you {{get both}}, please?\n(B) It was a lovely idea.\n(C) Because the receptionist is retiring.",
+                "text": "Question 29. Shall I {{buy a flower arrangement}} or a nice card?\n(A) Could you {{get both}}, please?\n(B) It was a lovely idea.\n(C) Because the receptionist is retiring.",
                 "hints": {
-                  "buy a flower": "b__ a f_____",
+                  "buy a flower arrangement": "b__ a f_____ a__________",
                   "get both": "g__ b___"
                 }
               }
@@ -583,10 +591,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C hàm ý không cần thang máy vì văn phòng khách hàng nằm ở tầng trệt. A dùng her không có đối tượng; B liên tưởng kiểm tra thang máy.",
               "dictation": {
-                "text": "Question 30. Do you know where the {{elevators are}}?\n(A) Yes, I know her too.\n(B) Just a routine inspection.\n(C) {{Our client's office is}} on the ground floor.",
+                "text": "Question 30. Do you know {{where}} the {{elevators are}}?\n(A) Yes, I know her too.\n(B) Just a routine inspection.\n(C) Our client's {{office is on the ground floor}}.",
                 "hints": {
+                  "where": "w____",
                   "elevators are": "e________ a__",
-                  "Our client's office is": "O__ c_____'_ o_____ i_"
+                  "office is on the ground floor": "o_____ i_ o_ t__ g_____ f____"
                 }
               }
             },
@@ -607,11 +616,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C nghiêng về vị trí gần sân hiên phục vụ ăn uống vì có nhiều khách qua lại.",
               "dictation": {
-                "text": "Question 31. Should we {{reserve a booth}} near the entrance to the hall or {{near the catering terrace}}?\n(A) Yes, that's a great location.\n(B) The floor plan for the exhibition.\n(C) The terrace does get {{a lot of visitors}}.",
+                "text": "Question 31. Should we {{reserve a booth}} near the entrance to the hall or near the catering terrace?\n(A) Yes, that's a great location.\n(B) The floor plan for the exhibition.\n(C) The {{terrace does get a lot of visitors}}.",
                 "hints": {
                   "reserve a booth": "r______ a b____",
-                  "near the catering terrace": "n___ t__ c_______ t______",
-                  "a lot of visitors": "a l__ o_ v_______"
+                  "terrace does get a lot of visitors": "t______ d___ g__ a l__ o_ v_______"
                 }
               }
             }
@@ -640,9 +648,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Why hỏi lý do; cần kiểm tra cơ sở sản xuất. A và B nói địa điểm hoặc giờ bay.",
               "dictation": {
-                "text": "Question 7. Why are you traveling {{to Melbourne next week}}?\n(A) Probably the international airport.\n(B) On an eight o'clock flight.\n(C) I have to {{inspect the manufacturing facility}}.",
+                "text": "Question 7. {{Why}} are you {{traveling to Melbourne}} next week?\n(A) Probably the international airport.\n(B) On an eight o'clock flight.\n(C) I have to {{inspect the manufacturing facility}}.",
                 "hints": {
-                  "to Melbourne next week": "t_ M________ n___ w___",
+                  "Why": "W__",
+                  "traveling to Melbourne": "t________ t_ M________",
                   "inspect the manufacturing facility": "i______ t__ m____________ f_______"
                 }
               }
@@ -664,9 +673,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Who hỏi người phụ trách; Helen đảm nhiệm việc đó.",
               "dictation": {
-                "text": "Question 8. Who will add {{graphics to the slides}}?\n(A) For the meeting with Bayne Enterprises.\n(B) {{Helen is in charge}} of that.\n(C) Download the new software package.",
+                "text": "Question 8. {{Who}} will {{add graphics}} to the slides?\n(A) For the meeting with Bayne Enterprises.\n(B) {{Helen is in charge}} of that.\n(C) Download the new software package.",
                 "hints": {
-                  "graphics to the slides": "g_______ t_ t__ s_____",
+                  "Who": "W__",
+                  "add graphics": "a__ g_______",
                   "Helen is in charge": "H____ i_ i_ c_____"
                 }
               }
@@ -688,9 +698,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Where hỏi vị trí; cuối hành lang. B trả lời Why; C nêu tên người không liên quan.",
               "dictation": {
-                "text": "Question 9. Where {{is the maintenance office}}?\n(A) At the {{end of the hallway}}.\n(B) Because the window is broken.\n(C) I think his name is Christopher.",
+                "text": "Question 9. {{Where}} is the {{maintenance office}}?\n(A) At the {{end of the hallway}}.\n(B) Because the window is broken.\n(C) I think his name is Christopher.",
                 "hints": {
-                  "is the maintenance office": "i_ t__ m__________ o_____",
+                  "Where": "W____",
+                  "maintenance office": "m__________ o_____",
                   "end of the hallway": "e__ o_ t__ h______"
                 }
               }
@@ -712,10 +723,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B đồng ý với đề nghị thanh toán trả góp hằng tháng.",
               "dictation": {
-                "text": "Question 10. Would you like to pay for your {{sofa in monthly installments}}?\n(A) Is there a leather one in stock?\n(B) Yes, that would {{be better}}.\n(C) My new two-bedroom apartment.",
+                "text": "Question 10. Would you like to {{pay for your sofa}} in monthly installments?\n(A) Is there a leather one in stock?\n(B) Yes, that {{would be better}}.\n(C) My new two-bedroom apartment.",
                 "hints": {
-                  "sofa in monthly installments": "s___ i_ m______ i___________",
-                  "be better": "b_ b_____"
+                  "pay for your sofa": "p__ f__ y___ s___",
+                  "would be better": "w____ b_ b_____"
                 }
               }
             },
@@ -736,10 +747,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "When hỏi thời điểm; có lẽ vào cuối tháng này. A nói mục đích; B bẫy software/soft.",
               "dictation": {
-                "text": "Question 11. When will the {{security software be installed}}?\n(A) To reduce computer viruses.\n(B) A soft and durable fabric, please.\n(C) {{Probably later this month}}.",
+                "text": "Question 11. {{When}} will the {{security software be installed}}?\n(A) To reduce computer viruses.\n(B) A soft and durable fabric, please.\n(C) Probably {{later this month}}.",
                 "hints": {
+                  "When": "W___",
                   "security software be installed": "s_______ s_______ b_ i________",
-                  "Probably later this month": "P_______ l____ t___ m____"
+                  "later this month": "l____ t___ m____"
                 }
               }
             },
@@ -760,10 +772,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A nêu lý do hoãn: địa điểm đã bị đặt trùng lịch. B nói thời gian, C chỉ liên tưởng hoạt động tập thể.",
               "dictation": {
-                "text": "Question 12. Why has the annual {{company retreat been postponed}}?\n(A) {{Because the venue had}} been double-booked.\n(B) To the last weekend in July.\n(C) Everyone enjoyed the team-building activities.",
+                "text": "Question 12. {{Why}} has the annual {{company retreat been postponed}}?\n(A) Because the {{venue had been double-booked}}.\n(B) To the last weekend in July.\n(C) Everyone enjoyed the team-building activities.",
                 "hints": {
+                  "Why": "W__",
                   "company retreat been postponed": "c______ r______ b___ p________",
-                  "Because the venue had": "B______ t__ v____ h__"
+                  "venue had been double-booked": "v____ h__ b___ d_____-______"
                 }
               }
             },
@@ -784,10 +797,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B chọn hình thức học trực tiếp trong câu hỏi lựa chọn.",
               "dictation": {
-                "text": "Question 13. Does {{Ms. Bradford teach}} music classes online or just in person?\n(A) Preparing for a music recital.\n(B) {{Only in person, I}} think.\n(C) She plays the piano well.",
+                "text": "Question 13. Does Ms. Bradford {{teach music classes}} online or just in person?\n(A) Preparing for a music recital.\n(B) {{Only in person}}, I think.\n(C) She plays the piano well.",
                 "hints": {
-                  "Ms. Bradford teach": "M_. B_______ t____",
-                  "Only in person, I": "O___ i_ p_____, I"
+                  "teach music classes": "t____ m____ c______",
+                  "Only in person": "O___ i_ p_____"
                 }
               }
             },
@@ -808,11 +821,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A đề nghị tra bản đồ để tìm đường nhanh nhất, hàm ý chưa biết đường. C chỉ liên tưởng cửa hàng giảm giá.",
               "dictation": {
-                "text": "Question 14. {{What's the fastest}} way to get to the new {{furniture outlet store downtown}}?\n(A) {{I'll check the map}} application on my phone.\n(B) The deadline has already passed, unfortunately.\n(C) It had a lot of fantastic deals.",
+                "text": "Question 14. {{What's}} the fastest way to {{get to the new furniture outlet store}} downtown?\n(A) I'll {{check the map application}} on my phone.\n(B) The deadline has already passed, unfortunately.\n(C) It had a lot of fantastic deals.",
                 "hints": {
-                  "What's the fastest": "W___'_ t__ f______",
-                  "furniture outlet store downtown": "f________ o_____ s____ d_______",
-                  "I'll check the map": "I'__ c____ t__ m__"
+                  "What's": "W___'_",
+                  "get to the new furniture outlet store": "g__ t_ t__ n__ f________ o_____ s____",
+                  "check the map application": "c____ t__ m__ a__________"
                 }
               }
             },
@@ -833,10 +846,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A hàm ý đã đặt hàng, lẽ ra cốc phải được giao từ đầu tuần.",
               "dictation": {
-                "text": "Question 15. Did you {{forget to order}} more {{disposable coffee cups in}} the large size?\n(A) They should have {{arrived earlier this week}}.\n(B) Oh, would you like milk or sugar?\n(C) Just sign the form at the bottom.",
+                "text": "Question 15. Did you forget to {{order more disposable coffee cups}} in the large size?\n(A) They should have {{arrived earlier this week}}.\n(B) Oh, would you like milk or sugar?\n(C) Just sign the form at the bottom.",
                 "hints": {
-                  "forget to order": "f_____ t_ o____",
-                  "disposable coffee cups in": "d_________ c_____ c___ i_",
+                  "order more disposable coffee cups": "o____ m___ d_________ c_____ c___",
                   "arrived earlier this week": "a______ e______ t___ w___"
                 }
               }
@@ -858,10 +870,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C gián tiếp cho biết không biết thời gian khô vì chưa dùng thương hiệu này. A nói hoa văn; B nói phòng.",
               "dictation": {
-                "text": "Question 16. How long does it take for the {{wallpaper glue to dry}}?\n(A) It comes in a variety of patterns.\n(B) The hallway and the largest bedroom.\n(C) I've {{never used this brand}} before.",
+                "text": "Question 16. {{How long}} does it take for the {{wallpaper glue to dry}}?\n(A) It comes in a variety of patterns.\n(B) The hallway and the largest bedroom.\n(C) I've never {{used this brand}} before.",
                 "hints": {
+                  "How long": "H__ l___",
                   "wallpaper glue to dry": "w________ g___ t_ d__",
-                  "never used this brand": "n____ u___ t___ b____"
+                  "used this brand": "u___ t___ b____"
                 }
               }
             },
@@ -882,10 +895,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C xác nhận có sạc miễn phí và sẽ đi tìm. A bẫy charger/charge; B không liên quan.",
               "dictation": {
-                "text": "Question 17. Doesn't this phone come {{with a free charger}}?\n(A) We charge an hourly rate.\n(B) No, she's not here today.\n(C) {{You're right; let me}} find one.",
+                "text": "Question 17. Doesn't this {{phone come with a free charger}}?\n(A) We charge an hourly rate.\n(B) No, she's not here today.\n(C) You're right; {{let me find one}}.",
                 "hints": {
-                  "with a free charger": "w___ a f___ c______",
-                  "You're right; let me": "Y__'__ r____; l__ m_"
+                  "phone come with a free charger": "p____ c___ w___ a f___ c______",
+                  "let me find one": "l__ m_ f___ o__"
                 }
               }
             },
@@ -906,10 +919,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Who hỏi người thực hiện; một thực tập sinh có thể đảm nhiệm. B nêu mục đích.",
               "dictation": {
-                "text": "Question 18. Who's going to hang {{up the promotional banners}}?\n(A) No, he hasn't gone there.\n(B) To advertise our upcoming show.\n(C) One of {{the interns can handle}} that.",
+                "text": "Question 18. {{Who's}} going to {{hang up the promotional banners}}?\n(A) No, he hasn't gone there.\n(B) To advertise our upcoming show.\n(C) One of the {{interns can handle that}}.",
                 "hints": {
-                  "up the promotional banners": "u_ t__ p__________ b______",
-                  "the interns can handle": "t__ i______ c__ h_____"
+                  "Who's": "W__'_",
+                  "hang up the promotional banners": "h___ u_ t__ p__________ b______",
+                  "interns can handle that": "i______ c__ h_____ t___"
                 }
               }
             },
@@ -930,10 +944,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B hướng đến video hướng dẫn cách điều chỉnh. A trả lời Why; C không trả lời cách làm.",
               "dictation": {
-                "text": "Question 19. How do you change {{the machine's power settings}}?\n(A) Because it might start to overheat.\n(B) There's {{a helpful video online}}.\n(C) No, the power cables are down.",
+                "text": "Question 19. {{How}} do you {{change the machine's power settings}}?\n(A) Because it might start to overheat.\n(B) There's a {{helpful video online}}.\n(C) No, the power cables are down.",
                 "hints": {
-                  "the machine's power settings": "t__ m______'_ p____ s_______",
-                  "a helpful video online": "a h______ v____ o_____"
+                  "How": "H__",
+                  "change the machine's power settings": "c_____ t__ m______'_ p____ s_______",
+                  "helpful video online": "h______ v____ o_____"
                 }
               }
             },
@@ -954,9 +969,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B hàm ý không cần đặt cà phê cho mình vì sẽ nghỉ buổi chiều. A và C lặp từ team/order.",
               "dictation": {
-                "text": "Question 20. I'm ordering coffee for {{the team after lunch}}.\n(A) I'm in charge of the team.\n(B) Oh, I'm {{taking the afternoon off}}.\n(C) She ordered more copies of the book.",
+                "text": "Question 20. I'm {{ordering coffee}} for the team after lunch.\n(A) I'm in charge of the team.\n(B) Oh, I'm {{taking the afternoon off}}.\n(C) She ordered more copies of the book.",
                 "hints": {
-                  "the team after lunch": "t__ t___ a____ l____",
+                  "ordering coffee": "o_______ c_____",
                   "taking the afternoon off": "t_____ t__ a________ o__"
                 }
               }
@@ -978,10 +993,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A đề nghị kiểm tra thực đơn để xác nhận có món chay hay không.",
               "dictation": {
-                "text": "Question 21. They're {{planning to offer}} vegetarian dishes at the staff dinner, right?\n(A) {{I'd better check the}} menu again.\n(B) No, I've already had a meal.\n(C) I'll help you wash them now.",
+                "text": "Question 21. They're planning to {{offer vegetarian dishes}} at the staff dinner, right?\n(A) I'd better {{check the menu again}}.\n(B) No, I've already had a meal.\n(C) I'll help you wash them now.",
                 "hints": {
-                  "planning to offer": "p_______ t_ o____",
-                  "I'd better check the": "I'_ b_____ c____ t__"
+                  "offer vegetarian dishes": "o____ v_________ d_____",
+                  "check the menu again": "c____ t__ m___ a____"
                 }
               }
             },
@@ -1002,10 +1017,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C đưa ra cách truy cập với tư cách khách mà không cần mật khẩu. A bẫy âm, B liên tưởng bảo mật.",
               "dictation": {
-                "text": "Question 22. Oh, this Web {{site requires a password}}.\n(A) It's quieter than usual.\n(B) The confidential financial records.\n(C) You {{can sign}} in as a guest.",
+                "text": "Question 22. Oh, this Web {{site requires a password}}.\n(A) It's quieter than usual.\n(B) The confidential financial records.\n(C) You can {{sign in as a guest}}.",
                 "hints": {
                   "site requires a password": "s___ r_______ a p_______",
-                  "can sign": "c__ s___"
+                  "sign in as a guest": "s___ i_ a_ a g____"
                 }
               }
             },
@@ -1026,10 +1041,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C gợi ý hoạt động tình nguyện ở thư viện để đóng góp cho cộng đồng.",
               "dictation": {
-                "text": "Question 23. What can I do {{to give back}} to the community?\n(A) Yes, there's a 60-day return policy.\n(B) A population of about thirty thousand.\n(C) The {{library has some volunteer}} opportunities.",
+                "text": "Question 23. {{What}} can I do to {{give back to the community}}?\n(A) Yes, there's a 60-day return policy.\n(B) A population of about thirty thousand.\n(C) The {{library has some volunteer opportunities}}.",
                 "hints": {
-                  "to give back": "t_ g___ b___",
-                  "library has some volunteer": "l______ h__ s___ v________"
+                  "What": "W___",
+                  "give back to the community": "g___ b___ t_ t__ c________",
+                  "library has some volunteer opportunities": "l______ h__ s___ v________ o____________"
                 }
               }
             },
@@ -1050,10 +1066,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A đồng ý với yêu cầu di chuyển bục phát biểu. B lặp room với nghĩa khác; C sai vị trí.",
               "dictation": {
-                "text": "Question 24. Can you {{move the podium}} further away from the room's entrance?\n(A) {{Of course, no problem}}.\n(B) There's room for luggage.\n(C) On the table, please.",
+                "text": "Question 24. Can you {{move the podium}} further away from the room's entrance?\n(A) Of course, {{no problem}}.\n(B) There's room for luggage.\n(C) On the table, please.",
                 "hints": {
                   "move the podium": "m___ t__ p_____",
-                  "Of course, no problem": "O_ c_____, n_ p______"
+                  "no problem": "n_ p______"
                 }
               }
             },
@@ -1074,11 +1090,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C hàm ý chưa có thông tin và sẽ hỏi lại người tuyển dụng. A bẫy qualified/quality.",
               "dictation": {
-                "text": "Question 25. Do we have {{any qualified applicants}} {{for the marketing position}}?\n(A) It's a high-quality product.\n(B) He bought some office supplies.\n(C) {{I'll speak to the}} recruiter again.",
+                "text": "Question 25. Do we have any {{qualified applicants}} for the marketing position?\n(A) It's a high-quality product.\n(B) He bought some office supplies.\n(C) I'll {{speak to the recruiter}} again.",
                 "hints": {
-                  "any qualified applicants": "a__ q________ a_________",
-                  "for the marketing position": "f__ t__ m________ p_______",
-                  "I'll speak to the": "I'__ s____ t_ t__"
+                  "qualified applicants": "q________ a_________",
+                  "speak to the recruiter": "s____ t_ t__ r________"
                 }
               }
             },
@@ -1099,9 +1114,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B đáp lại câu hỏi xác nhận bằng lưu ý rằng thủ tục bồi hoàn ngày phép chưa dùng không đơn giản.",
               "dictation": {
-                "text": "Question 26. I can be {{compensated for unused}} vacation days, right?\n(A) Yes, they had a wonderful time.\n(B) The {{procedure is not straightforward}}.\n(C) I haven't selected a destination.",
+                "text": "Question 26. I can be {{compensated for unused vacation days}}, right?\n(A) Yes, they had a wonderful time.\n(B) The {{procedure is not straightforward}}.\n(C) I haven't selected a destination.",
                 "hints": {
-                  "compensated for unused": "c__________ f__ u_____",
+                  "compensated for unused vacation days": "c__________ f__ u_____ v_______ d___",
                   "procedure is not straightforward": "p________ i_ n__ s______________"
                 }
               }
@@ -1123,9 +1138,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C hàm ý không biết nơi gia hạn vì không lái xe đi làm. A trả lời thời gian, B nói chỗ đỗ.",
               "dictation": {
-                "text": "Question 27. Where can I get {{my parking pass}} renewed for the company lot?\n(A) At least two weeks in advance.\n(B) No, there are plenty of spots available.\n(C) I {{don't drive to work}}.",
+                "text": "Question 27. {{Where}} can I {{get my parking pass renewed}} for the company lot?\n(A) At least two weeks in advance.\n(B) No, there are plenty of spots available.\n(C) I {{don't drive to work}}.",
                 "hints": {
-                  "my parking pass": "m_ p______ p___",
+                  "Where": "W____",
+                  "get my parking pass renewed": "g__ m_ p______ p___ r______",
                   "don't drive to work": "d__'_ d____ t_ w___"
                 }
               }
@@ -1147,11 +1163,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "When hỏi thời điểm; khoảng cuối quý IV. A và B chỉ liên tưởng đến performance/reviews.",
               "dictation": {
-                "text": "Question 28. When does {{the company usually}} {{conduct employee performance reviews}}?\n(A) We were impressed by the show.\n(B) Above average ratings.\n(C) {{Around the end of}} the fourth quarter.",
+                "text": "Question 28. {{When}} does the company usually {{conduct employee performance reviews}}?\n(A) We were impressed by the show.\n(B) Above average ratings.\n(C) Around the {{end of the fourth quarter}}.",
                 "hints": {
-                  "the company usually": "t__ c______ u______",
+                  "When": "W___",
                   "conduct employee performance reviews": "c______ e_______ p__________ r______",
-                  "Around the end of": "A_____ t__ e__ o_"
+                  "end of the fourth quarter": "e__ o_ t__ f_____ q______"
                 }
               }
             },
@@ -1172,10 +1188,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C đưa ra lựa chọn phù hợp khác: đăng ký đi bộ đường dài theo nhóm. A và B chỉ liên quan chủ đề.",
               "dictation": {
-                "text": "Question 29. To {{use the advanced}} hiking trail, can I go by myself, or do I need a guide?\n(A) The national park opens soon.\n(B) A gorgeous view from the top.\n(C) Sign up {{for a group hike}}.",
+                "text": "Question 29. To {{use the advanced hiking trail}}, can I go by myself, or do I need a guide?\n(A) The national park opens soon.\n(B) A gorgeous view from the top.\n(C) {{Sign up for a group hike}}.",
                 "hints": {
-                  "use the advanced": "u__ t__ a_______",
-                  "for a group hike": "f__ a g____ h___"
+                  "use the advanced hiking trail": "u__ t__ a_______ h_____ t____",
+                  "Sign up for a group hike": "S___ u_ f__ a g____ h___"
                 }
               }
             },
@@ -1196,10 +1212,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B nêu lý do chưa thể gửi lịch trình: chưa hoàn thiện. A bẫy overseas/oversees; C liên tưởng chuyến đi.",
               "dictation": {
-                "text": "Question 30. Can you forward me the itinerary {{for the trip overseas}}?\n(A) Sure, she oversees construction projects.\n(B) It has not {{been finalized}} yet.\n(C) A window seat, please.",
+                "text": "Question 30. Can you {{forward me the itinerary}} for the trip overseas?\n(A) Sure, she oversees construction projects.\n(B) It has {{not been finalized}} yet.\n(C) A window seat, please.",
                 "hints": {
-                  "for the trip overseas": "f__ t__ t___ o_______",
-                  "been finalized": "b___ f________"
+                  "forward me the itinerary": "f______ m_ t__ i________",
+                  "not been finalized": "n__ b___ f________"
                 }
               }
             },
@@ -1220,11 +1236,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B trả lời phủ định và cho biết hệ thống khóa không đáng tin cậy. A và C chỉ liên tưởng từ vựng.",
               "dictation": {
-                "text": "Question 31. Don't {{the building's doors}} {{lock automatically after nine}} P.M.?\n(A) He works at an automobile factory.\n(B) No, it's not {{the most reliable system}}.\n(C) I like the building's design.",
+                "text": "Question 31. Don't the building's {{doors lock automatically}} after nine P.M.?\n(A) He works at an automobile factory.\n(B) No, it's {{not the most reliable system}}.\n(C) I like the building's design.",
                 "hints": {
-                  "the building's doors": "t__ b_______'_ d____",
-                  "lock automatically after nine": "l___ a____________ a____ n___",
-                  "the most reliable system": "t__ m___ r_______ s_____"
+                  "doors lock automatically": "d____ l___ a____________",
+                  "not the most reliable system": "n__ t__ m___ r_______ s_____"
                 }
               }
             }
@@ -1253,10 +1268,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "How did you like hỏi cảm nhận; C nêu đánh giá về kết thúc bất ngờ.",
               "dictation": {
-                "text": "Question 7. How did you like {{the book}}?\n(A) Around three hundred pages.\n(B) A friend recommended it.\n(C) {{The ending was surprising}}!",
+                "text": "Question 7. {{How}} did you {{like the book}}?\n(A) Around three hundred pages.\n(B) A friend recommended it.\n(C) The {{ending was surprising}}!",
                 "hints": {
-                  "the book": "t__ b___",
-                  "The ending was surprising": "T__ e_____ w__ s_________"
+                  "How": "H__",
+                  "like the book": "l___ t__ b___",
+                  "ending was surprising": "e_____ w__ s_________"
                 }
               }
             },
@@ -1277,9 +1293,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "Where hỏi vị trí; phía sau sảnh. A nêu mục đích; C lặp security.",
               "dictation": {
-                "text": "Question 8. Where {{is the security office}}?\n(A) For a visitor's badge.\n(B) At the {{back of the lobby}}.\n(C) The security report is done.",
+                "text": "Question 8. {{Where}} is the {{security office}}?\n(A) For a visitor's badge.\n(B) At the {{back of the lobby}}.\n(C) The security report is done.",
                 "hints": {
-                  "is the security office": "i_ t__ s_______ o_____",
+                  "Where": "W____",
+                  "security office": "s_______ o_____",
                   "back of the lobby": "b___ o_ t__ l____"
                 }
               }
@@ -1301,10 +1318,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C nêu nhận xét video có nhiều thông tin hữu ích. A nói thời gian, B liên tưởng ghi hình.",
               "dictation": {
-                "text": "Question 9. What did you think {{of the orientation video}}?\n(A) On my first day at the company.\n(B) You can start recording at any time.\n(C) It had a {{lot of helpful information}}.",
+                "text": "Question 9. {{What}} did you {{think of the orientation video}}?\n(A) On my first day at the company.\n(B) You can start recording at any time.\n(C) It had a lot of {{helpful information}}.",
                 "hints": {
-                  "of the orientation video": "o_ t__ o__________ v____",
-                  "lot of helpful information": "l__ o_ h______ i__________"
+                  "What": "W___",
+                  "think of the orientation video": "t____ o_ t__ o__________ v____",
+                  "helpful information": "h______ i__________"
                 }
               }
             },
@@ -1325,9 +1343,8 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C đồng ý với đề xuất vì Donna giỏi nói trước công chúng.",
               "dictation": {
-                "text": "Question 10. Should {{we ask Donna}} to {{give the product demonstration}}?\n(A) At the exposition in Seoul.\n(B) They only accept cash donations.\n(C) Yes, she's {{great at public speaking}}.",
+                "text": "Question 10. Should we ask Donna to {{give the product demonstration}}?\n(A) At the exposition in Seoul.\n(B) They only accept cash donations.\n(C) Yes, she's {{great at public speaking}}.",
                 "hints": {
-                  "we ask Donna": "w_ a__ D____",
                   "give the product demonstration": "g___ t__ p______ d____________",
                   "great at public speaking": "g____ a_ p_____ s_______"
                 }
@@ -1350,8 +1367,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "What hỏi tòa nhà đó là gì; A xác định đó là nhà hòa nhạc. B và C chỉ liên tưởng địa điểm.",
               "dictation": {
-                "text": "Question 11. What is that interesting {{building across the river}}?\n(A) {{A concert hall}}.\n(B) Take Calhoun Bridge, please.\n(C) From the top floor.",
+                "text": "Question 11. {{What}} is that interesting {{building across the river}}?\n(A) {{A concert hall}}.\n(B) Take Calhoun Bridge, please.\n(C) From the top floor.",
                 "hints": {
+                  "What": "W___",
                   "building across the river": "b_______ a_____ t__ r____",
                   "A concert hall": "A c______ h___"
                 }
@@ -1374,10 +1392,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A xác nhận phòng khám vẫn tiếp nhận bệnh nhân. B bẫy road/load; C trả lời lý do.",
               "dictation": {
-                "text": "Question 12. Will {{the clinic stay}} open while the road is being repaired?\n(A) Yes, {{we'll be seeing patients}}.\n(B) It's a load of disposable gloves.\n(C) Because of damage from heavy trucks.",
+                "text": "Question 12. Will the {{clinic stay open}} while the road is being repaired?\n(A) Yes, we'll be {{seeing patients}}.\n(B) It's a load of disposable gloves.\n(C) Because of damage from heavy trucks.",
                 "hints": {
-                  "the clinic stay": "t__ c_____ s___",
-                  "we'll be seeing patients": "w_'__ b_ s_____ p_______"
+                  "clinic stay open": "c_____ s___ o___",
+                  "seeing patients": "s_____ p_______"
                 }
               }
             },
@@ -1398,9 +1416,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "When hỏi thời gian; vào một lúc nào đó trong tuần này.",
               "dictation": {
-                "text": "Question 13. When will {{the inspection take place}}?\n(A) {{Sometime this week}}.\n(B) The corner by the dishwashers.\n(C) No, I brought my own.",
+                "text": "Question 13. {{When}} will the {{inspection take place}}?\n(A) {{Sometime this week}}.\n(B) The corner by the dishwashers.\n(C) No, I brought my own.",
                 "hints": {
-                  "the inspection take place": "t__ i_________ t___ p____",
+                  "When": "W___",
+                  "inspection take place": "i_________ t___ p____",
                   "Sometime this week": "S_______ t___ w___"
                 }
               }
@@ -1422,10 +1441,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A phản ứng hợp lý trước dự báo mưa: mang bảng trưng bày ngoài vỉa hè vào trong. B lặp start; C bẫy raining/training.",
               "dictation": {
-                "text": "Question 14. It's going {{to start raining soon}}.\n(A) {{I'll bring the sidewalk}} display inside.\n(B) Yes, that was a good start.\n(C) With a professional trainer.",
+                "text": "Question 14. It's going to {{start raining}} soon.\n(A) I'll {{bring the sidewalk display inside}}.\n(B) Yes, that was a good start.\n(C) With a professional trainer.",
                 "hints": {
-                  "to start raining soon": "t_ s____ r______ s___",
-                  "I'll bring the sidewalk": "I'__ b____ t__ s_______"
+                  "start raining": "s____ r______",
+                  "bring the sidewalk display inside": "b____ t__ s_______ d______ i_____"
                 }
               }
             },
@@ -1446,10 +1465,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B giải thích ứng viên đã nhận công việc khác. C bẫy turn down/turn up.",
               "dictation": {
-                "text": "Question 15. Why did the candidate {{turn down our offer}}?\n(A) Yes, unfortunately.\n(B) He had {{already taken another job}}.\n(C) Do you want me to turn it up again?",
+                "text": "Question 15. {{Why}} did the candidate {{turn down our offer}}?\n(A) Yes, unfortunately.\n(B) He had already {{taken another job}}.\n(C) Do you want me to turn it up again?",
                 "hints": {
+                  "Why": "W__",
                   "turn down our offer": "t___ d___ o__ o____",
-                  "already taken another job": "a______ t____ a______ j__"
+                  "taken another job": "t____ a______ j__"
                 }
               }
             },
@@ -1470,10 +1490,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C xác định dự án tiếp theo là cải tạo bếp của gia đình Miller.",
               "dictation": {
-                "text": "Question 16. Which project is our {{crew working on next}}?\n(A) The concrete was already safe to walk on.\n(B) That's not what I've heard.\n(C) The {{Miller family's kitchen renovation}}.",
+                "text": "Question 16. {{Which}} project is our {{crew working on next}}?\n(A) The concrete was already safe to walk on.\n(B) That's not what I've heard.\n(C) The Miller family's {{kitchen renovation}}.",
                 "hints": {
+                  "Which": "W____",
                   "crew working on next": "c___ w______ o_ n___",
-                  "Miller family's kitchen renovation": "M_____ f_____'_ k______ r_________"
+                  "kitchen renovation": "k______ r_________"
                 }
               }
             },
@@ -1494,9 +1515,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C giải thích gián tiếp còn thời gian vì chuyến bay đến 7 giờ tối mới khởi hành. A dùng left với nghĩa khác; B lặp business.",
               "dictation": {
-                "text": "Question 17. Aren't you supposed to be leaving {{for your business trip}}?\n(A) I already left it with the front desk.\n(B) Actually, it's a very successful business.\n(C) My {{flight isn't until seven}} P.M.",
+                "text": "Question 17. Aren't you supposed to be {{leaving for your business trip}}?\n(A) I already left it with the front desk.\n(B) Actually, it's a very successful business.\n(C) My {{flight isn't until seven}} P.M.",
                 "hints": {
-                  "for your business trip": "f__ y___ b_______ t___",
+                  "leaving for your business trip": "l______ f__ y___ b_______ t___",
                   "flight isn't until seven": "f_____ i__'_ u____ s____"
                 }
               }
@@ -1518,10 +1539,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A nêu lý do chưa cần thiết kế lại vì mẫu hiện tại vẫn bán tốt.",
               "dictation": {
-                "text": "Question 18. Why don't we redesign {{our sandals this year}}?\n(A) This style is {{still selling pretty well}}.\n(B) She goes to the beach every summer.\n(C) A famous shoe designer.",
+                "text": "Question 18. {{Why}} don't we {{redesign our sandals}} this year?\n(A) This {{style is still selling pretty well}}.\n(B) She goes to the beach every summer.\n(C) A famous shoe designer.",
                 "hints": {
-                  "our sandals this year": "o__ s______ t___ y___",
-                  "still selling pretty well": "s____ s______ p_____ w___"
+                  "Why": "W__",
+                  "redesign our sandals": "r_______ o__ s______",
+                  "style is still selling pretty well": "s____ i_ s____ s______ p_____ w___"
                 }
               }
             },
@@ -1542,10 +1564,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C cung cấp số nhân viên 120, là dữ liệu cần thiết để tính số xe. B nói khoảng cách, A không phù hợp.",
               "dictation": {
-                "text": "Question 19. How many buses will we need to take everyone {{to the retreat site}}?\n(A) No, you can't park here on weekdays.\n(B) Over thirty miles away.\n(C) We have a {{hundred and twenty people}} on staff.",
+                "text": "Question 19. {{How many}} {{buses will we need}} to take everyone to the retreat site?\n(A) No, you can't park here on weekdays.\n(B) Over thirty miles away.\n(C) We {{have a hundred and twenty people}} on staff.",
                 "hints": {
-                  "to the retreat site": "t_ t__ r______ s___",
-                  "hundred and twenty people": "h______ a__ t_____ p_____"
+                  "How many": "H__ m___",
+                  "buses will we need": "b____ w___ w_ n___",
+                  "have a hundred and twenty people": "h___ a h______ a__ t_____ p_____"
                 }
               }
             },
@@ -1566,11 +1589,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A hàm ý không biết loại quà vì tưởng người hỏi đã đặt. B nói mục đích; C không chọn phương án.",
               "dictation": {
-                "text": "Question 20. Are we {{giving our clients}} wall calendars or {{desk calendars this year}}?\n(A) {{I thought you ordered}} the gifts.\n(B) To show our appreciation for them.\n(C) No, not according to my calendar.",
+                "text": "Question 20. Are we {{giving our clients wall calendars}} or desk calendars this year?\n(A) I thought you {{ordered the gifts}}.\n(B) To show our appreciation for them.\n(C) No, not according to my calendar.",
                 "hints": {
-                  "giving our clients": "g_____ o__ c______",
-                  "desk calendars this year": "d___ c________ t___ y___",
-                  "I thought you ordered": "I t______ y__ o______"
+                  "giving our clients wall calendars": "g_____ o__ c______ w___ c________",
+                  "ordered the gifts": "o______ t__ g____"
                 }
               }
             },
@@ -1591,9 +1613,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A xác nhận lễ hội đã bị dời đến tháng Sáu.",
               "dictation": {
-                "text": "Question 21. Wasn't that {{food festival postponed again}}?\n(A) It's been {{pushed back to June}}.\n(B) Some of it was quite spicy.\n(C) I put one on the bulletin board.",
+                "text": "Question 21. Wasn't that {{food festival postponed}} again?\n(A) It's been {{pushed back to June}}.\n(B) Some of it was quite spicy.\n(C) I put one on the bulletin board.",
                 "hints": {
-                  "food festival postponed again": "f___ f_______ p________ a____",
+                  "food festival postponed": "f___ f_______ p________",
                   "pushed back to June": "p_____ b___ t_ J___"
                 }
               }
@@ -1615,10 +1637,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A giải thích nguyên nhân chuyển văn phòng lâu hơn dự kiến: nhiều thiết bị điện tử cần lắp đặt. B bẫy office/official.",
               "dictation": {
-                "text": "Question 22. {{The office relocation}} is taking longer than we hoped.\n(A) We do have {{a lot of electronics}} to set up.\n(B) Our official logo.\n(C) I could cut a few words here.",
+                "text": "Question 22. The {{office relocation is taking longer}} than we hoped.\n(A) We do have a lot of {{electronics to set up}}.\n(B) Our official logo.\n(C) I could cut a few words here.",
                 "hints": {
-                  "The office relocation": "T__ o_____ r_________",
-                  "a lot of electronics": "a l__ o_ e__________"
+                  "office relocation is taking longer": "o_____ r_________ i_ t_____ l_____",
+                  "electronics to set up": "e__________ t_ s__ u_"
                 }
               }
             },
@@ -1639,8 +1661,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C nêu lý do họp báo: công bố chính sách mới. A trả lời thời gian; B lặp called.",
               "dictation": {
-                "text": "Question 23. Why did Mayor Shin {{call a press conference}}?\n(A) Just a few hours ago.\n(B) It's been called that for years.\n(C) She's {{announcing a new policy}}.",
+                "text": "Question 23. {{Why}} did Mayor Shin {{call a press conference}}?\n(A) Just a few hours ago.\n(B) It's been called that for years.\n(C) She's {{announcing a new policy}}.",
                 "hints": {
+                  "Why": "W__",
                   "call a press conference": "c___ a p____ c_________",
                   "announcing a new policy": "a_________ a n__ p_____"
                 }
@@ -1663,11 +1686,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B đề nghị in slide, hàm ý máy chiếu vẫn hỏng. A lặp order với nghĩa khác; C trả lời vị trí.",
               "dictation": {
-                "text": "Question 24. The projector in {{that conference room}} is still {{out of order, isn't}} it?\n(A) They should be in alphabetical order.\n(B) Just {{print out your presentation}} slides.\n(C) On a rolling cart outside the door.",
+                "text": "Question 24. The {{projector in that conference room}} is still out of order, isn't it?\n(A) They should be in alphabetical order.\n(B) Just {{print out your presentation slides}}.\n(C) On a rolling cart outside the door.",
                 "hints": {
-                  "that conference room": "t___ c_________ r___",
-                  "out of order, isn't": "o__ o_ o____, i__'_",
-                  "print out your presentation": "p____ o__ y___ p___________"
+                  "projector in that conference room": "p________ i_ t___ c_________ r___",
+                  "print out your presentation slides": "p____ o__ y___ p___________ s_____"
                 }
               }
             },
@@ -1688,8 +1710,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B nêu người từng làm việc này nên biết cách báo cáo. A lặp maintenance; C dùng issue với nghĩa số báo.",
               "dictation": {
-                "text": "Question 25. Who knows how to {{report a maintenance issue}}?\n(A) Some routine elevator maintenance.\n(B) {{Sheldon has done it}} before.\n(C) Yes, we have copies of every issue.",
+                "text": "Question 25. {{Who}} knows how to {{report a maintenance issue}}?\n(A) Some routine elevator maintenance.\n(B) {{Sheldon has done it}} before.\n(C) Yes, we have copies of every issue.",
                 "hints": {
+                  "Who": "W__",
                   "report a maintenance issue": "r_____ a m__________ i____",
                   "Sheldon has done it": "S______ h__ d___ i_"
                 }
@@ -1712,10 +1735,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B hướng người hỏi đến thông báo ở lối vào bảo tàng, nơi có thể biết lý do đóng cửa.",
               "dictation": {
-                "text": "Question 26. Why is the exhibit {{on European painting closed}}?\n(A) There's an art supply store on Martin Street.\n(B) Didn't {{you read the notice}} at the museum entrance?\n(C) Yes, the very next room.",
+                "text": "Question 26. {{Why}} is the {{exhibit on European painting closed}}?\n(A) There's an art supply store on Martin Street.\n(B) Didn't you {{read the notice}} at the museum entrance?\n(C) Yes, the very next room.",
                 "hints": {
-                  "on European painting closed": "o_ E_______ p_______ c_____",
-                  "you read the notice": "y__ r___ t__ n_____"
+                  "Why": "W__",
+                  "exhibit on European painting closed": "e______ o_ E_______ p_______ c_____",
+                  "read the notice": "r___ t__ n_____"
                 }
               }
             },
@@ -1736,10 +1760,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "C hàm ý chưa muốn ký hợp đồng vì cần xem thêm căn hộ. A và B không trả lời thời điểm.",
               "dictation": {
-                "text": "Question 27. When do you want to {{meet to sign}} the contract?\n(A) Yes, she sent out the agenda.\n(B) I believe that's correct.\n(C) I'd like to {{see more apartments first}}.",
+                "text": "Question 27. {{When}} do you want to {{meet to sign the contract}}?\n(A) Yes, she sent out the agenda.\n(B) I believe that's correct.\n(C) I'd like to {{see more apartments}} first.",
                 "hints": {
-                  "meet to sign": "m___ t_ s___",
-                  "see more apartments first": "s__ m___ a_________ f____"
+                  "When": "W___",
+                  "meet to sign the contract": "m___ t_ s___ t__ c_______",
+                  "see more apartments": "s__ m___ a_________"
                 }
               }
             },
@@ -1760,10 +1785,11 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B hướng dẫn xử lý sao kê cũ bằng máy hủy giấy. A sai dạng câu hỏi; C nói tần suất.",
               "dictation": {
-                "text": "Question 28. What should I do with {{these old bank}} statements?\n(A) No, they really shouldn't.\n(B) {{Put them through the}} shredder.\n(C) Once a year, in January.",
+                "text": "Question 28. {{What}} should I {{do with these old bank statements}}?\n(A) No, they really shouldn't.\n(B) {{Put them through the shredder}}.\n(C) Once a year, in January.",
                 "hints": {
-                  "these old bank": "t____ o__ b___",
-                  "Put them through the": "P__ t___ t______ t__"
+                  "What": "W___",
+                  "do with these old bank statements": "d_ w___ t____ o__ b___ s_________",
+                  "Put them through the shredder": "P__ t___ t______ t__ s_______"
                 }
               }
             },
@@ -1784,10 +1810,9 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "A hàm ý không cần đón lãnh đạo vì đã thuê dịch vụ xe.",
               "dictation": {
-                "text": "Question 29. {{I'd be happy}} to pick up the {{executives at the airport}}.\n(A) We {{hired a car service}}.\n(B) Yes, a round-trip ticket.\n(C) Some shipments from overseas.",
+                "text": "Question 29. I'd be happy to {{pick up the executives}} at the airport.\n(A) We {{hired a car service}}.\n(B) Yes, a round-trip ticket.\n(C) Some shipments from overseas.",
                 "hints": {
-                  "I'd be happy": "I'_ b_ h____",
-                  "executives at the airport": "e_________ a_ t__ a______",
+                  "pick up the executives": "p___ u_ t__ e_________",
                   "hired a car service": "h____ a c__ s______"
                 }
               }
@@ -1833,10 +1858,10 @@ window.PRACTICE_DATA = {
               ],
               "explanation": "B hàm ý chưa cần đặt thêm vì Tatsu tìm thấy một số bìa hồ sơ dự phòng trong tủ. A bẫy file/filed.",
               "dictation": {
-                "text": "Question 31. Selma, could you {{order more file folders}}?\n(A) Yes, he filed the permit yesterday.\n(B) {{Tatsu found some extras}} in the cabinet.\n(C) One of our major shareholders.",
+                "text": "Question 31. Selma, could you {{order more file folders}}?\n(A) Yes, he filed the permit yesterday.\n(B) Tatsu {{found some extras}} in the cabinet.\n(C) One of our major shareholders.",
                 "hints": {
                   "order more file folders": "o____ m___ f___ f______",
-                  "Tatsu found some extras": "T____ f____ s___ e_____"
+                  "found some extras": "f____ s___ e_____"
                 }
               }
             }
