@@ -589,6 +589,19 @@
   "status": "active"
 },
     {
+    "id": "b-gk-2024",
+    "title": "B-Practice",
+    "group": "B",
+    "parts": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "description": "B_Progress Test 1_2024",
+    "status": "active"
+  },
+    {
     "id": "b-gk-2026",
     "title": "B-Practice 1",
     "group": "B",
