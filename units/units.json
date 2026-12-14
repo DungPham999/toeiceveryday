@@ -453,6 +453,14 @@
   "status": "active"
 },
   
+                  {
+  "id": "a-mi-p2",
+  "title": "A - Mini Test - Part 2 (2024)",
+  "group": "A",
+  "parts": [1, 2],
+  "description": "Practice Part 1 & 2",
+  "status": "active"
+},
   
   {
     "id": "a-exam-1",
