@@ -1686,8 +1686,7 @@ window.PRACTICE_DATA = {
             {
               "id": "p4-set-71",
               "script": [
-                "The weather outside at the moment is fantastic",
-                "with sunny skies and mild temperatures throughout the city. However, by this evening, rain is expected to come our way. Tomorrow, we will have beautiful weather again. It is going to last throughout the weekend with temperatures rising to the mid-20s by Saturday afternoon."
+                "The weather outside at the moment is fantastic with sunny skies and mild temperatures throughout the city. However, by this evening, rain is expected to come our way. Tomorrow, we will have beautiful weather again. It is going to last throughout the weekend with temperatures rising to the mid-20s by Saturday afternoon."
               ],
               "questions": [
                 {
@@ -1727,7 +1726,7 @@ window.PRACTICE_DATA = {
                   "explanation": ""
                 }
               ],
-              "start": 1621.5,
+              "start": 1616.5,
               "end": 1670.03,
               "dictation": {
                 "text": "The weather outside at the moment is fantastic with {{sunny skies}} and {{mild temperatures}} throughout the city. However, {{by this evening}}, {{rain is expected}} to come our way. Tomorrow, we will have {{beautiful weather again}}. It is going to last throughout the weekend with {{temperatures rising to the mid-20s}} by Saturday afternoon.",
