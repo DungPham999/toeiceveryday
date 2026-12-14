@@ -210,11 +210,11 @@ window.PRACTICE_DATA = {
                 "(C) Because they hired a new chef."
               ],
               "dictation": {
-                "text": "Why is this restaurant so {{popular}}?\n(A) A table for five, please.\n(B) On the {{corner}} of Fourth and Main.\n(C) Because they hired a new {{chef}}.",
+                "text": "{{Why}} is this {{restaurant so popular}}?\n(A) A table for five, please.\n(B) On the corner of Fourth and Main.\n(C) Because they {{hired a new chef}}.",
                 "hints": {
-                  "popular": "p______",
-                  "chef": "c___",
-                  "corner": "c_____"
+                  "Why": "W__",
+                  "restaurant so popular": "r_________ s_ p______",
+                  "hired a new chef": "h____ a n__ c___"
                 }
               }
             },
@@ -235,11 +235,11 @@ window.PRACTICE_DATA = {
                 "(C) Every night at eight."
               ],
               "dictation": {
-                "text": "When does the {{park}} close?\n(A) I parked over there.\n(B) The bank's already {{closed}}.\n(C) Every night at {{eight}}.",
+                "text": "{{When}} does the {{park close}}?\n(A) I parked over there.\n(B) The bank's already closed.\n(C) {{Every night at eight}}.",
                 "hints": {
-                  "park": "p___",
-                  "eight": "e____",
-                  "closed": "c_____"
+                  "When": "W___",
+                  "park close": "p___ c____",
+                  "Every night at eight": "E____ n____ a_ e____"
                 }
               }
             },
@@ -260,11 +260,11 @@ window.PRACTICE_DATA = {
                 "(C) The yellow one down the street."
               ],
               "dictation": {
-                "text": "Which {{house}} did Ms. Lopez move into?\n(A) A real estate {{agent}}.\n(B) Leave the box at the door, please.\n(C) The {{yellow}} one down the street.",
+                "text": "{{Which}} house did Ms. Lopez {{move into}}?\n(A) A real estate agent.\n(B) Leave the box at the door, please.\n(C) The {{yellow one down the street}}.",
                 "hints": {
-                  "house": "h____",
-                  "yellow": "y_____",
-                  "agent": "a____"
+                  "Which": "W____",
+                  "move into": "m___ i___",
+                  "yellow one down the street": "y_____ o__ d___ t__ s_____"
                 }
               }
             },
@@ -285,11 +285,11 @@ window.PRACTICE_DATA = {
                 "(C) An office downtown."
               ],
               "dictation": {
-                "text": "Excuse me, how do I get to {{platform}} six?\n(A) There's a {{map}} over there on the wall.\n(B) Because it's only 50 cents.\n(C) An office {{downtown}}.",
+                "text": "Excuse me, {{how}} do I {{get to platform six}}?\n(A) There's a {{map over there on the wall}}.\n(B) Because it's only 50 cents.\n(C) An office downtown.",
                 "hints": {
-                  "platform": "p_______",
-                  "map": "m__",
-                  "downtown": "d_______"
+                  "how": "h__",
+                  "get to platform six": "g__ t_ p_______ s__",
+                  "map over there on the wall": "m__ o___ t____ o_ t__ w___"
                 }
               }
             },
@@ -310,11 +310,11 @@ window.PRACTICE_DATA = {
                 "(C) That's Robert's job."
               ],
               "dictation": {
-                "text": "Who's responsible for ordering {{equipment}}?\n(A) A long time ago.\n(B) In the storage {{closet}}.\n(C) That's {{Robert's}} job.",
+                "text": "{{Who's}} responsible for {{ordering equipment}}?\n(A) A long time ago.\n(B) In the storage closet.\n(C) That's {{Robert's job}}.",
                 "hints": {
-                  "equipment": "e________",
-                  "Robert's": "R_____'_",
-                  "closet": "c_____"
+                  "Who's": "W__'_",
+                  "ordering equipment": "o_______ e________",
+                  "Robert's job": "R_____'_ j__"
                 }
               }
             },
@@ -335,11 +335,11 @@ window.PRACTICE_DATA = {
                 "(C) Yeah, it's a good recipe!"
               ],
               "dictation": {
-                "text": "What was wrong with the {{refrigerator}}?\n(A) On the right side of the road.\n(B) The technician left a {{report}}.\n(C) Yeah, it's a good {{recipe}}!",
+                "text": "{{What}} was {{wrong with the refrigerator}}?\n(A) On the right side of the road.\n(B) The technician {{left a report}}.\n(C) Yeah, it's a good recipe!",
                 "hints": {
-                  "refrigerator": "r___________",
-                  "report": "r_____",
-                  "recipe": "r_____"
+                  "What": "W___",
+                  "wrong with the refrigerator": "w____ w___ t__ r___________",
+                  "left a report": "l___ a r_____"
                 }
               }
             },
@@ -360,11 +360,10 @@ window.PRACTICE_DATA = {
                 "(C) A book of stamps."
               ],
               "dictation": {
-                "text": "This document needs a {{signature}} before it's sent out.\n(A) A total of fifteen {{pages}}.\n(B) OK, I'll do that {{now}}.\n(C) A book of stamps.",
+                "text": "This document {{needs a signature}} before it's sent out.\n(A) A total of fifteen pages.\n(B) OK, I'll {{do that now}}.\n(C) A book of stamps.",
                 "hints": {
-                  "signature": "s________",
-                  "now": "n__",
-                  "pages": "p____"
+                  "needs a signature": "n____ a s________",
+                  "do that now": "d_ t___ n__"
                 }
               }
             },
@@ -385,11 +384,11 @@ window.PRACTICE_DATA = {
                 "(C) When the taxi gets here."
               ],
               "dictation": {
-                "text": "Why do you have so much {{luggage}}?\n(A) Here are your {{tickets}}.\n(B) Because I'll be {{travelling}} for six months.\n(C) When the taxi gets here.",
+                "text": "{{Why}} do you {{have so much luggage}}?\n(A) Here are your tickets.\n(B) Because I'll be {{travelling for six months}}.\n(C) When the taxi gets here.",
                 "hints": {
-                  "luggage": "l______",
-                  "travelling": "t_________",
-                  "tickets": "t______"
+                  "Why": "W__",
+                  "have so much luggage": "h___ s_ m___ l______",
+                  "travelling for six months": "t_________ f__ s__ m_____"
                 }
               }
             },
@@ -410,11 +409,10 @@ window.PRACTICE_DATA = {
                 "(C) It's our year-end sale."
               ],
               "dictation": {
-                "text": "You must be the new sales {{director}}, right?\n(A) Yes, it's nice to {{meet}} you.\n(B) Sorry, I don't have the {{directions}}.\n(C) It's our year-end sale.",
+                "text": "You must be the {{new sales director}}, right?\n(A) Yes, it's nice to {{meet you}}.\n(B) Sorry, I don't have the directions.\n(C) It's our year-end sale.",
                 "hints": {
-                  "director": "d_______",
-                  "meet": "m___",
-                  "directions": "d_________"
+                  "new sales director": "n__ s____ d_______",
+                  "meet you": "m___ y__"
                 }
               }
             },
@@ -435,11 +433,10 @@ window.PRACTICE_DATA = {
                 "(C) Yes, I actually enjoy shopping."
               ],
               "dictation": {
-                "text": "Are you running the {{workshop}} in the morning or in the afternoon?\n(A) That was a long race.\n(B) Attendees are arriving after {{lunch}}.\n(C) Yes, I actually enjoy {{shopping}}.",
+                "text": "Are you {{running the workshop}} in the morning or in the afternoon?\n(A) That was a long race.\n(B) {{Attendees are arriving after lunch}}.\n(C) Yes, I actually enjoy shopping.",
                 "hints": {
-                  "workshop": "w_______",
-                  "lunch": "l____",
-                  "shopping": "s_______"
+                  "running the workshop": "r______ t__ w_______",
+                  "Attendees are arriving after lunch": "A________ a__ a_______ a____ l____"
                 }
               }
             },
@@ -460,11 +457,11 @@ window.PRACTICE_DATA = {
                 "(C) This is a beautiful library."
               ],
               "dictation": {
-                "text": "When should I return your {{book}}?\n(A) Actually, I have another {{copy}}.\n(B) On {{page}} 25.\n(C) This is a beautiful library.",
+                "text": "{{When}} should I {{return your book}}?\n(A) Actually, I {{have another copy}}.\n(B) On page 25.\n(C) This is a beautiful library.",
                 "hints": {
-                  "book": "b___",
-                  "copy": "c___",
-                  "page": "p___"
+                  "When": "W___",
+                  "return your book": "r_____ y___ b___",
+                  "have another copy": "h___ a______ c___"
                 }
               }
             },
@@ -485,11 +482,11 @@ window.PRACTICE_DATA = {
                 "(C) On the conference Web site."
               ],
               "dictation": {
-                "text": "Where can I find the event {{schedule}}?\n(A) Yeah, that's right.\n(B) Yesterday {{afternoon}}.\n(C) On the conference Web {{site}}.",
+                "text": "{{Where}} can I {{find the event schedule}}?\n(A) Yeah, that's right.\n(B) Yesterday afternoon.\n(C) On the {{conference Web site}}.",
                 "hints": {
-                  "schedule": "s_______",
-                  "site": "s___",
-                  "afternoon": "a________"
+                  "Where": "W____",
+                  "find the event schedule": "f___ t__ e____ s_______",
+                  "conference Web site": "c_________ W__ s___"
                 }
               }
             },
@@ -510,11 +507,10 @@ window.PRACTICE_DATA = {
                 "(C) That'll be five dollars, please."
               ],
               "dictation": {
-                "text": "I'll be late to the {{luncheon}} if I take the eleven o'clock bus.\n(A) I have room in my {{car}}.\n(B) Sure, Heidi can make some now.\n(C) That'll be five {{dollars}}, please.",
+                "text": "I'll be late to the luncheon if I {{take the eleven o'clock bus}}.\n(A) I {{have room in my car}}.\n(B) Sure, Heidi can make some now.\n(C) That'll be five dollars, please.",
                 "hints": {
-                  "luncheon": "l_______",
-                  "car": "c__",
-                  "dollars": "d______"
+                  "take the eleven o'clock bus": "t___ t__ e_____ o'_____ b__",
+                  "have room in my car": "h___ r___ i_ m_ c__"
                 }
               }
             },
@@ -535,11 +531,11 @@ window.PRACTICE_DATA = {
                 "(C) We're up to 50."
               ],
               "dictation": {
-                "text": "How many {{shipments}} are we sending out every day?\n(A) No, I'll make it on time.\n(B) It should arrive {{tomorrow}}.\n(C) We're up to {{50}}.",
+                "text": "{{How many}} {{shipments are we sending out}} every day?\n(A) No, I'll make it on time.\n(B) It should arrive tomorrow.\n(C) We're {{up to 50}}.",
                 "hints": {
-                  "shipments": "s________",
-                  "50": "5_",
-                  "tomorrow": "t_______"
+                  "How many": "H__ m___",
+                  "shipments are we sending out": "s________ a__ w_ s______ o__",
+                  "up to 50": "u_ t_ 5_"
                 }
               }
             },
@@ -560,11 +556,10 @@ window.PRACTICE_DATA = {
                 "(C) No, it's too expensive."
               ],
               "dictation": {
-                "text": "Should we replace the {{insulation}} in the building?\n(A) My office is 34C, near the {{lobby}}.\n(B) Well, I have considered retiring soon.\n(C) No, it's too {{expensive}}.",
+                "text": "Should we {{replace the insulation}} in the building?\n(A) My office is 34C, near the lobby.\n(B) Well, I have considered retiring soon.\n(C) No, it's {{too expensive}}.",
                 "hints": {
-                  "insulation": "i_________",
-                  "expensive": "e________",
-                  "lobby": "l____"
+                  "replace the insulation": "r______ t__ i_________",
+                  "too expensive": "t__ e________"
                 }
               }
             },
@@ -585,11 +580,10 @@ window.PRACTICE_DATA = {
                 "(C) Our office is close by."
               ],
               "dictation": {
-                "text": "Do we have to stop at the post {{office}}?\n(A) No, the mail {{carrier}} picked up the letter.\n(B) Can you call me a {{taxi}}, please?\n(C) Our office is close by.",
+                "text": "Do we have to {{stop at the post office}}?\n(A) No, the mail carrier {{picked up the letter}}.\n(B) Can you call me a taxi, please?\n(C) Our office is close by.",
                 "hints": {
-                  "office": "o_____",
-                  "carrier": "c______",
-                  "taxi": "t___"
+                  "stop at the post office": "s___ a_ t__ p___ o_____",
+                  "picked up the letter": "p_____ u_ t__ l_____"
                 }
               }
             },
@@ -610,11 +604,10 @@ window.PRACTICE_DATA = {
                 "(C) No, we didn't see it."
               ],
               "dictation": {
-                "text": "Hasn't Alan seen the {{doctor}} yet?\n(A) It's in the medical {{building}}.\n(B) He hasn't had any {{time}}.\n(C) No, we didn't see it.",
+                "text": "Hasn't Alan {{seen the doctor}} yet?\n(A) It's in the medical building.\n(B) He {{hasn't had any time}}.\n(C) No, we didn't see it.",
                 "hints": {
-                  "doctor": "d_____",
-                  "time": "t___",
-                  "building": "b_______"
+                  "seen the doctor": "s___ t__ d_____",
+                  "hasn't had any time": "h___'_ h__ a__ t___"
                 }
               }
             },
@@ -635,11 +628,10 @@ window.PRACTICE_DATA = {
                 "(C) Everyone should get a copy."
               ],
               "dictation": {
-                "text": "Did you correct the error in the {{spreadsheet}}?\n(A) The {{bank}} on Fourteenth Street.\n(B) Actually, I {{fixed}} a few things.\n(C) Everyone should get a copy.",
+                "text": "Did you {{correct the error}} in the spreadsheet?\n(A) The bank on Fourteenth Street.\n(B) Actually, I {{fixed a few things}}.\n(C) Everyone should get a copy.",
                 "hints": {
-                  "spreadsheet": "s__________",
-                  "fixed": "f____",
-                  "bank": "b___"
+                  "correct the error": "c______ t__ e____",
+                  "fixed a few things": "f____ a f__ t_____"
                 }
               }
             },
@@ -660,11 +652,10 @@ window.PRACTICE_DATA = {
                 "(C) Leave it closed, please."
               ],
               "dictation": {
-                "text": "Don't you want to come with us to the art {{gallery}} opening tonight?\n(A) I have a {{presentation}} tomorrow morning.\n(B) The prices are marked on the {{frames}}.\n(C) Leave it closed, please.",
+                "text": "Don't you want to {{come with us to the art gallery opening}} tonight?\n(A) I {{have a presentation tomorrow morning}}.\n(B) The prices are marked on the frames.\n(C) Leave it closed, please.",
                 "hints": {
-                  "gallery": "g______",
-                  "presentation": "p___________",
-                  "frames": "f_____"
+                  "come with us to the art gallery opening": "c___ w___ u_ t_ t__ a__ g______ o______",
+                  "have a presentation tomorrow morning": "h___ a p___________ t_______ m______"
                 }
               }
             },
@@ -685,11 +676,10 @@ window.PRACTICE_DATA = {
                 "(C) Only from local farmers."
               ],
               "dictation": {
-                "text": "Does your restaurant buy {{vegetables}} from wholesalers or local farmers?\n(A) The {{carrots}} were overcooked.\n(B) This table seats five people comfortably.\n(C) Only from local {{farmers}}.",
+                "text": "Does your restaurant {{buy vegetables}} from wholesalers or local farmers?\n(A) The carrots were overcooked.\n(B) This table seats five people comfortably.\n(C) Only {{from local farmers}}.",
                 "hints": {
-                  "vegetables": "v_________",
-                  "farmers": "f______",
-                  "carrots": "c______"
+                  "buy vegetables": "b__ v_________",
+                  "from local farmers": "f___ l____ f______"
                 }
               }
             },
@@ -710,11 +700,11 @@ window.PRACTICE_DATA = {
                 "(C) No, I don't have an extra copy."
               ],
               "dictation": {
-                "text": "Who supplies your copy {{paper}}?\n(A) Under the {{printer}}.\n(B) Check with the office {{manager}}.\n(C) No, I don't have an extra copy.",
+                "text": "{{Who}} {{supplies your copy paper}}?\n(A) Under the printer.\n(B) {{Check with the office manager}}.\n(C) No, I don't have an extra copy.",
                 "hints": {
-                  "paper": "p____",
-                  "manager": "m______",
-                  "printer": "p______"
+                  "Who": "W__",
+                  "supplies your copy paper": "s_______ y___ c___ p____",
+                  "Check with the office manager": "C____ w___ t__ o_____ m______"
                 }
               }
             },
@@ -735,11 +725,10 @@ window.PRACTICE_DATA = {
                 "(C) I do have some editing experience."
               ],
               "dictation": {
-                "text": "Could you take a look at my {{article}} before I submit it?\n(A) A magazine subscription.\n(B) He submitted a {{payment}} online.\n(C) I do have some editing {{experience}}.",
+                "text": "Could you {{take a look at my article}} before I submit it?\n(A) A magazine subscription.\n(B) He submitted a payment online.\n(C) I do {{have some editing experience}}.",
                 "hints": {
-                  "article": "a______",
-                  "experience": "e_________",
-                  "payment": "p______"
+                  "take a look at my article": "t___ a l___ a_ m_ a______",
+                  "have some editing experience": "h___ s___ e______ e_________"
                 }
               }
             },
@@ -760,11 +749,10 @@ window.PRACTICE_DATA = {
                 "(C) A sofa and two chairs."
               ],
               "dictation": {
-                "text": "Let me look into renting a storage unit for this {{furniture}}.\n(A) Put the leftover soup in the {{refrigerator}}.\n(B) Thanks, that would be {{helpful}}.\n(C) A sofa and two chairs.",
+                "text": "Let me look into {{renting a storage unit}} for this furniture.\n(A) Put the leftover soup in the refrigerator.\n(B) Thanks, that {{would be helpful}}.\n(C) A sofa and two chairs.",
                 "hints": {
-                  "furniture": "f________",
-                  "helpful": "h______",
-                  "refrigerator": "r___________"
+                  "renting a storage unit": "r______ a s______ u___",
+                  "would be helpful": "w____ b_ h______"
                 }
               }
             },
@@ -785,11 +773,10 @@ window.PRACTICE_DATA = {
                 "(C) Either cash or credit card."
               ],
               "dictation": {
-                "text": "Will the Henderson {{invoice}} be ready for review this afternoon?\n(A) At the main post {{office}}.\n(B) {{Carol}} checked it this morning.\n(C) Either cash or credit card.",
+                "text": "Will the Henderson {{invoice be ready for review}} this afternoon?\n(A) At the main post office.\n(B) Carol {{checked it this morning}}.\n(C) Either cash or credit card.",
                 "hints": {
-                  "invoice": "i______",
-                  "Carol": "C____",
-                  "office": "o_____"
+                  "invoice be ready for review": "i______ b_ r____ f__ r_____",
+                  "checked it this morning": "c______ i_ t___ m______"
                 }
               }
             },
@@ -810,11 +797,10 @@ window.PRACTICE_DATA = {
                 "(C) Yes, we have a special on shoes."
               ],
               "dictation": {
-                "text": "Would you like a {{beverage}} while you wait for our loan specialist?\n(A) Do you think I'll be {{waiting}} very long?\n(B) No, we haven't seen her.\n(C) Yes, we have a special on {{shoes}}.",
+                "text": "Would you like a beverage while you {{wait for our loan specialist}}?\n(A) Do you think I'll be {{waiting very long}}?\n(B) No, we haven't seen her.\n(C) Yes, we have a special on shoes.",
                 "hints": {
-                  "beverage": "b_______",
-                  "waiting": "w______",
-                  "shoes": "s____"
+                  "wait for our loan specialist": "w___ f__ o__ l___ s_________",
+                  "waiting very long": "w______ v___ l___"
                 }
               }
             }
