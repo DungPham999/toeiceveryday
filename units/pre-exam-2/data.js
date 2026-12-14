@@ -31,7 +31,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 85.34,
               "end": 104.53,
-              "image": "assets/images/q01.png"
+              "image": "assets/images/q01.png",
+              "dictation": {
+                "text": "(A) There is one {{hand}}.\n(B) This is a {{keyboard}}.\n(C) This is a {{hoard}}.\n(D) There are two {{computers}}.",
+                "hints": {
+                  "hand": "h___",
+                  "keyboard": "k_______",
+                  "hoard": "h____",
+                  "computers": "c________"
+                }
+              }
             },
             {
               "number": 2,
@@ -52,7 +61,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 109.6,
               "end": 128.73,
-              "image": "assets/images/q02.png"
+              "image": "assets/images/q02.png",
+              "dictation": {
+                "text": "(A) The people are {{swimming}}.\n(B) The people are {{standing}}.\n(C) The people are watching a {{show}}.\n(D) The people are watching {{TV}}.",
+                "hints": {
+                  "swimming": "s_______",
+                  "standing": "s_______",
+                  "show": "s___",
+                  "TV": "T_"
+                }
+              }
             },
             {
               "number": 3,
@@ -73,7 +91,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 140.33,
               "end": 157.8,
-              "image": "assets/images/q03.png"
+              "image": "assets/images/q03.png",
+              "dictation": {
+                "text": "(A) This is a {{boat}}.\n(B) This is a {{market}}.\n(C) This is a {{truck}}.\n(D) This is a {{fish}}.",
+                "hints": {
+                  "boat": "b___",
+                  "market": "m_____",
+                  "truck": "t____",
+                  "fish": "f___"
+                }
+              }
             },
             {
               "number": 4,
@@ -94,7 +121,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 162.8,
               "end": 181.79,
-              "image": "assets/images/q04.png"
+              "image": "assets/images/q04.png",
+              "dictation": {
+                "text": "(A) The women are {{singing}}.\n(B) The women are {{sitting}}.\n(C) The women are {{dancing}}.\n(D) The women are {{chatting}}.",
+                "hints": {
+                  "singing": "s______",
+                  "sitting": "s______",
+                  "dancing": "d______",
+                  "chatting": "c_______"
+                }
+              }
             },
             {
               "number": 5,
@@ -115,7 +151,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 186.77,
               "end": 206.32,
-              "image": "assets/images/q05.png"
+              "image": "assets/images/q05.png",
+              "dictation": {
+                "text": "(A) The woman is talking on the {{phone}}.\n(B) The woman is {{crying}}.\n(C) The woman is {{frowning}}.\n(D) The woman is {{laughing}}.",
+                "hints": {
+                  "phone": "p____",
+                  "crying": "c_____",
+                  "frowning": "f_______",
+                  "laughing": "l_______"
+                }
+              }
             },
             {
               "number": 6,
@@ -136,7 +181,16 @@ window.PRACTICE_DATA = {
               ],
               "start": 211.21,
               "end": 231.34,
-              "image": "assets/images/q06.png"
+              "image": "assets/images/q06.png",
+              "dictation": {
+                "text": "(A) The car is for {{sale}}.\n(B) The car is on top of the {{building}}.\n(C) The car is {{inside}} the house.\n(D) The car is in {{front}} of the house.",
+                "hints": {
+                  "sale": "s___",
+                  "building": "b_______",
+                  "inside": "i_____",
+                  "front": "f____"
+                }
+              }
             }
           ]
         }
@@ -168,7 +222,15 @@ window.PRACTICE_DATA = {
                 "(C) I enjoyed the party."
               ],
               "start": 262.9,
-              "end": 279.82
+              "end": 279.82,
+              "dictation": {
+                "text": "{{Where}} did you {{go on Saturday}}?\n(A) They went to the movies.\n(B) I {{went to a party}}.\n(C) I enjoyed the party.",
+                "hints": {
+                  "Where": "W____",
+                  "go on Saturday": "g_ o_ S_______",
+                  "went to a party": "w___ t_ a p____"
+                }
+              }
             },
             {
               "number": 8,
@@ -187,7 +249,15 @@ window.PRACTICE_DATA = {
                 "(C) I went to it yesterday."
               ],
               "start": 285.44,
-              "end": 299.03
+              "end": 299.03,
+              "dictation": {
+                "text": "{{Where}} {{is that new restaurant}}?\n(A) {{It's downtown}}.\n(B) It's a new restaurant.\n(C) I went to it yesterday.",
+                "hints": {
+                  "Where": "W____",
+                  "is that new restaurant": "i_ t___ n__ r_________",
+                  "It's downtown": "I_'_ d_______"
+                }
+              }
             },
             {
               "number": 9,
@@ -206,7 +276,15 @@ window.PRACTICE_DATA = {
                 "(C) You take the number ten."
               ],
               "start": 304.11,
-              "end": 318.59
+              "end": 318.59,
+              "dictation": {
+                "text": "{{Which}} {{bus do I take}} to the theater?\n(A) You take it from here.\n(B) The bus will be here soon.\n(C) You {{take the number ten}}.",
+                "hints": {
+                  "Which": "W____",
+                  "bus do I take": "b__ d_ I t___",
+                  "take the number ten": "t___ t__ n_____ t__"
+                }
+              }
             },
             {
               "number": 10,
@@ -225,7 +303,14 @@ window.PRACTICE_DATA = {
                 "(C) I like milk."
               ],
               "start": 324.07,
-              "end": 337.08
+              "end": 337.08,
+              "dictation": {
+                "text": "Could you please {{buy some milk}} at the store?\n(A) {{Sure}}.\n(B) I'm going to the store.\n(C) I like milk.",
+                "hints": {
+                  "buy some milk": "b__ s___ m___",
+                  "Sure": "S___"
+                }
+              }
             },
             {
               "number": 11,
@@ -244,7 +329,14 @@ window.PRACTICE_DATA = {
                 "(C) You're welcome."
               ],
               "start": 341.84,
-              "end": 355.47
+              "end": 355.47,
+              "dictation": {
+                "text": "The {{radio is too loud}}.\n(A) I'm sorry, I'll {{turn it off}}.\n(B) Thank you very much!\n(C) You're welcome.",
+                "hints": {
+                  "radio is too loud": "r____ i_ t__ l___",
+                  "turn it off": "t___ i_ o__"
+                }
+              }
             },
             {
               "number": 12,
@@ -263,7 +355,15 @@ window.PRACTICE_DATA = {
                 "(C) 555-3481."
               ],
               "start": 360.28,
-              "end": 374.43
+              "end": 374.43,
+              "dictation": {
+                "text": "{{What's}} your {{phone number}}?\n(A) I'm twelve years old.\n(B) At six o'clock.\n(C) {{555-3481}}.",
+                "hints": {
+                  "What's": "W___'_",
+                  "phone number": "p____ n_____",
+                  "555-3481": "5__-____"
+                }
+              }
             },
             {
               "number": 13,
@@ -282,7 +382,14 @@ window.PRACTICE_DATA = {
                 "(C) Yes, you like to dance."
               ],
               "start": 379.36,
-              "end": 392.54
+              "end": 392.54,
+              "dictation": {
+                "text": "Would you {{like to dance}}?\n(A) Yes, I'd {{like that}}.\n(B) Yes, I can.\n(C) Yes, you like to dance.",
+                "hints": {
+                  "like to dance": "l___ t_ d____",
+                  "like that": "l___ t___"
+                }
+              }
             },
             {
               "number": 14,
@@ -301,7 +408,15 @@ window.PRACTICE_DATA = {
                 "(C) At seven o'clock."
               ],
               "start": 397.61,
-              "end": 410.19
+              "end": 410.19,
+              "dictation": {
+                "text": "{{What time}} did you {{wake up this morning}}?\n(A) It's seven o'clock.\n(B) Seven hours.\n(C) {{At seven o'clock}}.",
+                "hints": {
+                  "What time": "W___ t___",
+                  "wake up this morning": "w___ u_ t___ m______",
+                  "At seven o'clock": "A_ s____ o'_____"
+                }
+              }
             },
             {
               "number": 15,
@@ -320,7 +435,14 @@ window.PRACTICE_DATA = {
                 "(C) No, thank you."
               ],
               "start": 414.97,
-              "end": 428.77
+              "end": 428.77,
+              "dictation": {
+                "text": "Are you {{finished with that newspaper}}?\n(A) Yes, you're welcome.\n(B) No, {{not yet}}.\n(C) No, thank you.",
+                "hints": {
+                  "finished with that newspaper": "f_______ w___ t___ n________",
+                  "not yet": "n__ y__"
+                }
+              }
             },
             {
               "number": 16,
@@ -339,7 +461,14 @@ window.PRACTICE_DATA = {
                 "(C) Yes, I do."
               ],
               "start": 433.96,
-              "end": 446.66
+              "end": 446.66,
+              "dictation": {
+                "text": "Do you {{like classical music}}?\n(A) Yes, I can.\n(B) Yes, I am.\n(C) {{Yes, I do}}.",
+                "hints": {
+                  "like classical music": "l___ c________ m____",
+                  "Yes, I do": "Y__, I d_"
+                }
+              }
             },
             {
               "number": 17,
@@ -358,7 +487,14 @@ window.PRACTICE_DATA = {
                 "(C) No, thanks."
               ],
               "start": 451.45,
-              "end": 464.38
+              "end": 464.38,
+              "dictation": {
+                "text": "{{Thank you very much for your help}}.\n(A) {{You're welcome}}.\n(B) Here you are.\n(C) No, thanks.",
+                "hints": {
+                  "Thank you very much for your help": "T____ y__ v___ m___ f__ y___ h___",
+                  "You're welcome": "Y__'__ w______"
+                }
+              }
             },
             {
               "number": 18,
@@ -377,7 +513,14 @@ window.PRACTICE_DATA = {
                 "(C) No, we aren't."
               ],
               "start": 469.42,
-              "end": 484.04
+              "end": 484.04,
+              "dictation": {
+                "text": "Excuse me, do you {{sell umbrellas}}?\n(A) No, we haven't.\n(B) {{No, we don't}}.\n(C) No, we aren't.",
+                "hints": {
+                  "sell umbrellas": "s___ u________",
+                  "No, we don't": "N_, w_ d__'_"
+                }
+              }
             },
             {
               "number": 19,
@@ -396,7 +539,15 @@ window.PRACTICE_DATA = {
                 "(C) Yes, here it is."
               ],
               "start": 488.97,
-              "end": 501.97
+              "end": 501.97,
+              "dictation": {
+                "text": "{{Where}} is the {{restaurant}}?\n(A) It's {{next to the bank}}.\n(B) It's next to the restaurant.\n(C) Yes, here it is.",
+                "hints": {
+                  "Where": "W____",
+                  "restaurant": "r_________",
+                  "next to the bank": "n___ t_ t__ b___"
+                }
+              }
             },
             {
               "number": 20,
@@ -415,7 +566,14 @@ window.PRACTICE_DATA = {
                 "(C) No, it's too cold."
               ],
               "start": 507.04,
-              "end": 520.61
+              "end": 520.61,
+              "dictation": {
+                "text": "Do you want to {{go swimming}}?\n(A) You want to go swimming.\n(B) Yes, she wants to go swimming.\n(C) No, it's {{too cold}}.",
+                "hints": {
+                  "go swimming": "g_ s_______",
+                  "too cold": "t__ c___"
+                }
+              }
             },
             {
               "number": 21,
@@ -434,7 +592,15 @@ window.PRACTICE_DATA = {
                 "(C) You're going downtown."
               ],
               "start": 525.53,
-              "end": 539.7
+              "end": 539.7,
+              "dictation": {
+                "text": "{{Where}} are {{they going}}?\n(A) We're going downtown.\n(B) They're {{going downtown}}.\n(C) You're going downtown.",
+                "hints": {
+                  "Where": "W____",
+                  "they going": "t___ g____",
+                  "going downtown": "g____ d_______"
+                }
+              }
             },
             {
               "number": 22,
@@ -453,7 +619,15 @@ window.PRACTICE_DATA = {
                 "(C) I'm riding a bicycle."
               ],
               "start": 544.88,
-              "end": 559.11
+              "end": 559.11,
+              "dictation": {
+                "text": "{{What}} did you {{get for your birthday}}?\n(A) I {{got a bicycle}}.\n(B) I have a bicycle.\n(C) I'm riding a bicycle.",
+                "hints": {
+                  "What": "W___",
+                  "get for your birthday": "g__ f__ y___ b_______",
+                  "got a bicycle": "g__ a b______"
+                }
+              }
             },
             {
               "number": 23,
@@ -472,7 +646,14 @@ window.PRACTICE_DATA = {
                 "(C) No, I wasn't."
               ],
               "start": 564.04,
-              "end": 578.44
+              "end": 578.44,
+              "dictation": {
+                "text": "Did you {{go to Sarah's party}} last night?\n(A) Yes, I was.\n(B) {{No, I didn't}}.\n(C) No, I wasn't.",
+                "hints": {
+                  "go to Sarah's party": "g_ t_ S____'_ p____",
+                  "No, I didn't": "N_, I d___'_"
+                }
+              }
             },
             {
               "number": 24,
@@ -491,7 +672,14 @@ window.PRACTICE_DATA = {
                 "(C) Not at all."
               ],
               "start": 583.27,
-              "end": 595.94
+              "end": 595.94,
+              "dictation": {
+                "text": "Would you mind {{closing the door}}?\n(A) You're welcome.\n(B) Never mind.\n(C) {{Not at all}}.",
+                "hints": {
+                  "closing the door": "c______ t__ d___",
+                  "Not at all": "N__ a_ a__"
+                }
+              }
             },
             {
               "number": 25,
@@ -510,7 +698,15 @@ window.PRACTICE_DATA = {
                 "(C) He's with Peter."
               ],
               "start": 600.88,
-              "end": 613.92
+              "end": 613.92,
+              "dictation": {
+                "text": "{{What's}} {{wrong with Peter}}?\n(A) He’s {{got a cold}}.\n(B) He got an A on the test.\n(C) He's with Peter.",
+                "hints": {
+                  "What's": "W___'_",
+                  "wrong with Peter": "w____ w___ P____",
+                  "got a cold": "g__ a c___"
+                }
+              }
             },
             {
               "number": 26,
@@ -529,7 +725,15 @@ window.PRACTICE_DATA = {
                 "(C) He was easy."
               ],
               "start": 618.73,
-              "end": 630.55
+              "end": 630.55,
+              "dictation": {
+                "text": "{{How}} was the {{test}}?\n(A) It {{was easy}}.\n(B) They were easy.\n(C) He was easy.",
+                "hints": {
+                  "How": "H__",
+                  "test": "t___",
+                  "was easy": "w__ e___"
+                }
+              }
             },
             {
               "number": 27,
@@ -548,7 +752,14 @@ window.PRACTICE_DATA = {
                 "(C) Do you like a piece?"
               ],
               "start": 635.47,
-              "end": 649.6
+              "end": 649.6,
+              "dictation": {
+                "text": "That {{cake looks really delicious}}.\n(A) Would you like some pieces?\n(B) Would you {{like a piece}}?\n(C) Do you like a piece?",
+                "hints": {
+                  "cake looks really delicious": "c___ l____ r_____ d________",
+                  "like a piece": "l___ a p____"
+                }
+              }
             },
             {
               "number": 28,
@@ -567,7 +778,14 @@ window.PRACTICE_DATA = {
                 "(C) Yes, I had it yesterday."
               ],
               "start": 654.89,
-              "end": 669.64
+              "end": 669.64,
+              "dictation": {
+                "text": "Is that a {{new jacket}}?\n(A) Yes, I did it yesterday.\n(B) Yes, I {{bought it yesterday}}.\n(C) Yes, I had it yesterday.",
+                "hints": {
+                  "new jacket": "n__ j_____",
+                  "bought it yesterday": "b_____ i_ y________"
+                }
+              }
             },
             {
               "number": 29,
@@ -586,7 +804,14 @@ window.PRACTICE_DATA = {
                 "(C) No problem."
               ],
               "start": 674.3,
-              "end": 686.92
+              "end": 686.92,
+              "dictation": {
+                "text": "I'm {{sorry that I'm so late}}.\n(A) You're welcome.\n(B) Yes, please.\n(C) {{No problem}}.",
+                "hints": {
+                  "sorry that I'm so late": "s____ t___ I'_ s_ l___",
+                  "No problem": "N_ p______"
+                }
+              }
             },
             {
               "number": 30,
@@ -605,7 +830,14 @@ window.PRACTICE_DATA = {
                 "(C) I have an interest."
               ],
               "start": 692.15,
-              "end": 705.1
+              "end": 705.1,
+              "dictation": {
+                "text": "This {{book is really interesting}}.\n(A) {{I agree}}.\n(B) I'm a book.\n(C) I have an interest.",
+                "hints": {
+                  "book is really interesting": "b___ i_ r_____ i__________",
+                  "I agree": "I a____"
+                }
+              }
             },
             {
               "number": 31,
@@ -624,7 +856,15 @@ window.PRACTICE_DATA = {
                 "(C) The library is open."
               ],
               "start": 710.01,
-              "end": 723.3
+              "end": 723.3,
+              "dictation": {
+                "text": "Do you know {{where}} {{my book}} is?\n(A) A math book.\n(B) Yes, it's {{on the sofa}}.\n(C) The library is open.",
+                "hints": {
+                  "where": "w____",
+                  "my book": "m_ b___",
+                  "on the sofa": "o_ t__ s___"
+                }
+              }
             }
           ]
         }
@@ -686,7 +926,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 753.3,
-              "end": 795.47
+              "end": 795.47,
+              "dictation": {
+                "text": "M: Mary, who's {{that woman over there}} with {{short hair}}?\nW: The woman {{making photocopies}}?\nM: {{Right}}. Is she {{new here}}?\nW: Yes. She is the {{new receptionist}}.",
+                "hints": {
+                  "that woman over there": "t___ w____ o___ t____",
+                  "short hair": "s____ h___",
+                  "making photocopies": "m_____ p__________",
+                  "Right": "R____",
+                  "new here": "n__ h___",
+                  "new receptionist": "n__ r___________"
+                }
+              }
             },
             {
               "id": "p3-35",
@@ -735,7 +986,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 803.3,
-              "end": 848.22
+              "end": 848.22,
+              "dictation": {
+                "text": "W: I have a {{terrible headache}}.\nM: Well, why don't you {{turn on the lights}}?\nW: Wow, that's {{much better}}.\nM: You are going to {{damage your eyes}}. My {{wife's sister}} had the {{same problem}}.",
+                "hints": {
+                  "terrible headache": "t_______ h_______",
+                  "turn on the lights": "t___ o_ t__ l_____",
+                  "much better": "m___ b_____",
+                  "damage your eyes": "d_____ y___ e___",
+                  "wife's sister": "w___'_ s_____",
+                  "same problem": "s___ p______"
+                }
+              }
             },
             {
               "id": "p3-38",
@@ -784,7 +1046,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 856.03,
-              "end": 901.21
+              "end": 901.21,
+              "dictation": {
+                "text": "W: Excuse me, {{haven't we met before}}?\nM: Yes, I {{used to work}} at Evan's Department Store.\nW: {{That's right}}. You {{sold shoes there}}.\nM: Yes, but {{now}} I have {{my own store}}.",
+                "hints": {
+                  "haven't we met before": "h____'_ w_ m__ b_____",
+                  "used to work": "u___ t_ w___",
+                  "That's right": "T___'_ r____",
+                  "sold shoes there": "s___ s____ t____",
+                  "now": "n__",
+                  "my own store": "m_ o__ s____"
+                }
+              }
             },
             {
               "id": "p3-41",
@@ -833,7 +1106,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 908.79,
-              "end": 948.58
+              "end": 948.58,
+              "dictation": {
+                "text": "M: {{When do you leave}} for the {{big conference}}?\nW: {{Tomorrow morning}}. It’s in New York.\nM: {{How long}} will you stay there?\nW: Just {{two nights}}. I'll be {{back on Friday evening}}.",
+                "hints": {
+                  "When do you leave": "W___ d_ y__ l____",
+                  "big conference": "b__ c_________",
+                  "Tomorrow morning": "T_______ m______",
+                  "How long": "H__ l___",
+                  "two nights": "t__ n_____",
+                  "back on Friday evening": "b___ o_ F_____ e______"
+                }
+              }
             },
             {
               "id": "p3-44",
@@ -882,7 +1166,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 956.27,
-              "end": 999.19
+              "end": 999.19,
+              "dictation": {
+                "text": "W: John, {{how many brothers and sisters}} do you have?\nM: I have {{four brothers}} and {{three sisters}}.\nW: Wow, you have a {{big family}}! {{Are you the youngest}}?\nM: No, I have {{one younger brother}}.",
+                "hints": {
+                  "how many brothers and sisters": "h__ m___ b_______ a__ s______",
+                  "four brothers": "f___ b_______",
+                  "three sisters": "t____ s______",
+                  "big family": "b__ f_____",
+                  "Are you the youngest": "A__ y__ t__ y_______",
+                  "one younger brother": "o__ y______ b______"
+                }
+              }
             },
             {
               "id": "p3-47",
@@ -931,7 +1226,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1006.96,
-              "end": 1048.14
+              "end": 1048.14,
+              "dictation": {
+                "text": "W: Tom, {{what does your brother do}}?\nM: He {{used to be a doctor}}, but {{now he's a fireman}}.\nW: {{That's amazing}}. You know, {{my brother is a fireman}}, too!\nM: Maybe they {{know each other}}.",
+                "hints": {
+                  "what does your brother do": "w___ d___ y___ b______ d_",
+                  "used to be a doctor": "u___ t_ b_ a d_____",
+                  "now he's a fireman": "n__ h_'_ a f______",
+                  "That's amazing": "T___'_ a______",
+                  "my brother is a fireman": "m_ b______ i_ a f______",
+                  "know each other": "k___ e___ o____"
+                }
+              }
             },
             {
               "id": "p3-50",
@@ -980,7 +1286,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1055.83,
-              "end": 1096.44
+              "end": 1096.44,
+              "dictation": {
+                "text": "M: Look at the {{black clouds}}. I think it {{might rain soon}}.\nW: I hope not. I have to {{walk home}}.\nM: Don't worry. I will {{give you my umbrella}}.\nW: Thanks. I'll {{give it back}} to you {{in the morning}}.",
+                "hints": {
+                  "black clouds": "b____ c_____",
+                  "might rain soon": "m____ r___ s___",
+                  "walk home": "w___ h___",
+                  "give you my umbrella": "g___ y__ m_ u_______",
+                  "give it back": "g___ i_ b___",
+                  "in the morning": "i_ t__ m______"
+                }
+              }
             },
             {
               "id": "p3-53",
@@ -1028,7 +1345,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1113.6,
-              "end": 1154.48
+              "end": 1154.48,
+              "dictation": {
+                "text": "W: I {{don't have any money}}. I {{forgot to bring my wallet}}.\nM: Don't worry. I'll {{lend you some}}. Is {{$50 enough}}?\nW: Thanks, I'll {{pay you back}} {{tomorrow}}.",
+                "hints": {
+                  "don't have any money": "d__'_ h___ a__ m____",
+                  "forgot to bring my wallet": "f_____ t_ b____ m_ w_____",
+                  "lend you some": "l___ y__ s___",
+                  "$50 enough": "$5_ e_____",
+                  "pay you back": "p__ y__ b___",
+                  "tomorrow": "t_______"
+                }
+              }
             },
             {
               "id": "p3-56",
@@ -1077,7 +1405,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1162.14,
-              "end": 1204.55
+              "end": 1204.55,
+              "dictation": {
+                "text": "W: Where did you {{buy that sofa}}?\nM: I didn't. It was a {{present from my mother}}.\nW: It's a {{lovely color}}. I'm {{looking for something just like it}}.\nM: I'll {{ask her}} {{where she bought it}}.",
+                "hints": {
+                  "buy that sofa": "b__ t___ s___",
+                  "present from my mother": "p______ f___ m_ m_____",
+                  "lovely color": "l_____ c____",
+                  "looking for something just like it": "l______ f__ s________ j___ l___ i_",
+                  "ask her": "a__ h__",
+                  "where she bought it": "w____ s__ b_____ i_"
+                }
+              }
             },
             {
               "id": "p3-59",
@@ -1125,7 +1464,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1212.65,
-              "end": 1251.59
+              "end": 1251.59,
+              "dictation": {
+                "text": "W: Could you {{pass me my cell phone}}, please?\nM: Sure. {{Here you go}}.\nW: {{Thanks}}. I {{need to call my friend}}. I am {{meeting her after work}}, but I'm {{going to be late}}.",
+                "hints": {
+                  "pass me my cell phone": "p___ m_ m_ c___ p____",
+                  "Here you go": "H___ y__ g_",
+                  "need to call my friend": "n___ t_ c___ m_ f_____",
+                  "meeting her after work": "m______ h__ a____ w___",
+                  "going to be late": "g____ t_ b_ l___",
+                  "Thanks": "T_____"
+                }
+              }
             },
             {
               "id": "p3-62",
@@ -1174,7 +1524,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1259.88,
-              "end": 1307.34
+              "end": 1307.34,
+              "dictation": {
+                "text": "W: I am {{going on vacation next week}}. I need to {{buy some new clothes}}.\nM: Well, there is a {{sale at the department store downtown}}. I think {{today is the last day}}.\nW: Really? I think I will {{go and have a look}}.\nM: Yes, maybe you'll {{find some good bargains}}.",
+                "hints": {
+                  "going on vacation next week": "g____ o_ v_______ n___ w___",
+                  "buy some new clothes": "b__ s___ n__ c______",
+                  "sale at the department store downtown": "s___ a_ t__ d_________ s____ d_______",
+                  "today is the last day": "t____ i_ t__ l___ d__",
+                  "go and have a look": "g_ a__ h___ a l___",
+                  "find some good bargains": "f___ s___ g___ b_______"
+                }
+              }
             },
             {
               "id": "p3-65",
@@ -1223,7 +1584,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1315.07,
-              "end": 1359.79
+              "end": 1359.79,
+              "dictation": {
+                "text": "M: My cell phone! {{Where did you find it}}?\nW: It was {{on my desk}}. I found it {{under this file}}.\nM: I have been {{looking for it for seven days}}! Didn't you {{hear it ring}}?\nW: No. I guess the {{battery has run flat}}.",
+                "hints": {
+                  "Where did you find it": "W____ d__ y__ f___ i_",
+                  "on my desk": "o_ m_ d___",
+                  "under this file": "u____ t___ f___",
+                  "looking for it for seven days": "l______ f__ i_ f__ s____ d___",
+                  "hear it ring": "h___ i_ r___",
+                  "battery has run flat": "b______ h__ r__ f___"
+                }
+              }
             },
             {
               "id": "p3-68",
@@ -1272,7 +1644,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1367.47,
-              "end": 1412.48
+              "end": 1412.48,
+              "dictation": {
+                "text": "M: Guess what? I {{quit my job yesterday}}.\nW: Really? {{Why did you do that}}?\nM: I {{didn't like my boss}}. She {{makes people work too hard}}. And she {{never pays overtime}}.\nW: Well, my company is always looking for people. Why don't you {{apply there}}?",
+                "hints": {
+                  "quit my job yesterday": "q___ m_ j__ y________",
+                  "Why did you do that": "W__ d__ y__ d_ t___",
+                  "didn't like my boss": "d___'_ l___ m_ b___",
+                  "makes people work too hard": "m____ p_____ w___ t__ h___",
+                  "never pays overtime": "n____ p___ o_______",
+                  "apply there": "a____ t____"
+                }
+              }
             }
           ]
         }
@@ -1331,7 +1714,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1454.32,
-              "end": 1511.09
+              "end": 1511.09,
+              "dictation": {
+                "text": "Attention, shoppers. For the {{next 50 minutes}}, we will have a {{sale on sweaters}} in the {{children's department}}. Every sweater will be {{50% off}}. Yes, that's right. For just a quarter of an hour, you can buy any child's sweater at just {{half the original price}}. Now there is a {{bargain you can't afford to miss}}. Hurry now. The clock is ticking.",
+                "hints": {
+                  "next 50 minutes": "n___ 5_ m______",
+                  "sale on sweaters": "s___ o_ s_______",
+                  "children's department": "c_______'_ d_________",
+                  "50% off": "5_% o__",
+                  "half the original price": "h___ t__ o_______ p____",
+                  "bargain you can't afford to miss": "b______ y__ c__'_ a_____ t_ m___"
+                }
+              }
             },
             {
               "id": "p4-74",
@@ -1377,7 +1771,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1518.76,
-              "end": 1563.04
+              "end": 1563.04,
+              "dictation": {
+                "text": "The {{next stop}} is Main Street. The {{exit doors are on the left side}}. You can {{transfer to the white line}}, {{line number 4}}, to Seoul {{soccer stadium}}. Please be careful as you {{leave the train}}.",
+                "hints": {
+                  "next stop": "n___ s___",
+                  "exit doors are on the left side": "e___ d____ a__ o_ t__ l___ s___",
+                  "transfer to the white line": "t_______ t_ t__ w____ l___",
+                  "line number 4": "l___ n_____ 4",
+                  "soccer stadium": "s_____ s______",
+                  "leave the train": "l____ t__ t____"
+                }
+              }
             },
             {
               "id": "p4-77",
@@ -1423,7 +1828,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1570.79,
-              "end": 1621.12
+              "end": 1621.12,
+              "dictation": {
+                "text": "A {{small dog was lost}} in the city center {{two days ago}}. It is {{brown with white paws}} and answers to the name Sam. It was {{wearing a brown collar}}. A {{reward of fifty dollars}} will be given for {{helping in finding him}}. Please contact Brian at 655-7951.",
+                "hints": {
+                  "small dog was lost": "s____ d__ w__ l___",
+                  "two days ago": "t__ d___ a__",
+                  "brown with white paws": "b____ w___ w____ p___",
+                  "wearing a brown collar": "w______ a b____ c_____",
+                  "reward of fifty dollars": "r_____ o_ f____ d______",
+                  "helping in finding him": "h______ i_ f______ h__"
+                }
+              }
             },
             {
               "id": "p4-80",
@@ -1469,7 +1885,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1628.86,
-              "end": 1689.96
+              "end": 1689.96,
+              "dictation": {
+                "text": "I usually {{ride my bicycle to work}}. It's much {{faster than taking the bus}} because I can take a {{shortcut through the park}}. It takes about {{twenty minutes in total}}. The subway is even slower because it is a {{fifteen-minute walk}} from my house to the subway station. Then the subway ride is another twenty minutes. In the winter, though, I have to {{take the bus because of the weather}}.",
+                "hints": {
+                  "ride my bicycle to work": "r___ m_ b______ t_ w___",
+                  "faster than taking the bus": "f_____ t___ t_____ t__ b__",
+                  "shortcut through the park": "s_______ t______ t__ p___",
+                  "twenty minutes in total": "t_____ m______ i_ t____",
+                  "fifteen-minute walk": "f______-______ w___",
+                  "take the bus because of the weather": "t___ t__ b__ b______ o_ t__ w______"
+                }
+              }
             },
             {
               "id": "p4-83",
@@ -1515,7 +1942,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1699.29,
-              "end": 1748.92
+              "end": 1748.92,
+              "dictation": {
+                "text": "Monday will be {{warm in most areas}}, with {{some rain in the north}} of the country. Temperatures will {{reach up to 25 degrees}} in the south and {{around 20 degrees}} in the north. Tuesday will also have {{similar conditions}}, with {{slightly higher temperatures}} of about 23 degrees in the north.",
+                "hints": {
+                  "warm in most areas": "w___ i_ m___ a____",
+                  "some rain in the north": "s___ r___ i_ t__ n____",
+                  "reach up to 25 degrees": "r____ u_ t_ 2_ d______",
+                  "around 20 degrees": "a_____ 2_ d______",
+                  "similar conditions": "s______ c_________",
+                  "slightly higher temperatures": "s_______ h_____ t___________"
+                }
+              }
             },
             {
               "id": "p4-86",
@@ -1561,7 +1999,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1756.63,
-              "end": 1805.9
+              "end": 1805.9,
+              "dictation": {
+                "text": "Are you {{trying to improve your English}}? If so, come to Dave's English camp. We try to {{make learning English an enjoyable experience}} for you. We have {{classes from eight to twelve}} {{every morning}}. After, you can {{practice speaking}} with other English {{students from around the world}}.",
+                "hints": {
+                  "trying to improve your English": "t_____ t_ i______ y___ E______",
+                  "make learning English an enjoyable experience": "m___ l_______ E______ a_ e________ e_________",
+                  "classes from eight to twelve": "c______ f___ e____ t_ t_____",
+                  "every morning": "e____ m______",
+                  "practice speaking": "p_______ s_______",
+                  "students from around the world": "s_______ f___ a_____ t__ w____"
+                }
+              }
             },
             {
               "id": "p4-89",
@@ -1607,7 +2056,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1813.59,
-              "end": 1858.73
+              "end": 1858.73,
+              "dictation": {
+                "text": "My cousin is a {{very good photographer}}. He has {{spent over three thousand dollars}} on his camera. He {{takes pictures}} of many {{different things}} like nature or movie stars. He then {{sells the pictures to newspapers}}. He seems to {{enjoy his job}}.",
+                "hints": {
+                  "very good photographer": "v___ g___ p___________",
+                  "spent over three thousand dollars": "s____ o___ t____ t_______ d______",
+                  "takes pictures": "t____ p_______",
+                  "different things": "d________ t_____",
+                  "sells the pictures to newspapers": "s____ t__ p_______ t_ n_________",
+                  "enjoy his job": "e____ h__ j__"
+                }
+              }
             },
             {
               "id": "p4-92",
@@ -1653,7 +2113,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1866.37,
-              "end": 1915.13
+              "end": 1915.13,
+              "dictation": {
+                "text": "Last week, {{two hundred thousand people}} ran in the Chicago City Marathon. {{Over ten million dollars}} was {{collected for charity}}. Most of the {{money will be given}} to the {{city hospital}}. The winner of the marathon was Karl Muller from Germany, who {{finished in two and a half hours}}.",
+                "hints": {
+                  "two hundred thousand people": "t__ h______ t_______ p_____",
+                  "Over ten million dollars": "O___ t__ m______ d______",
+                  "collected for charity": "c________ f__ c______",
+                  "money will be given": "m____ w___ b_ g____",
+                  "city hospital": "c___ h_______",
+                  "finished in two and a half hours": "f_______ i_ t__ a__ a h___ h____"
+                }
+              }
             },
             {
               "id": "p4-95",
@@ -1699,7 +2170,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1932.29,
-              "end": 1986.54
+              "end": 1986.54,
+              "dictation": {
+                "text": "Attention all students. Due to a {{burst in the gas pipes}}, as well as the {{extremely cold weather}}, today's {{classes will be canceled}}. The school {{buses will be arriving in twenty minutes}} to {{take everyone home}}. Tomorrow's classes will most likely be canceled, but the local {{radio station will make an announcement}} in the morning.",
+                "hints": {
+                  "burst in the gas pipes": "b____ i_ t__ g__ p____",
+                  "extremely cold weather": "e________ c___ w______",
+                  "classes will be canceled": "c______ w___ b_ c_______",
+                  "buses will be arriving in twenty minutes": "b____ w___ b_ a_______ i_ t_____ m______",
+                  "take everyone home": "t___ e_______ h___",
+                  "radio station will make an announcement": "r____ s______ w___ m___ a_ a___________"
+                }
+              }
             },
             {
               "id": "p4-98",
@@ -1745,7 +2227,18 @@ window.PRACTICE_DATA = {
                 }
               ],
               "start": 1994.24,
-              "end": 2046.86
+              "end": 2046.86,
+              "dictation": {
+                "text": "Ladies and Gentlemen, we are {{experiencing some bad weather}}, so all passengers must {{return to their seats}} and {{fasten their seatbelts}}. I would like to remind you that this is a {{non-smoking flight}}, so smoking will not be permitted. We should pass through the bad weather {{within thirty minutes}}, at which time {{lunch will be served}}.",
+                "hints": {
+                  "experiencing some bad weather": "e___________ s___ b__ w______",
+                  "return to their seats": "r_____ t_ t____ s____",
+                  "fasten their seatbelts": "f_____ t____ s________",
+                  "non-smoking flight": "n__-_______ f_____",
+                  "within thirty minutes": "w_____ t_____ m______",
+                  "lunch will be served": "l____ w___ b_ s_____"
+                }
+              }
             }
           ]
         }
