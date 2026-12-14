@@ -2315,7 +2315,7 @@ window.PRACTICE_DATA = {
             },
             {
               "number": 105,
-              "prompt": "Monthly rents for the apartments _____ due by the 20th of each month.",
+              "prompt": "Monthly rents for the apartment _____ due by the 20th of each month.",
               "choices": [
                 "is",
                 "was",
