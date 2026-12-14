@@ -204,10 +204,10 @@ window.PRACTICE_DATA = {
               ],
               "answer": 1,
               "script": [
-                "[The supplied answer-key document does not print the Question 7 transcript.]",
-                "(A) A",
-                "(B) B",
-                "(C) C"
+                "7. Where can I buy tickets for the orchestra's fund-raiser?",
+                "(A) Over the next week.",
+                "(B) On the fifth floor.",
+                "(C) I suppose, if you want to."
               ]
             },
             {
