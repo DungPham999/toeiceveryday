@@ -33,7 +33,16 @@ window.PRACTICE_DATA = {
                 "(C) The lady is typing on the laptop.",
                 "(D) The man is presenting in the office."
               ],
-              "explanation": "Người phụ nữ đang đưa giấy cho người đàn ông (hand some paper to someone)."
+              "explanation": "Người phụ nữ đang đưa giấy cho người đàn ông (hand some paper to someone).",
+              "dictation": {
+                "text": "Question 1\n(A) One of the women is handing some {{paper}} to the man.\n(B) They are all using {{laptops}}.\n(C) The lady is typing on the {{laptop}}.\n(D) The man is presenting in the {{office}}.",
+                "hints": {
+                  "paper": "p____",
+                  "laptops": "l______",
+                  "laptop": "l_____",
+                  "office": "o_____"
+                }
+              }
             },
             {
               "number": 2,
@@ -56,7 +65,16 @@ window.PRACTICE_DATA = {
                 "(C) The woman is ordering some food.",
                 "(D) The waiter is talking to the man."
               ],
-              "explanation": "Người phụ nữ đang nói chuyện với nhân viên phục vụ để gọi món (order some food)."
+              "explanation": "Người phụ nữ đang nói chuyện với nhân viên phục vụ để gọi món (order some food).",
+              "dictation": {
+                "text": "Question 2\n(A) The waiter is writing in his {{notepad}}.\n(B) The man is drinking a cup of {{coffee}}.\n(C) The woman is ordering some {{food}}.\n(D) The waiter is talking to the {{man}}.",
+                "hints": {
+                  "notepad": "n______",
+                  "coffee": "c_____",
+                  "food": "f___",
+                  "man": "m__"
+                }
+              }
             },
             {
               "number": 3,
@@ -79,7 +97,16 @@ window.PRACTICE_DATA = {
                 "(C) There are many people in the lecture hall.",
                 "(D) The lecture hall is unoccupied."
               ],
-              "explanation": "Hội trường không có người; unoccupied nghĩa là không có người sử dụng."
+              "explanation": "Hội trường không có người; unoccupied nghĩa là không có người sử dụng.",
+              "dictation": {
+                "text": "Question 3\n(A) There are {{cleaners}} in the lecture hall.\n(B) The lecture hall is {{occupied}}.\n(C) There are many {{people}} in the lecture hall.\n(D) The lecture hall is {{unoccupied}}.",
+                "hints": {
+                  "cleaners": "c_______",
+                  "occupied": "o_______",
+                  "people": "p_____",
+                  "unoccupied": "u_________"
+                }
+              }
             },
             {
               "number": 4,
@@ -102,7 +129,16 @@ window.PRACTICE_DATA = {
                 "(C) They are boarding the train.",
                 "(D) They are lined up against the wall."
               ],
-              "explanation": "Người đàn ông đang cầm một chiếc ô (hold an umbrella)."
+              "explanation": "Người đàn ông đang cầm một chiếc ô (hold an umbrella).",
+              "dictation": {
+                "text": "Question 4\n(A) The man is holding the {{umbrella}} with his hand.\n(B) The woman is strolling along the {{path}}.\n(C) They are boarding the {{train}}.\n(D) They are lined up against the {{wall}}.",
+                "hints": {
+                  "umbrella": "u_______",
+                  "path": "p___",
+                  "train": "t____",
+                  "wall": "w___"
+                }
+              }
             },
             {
               "number": 5,
@@ -125,7 +161,16 @@ window.PRACTICE_DATA = {
                 "(C) The woman is pouring oil into the pan.",
                 "(D) The woman is wearing a chef's hat."
               ],
-              "explanation": "Người phụ nữ đang rót dầu vào chảo (pour oil into the pan)."
+              "explanation": "Người phụ nữ đang rót dầu vào chảo (pour oil into the pan).",
+              "dictation": {
+                "text": "Question 5\n(A) The woman is boiling {{water}} in the pot.\n(B) The woman is putting {{pepper}} into the pot.\n(C) The woman is pouring {{oil}} into the pan.\n(D) The woman is wearing a chef's {{hat}}.",
+                "hints": {
+                  "water": "w____",
+                  "pepper": "p_____",
+                  "oil": "o__",
+                  "hat": "h__"
+                }
+              }
             },
             {
               "number": 6,
@@ -148,7 +193,16 @@ window.PRACTICE_DATA = {
                 "(C) They are sitting next to each other.",
                 "(D) They are sharing business cards with each other."
               ],
-              "explanation": "Hai người đang bắt tay nhau (shake hands with each other)."
+              "explanation": "Hai người đang bắt tay nhau (shake hands with each other).",
+              "dictation": {
+                "text": "Question 6\n(A) They are signing a {{contract}}.\n(B) They are shaking {{hands}} with each other.\n(C) They are {{sitting}} next to each other.\n(D) They are sharing {{business cards}} with each other.",
+                "hints": {
+                  "contract": "c_______",
+                  "hands": "h____",
+                  "sitting": "s______",
+                  "business cards": "b_______ c____"
+                }
+              }
             }
           ]
         }
@@ -178,7 +232,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 7. When are you taking a vacation this year?\n(A) In August, I think\n(B) To London\n(C) No, it was last year"
               ],
-              "explanation": "When hỏi thời điểm nghỉ phép; A trả lời vào tháng Tám."
+              "explanation": "When hỏi thời điểm nghỉ phép; A trả lời vào tháng Tám.",
+              "dictation": {
+                "text": "Question 7. {{When}} are you {{taking a vacation}} this year?\n(A) {{In August}}, I think\n(B) To London\n(C) No, it was last year",
+                "hints": {
+                  "When": "W___",
+                  "taking a vacation": "t_____ a v_______",
+                  "In August": "I_ A_____"
+                }
+              }
             },
             {
               "number": 8,
@@ -195,7 +257,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 8. Can you help me with this project?\n(A) I don’t need any help, thanks.\n(B) Not right now. I’m very busy.\n(C) This desk is big."
               ],
-              "explanation": "B từ chối giúp ngay lúc này vì đang rất bận."
+              "explanation": "B từ chối giúp ngay lúc này vì đang rất bận.",
+              "dictation": {
+                "text": "Question 8. Can you {{help me with this project}}?\n(A) I don’t need any help, thanks.\n(B) Not right now. I’m {{very busy}}.\n(C) This desk is big.",
+                "hints": {
+                  "help me with this project": "h___ m_ w___ t___ p______",
+                  "very busy": "v___ b___"
+                }
+              }
             },
             {
               "number": 9,
@@ -212,7 +281,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 9. Have you booked your flight to New York?\n(A) I do yoga every day.\n(B) No, I haven’t.\n(C) It takes about 2 hours."
               ],
-              "explanation": "Have you booked...? hỏi đã đặt vé chưa; B trả lời phủ định phù hợp."
+              "explanation": "Have you booked...? hỏi đã đặt vé chưa; B trả lời phủ định phù hợp.",
+              "dictation": {
+                "text": "Question 9. Have you {{booked your flight}} to New York?\n(A) I do yoga every day.\n(B) No, I {{haven’t}}.\n(C) It takes about 2 hours.",
+                "hints": {
+                  "booked your flight": "b_____ y___ f_____",
+                  "haven’t": "h____’_"
+                }
+              }
             },
             {
               "number": 10,
@@ -229,7 +305,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 10. Where do you want to store these boxes of paper?\n(A) Yes, it is.\n(B) By taxi.\n(C) In the reception area for now."
               ],
-              "explanation": "Where hỏi nơi cất các hộp giấy; C chỉ khu vực lễ tân."
+              "explanation": "Where hỏi nơi cất các hộp giấy; C chỉ khu vực lễ tân.",
+              "dictation": {
+                "text": "Question 10. {{Where}} do you want to {{store these boxes of paper}}?\n(A) Yes, it is.\n(B) By taxi.\n(C) {{In the reception area}} for now.",
+                "hints": {
+                  "Where": "W____",
+                  "store these boxes of paper": "s____ t____ b____ o_ p____",
+                  "In the reception area": "I_ t__ r________ a___"
+                }
+              }
             },
             {
               "number": 11,
@@ -246,7 +330,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 11. When should I print some documents?\n(A) He will leave the office.\n(B) This afternoon.\n(C) No problem, just pick it up."
               ],
-              "explanation": "When hỏi thời điểm in tài liệu; B trả lời chiều nay."
+              "explanation": "When hỏi thời điểm in tài liệu; B trả lời chiều nay.",
+              "dictation": {
+                "text": "Question 11. {{When}} should I {{print some documents}}?\n(A) He will leave the office.\n(B) {{This afternoon}}.\n(C) No problem, just pick it up.",
+                "hints": {
+                  "When": "W___",
+                  "print some documents": "p____ s___ d________",
+                  "This afternoon": "T___ a________"
+                }
+              }
             },
             {
               "number": 12,
@@ -263,7 +355,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 12. Why can’t our manager attend the meeting?\n(A) Because he’s on vacation this week.\n(B) Conference room tour.\n(C) Thank you for the present."
               ],
-              "explanation": "Why hỏi lý do quản lý không dự họp; A cho biết ông ấy đang nghỉ phép."
+              "explanation": "Why hỏi lý do quản lý không dự họp; A cho biết ông ấy đang nghỉ phép.",
+              "dictation": {
+                "text": "Question 12. {{Why}} can’t our {{manager attend the meeting}}?\n(A) Because he’s {{on vacation this week}}.\n(B) Conference room tour.\n(C) Thank you for the present.",
+                "hints": {
+                  "Why": "W__",
+                  "manager attend the meeting": "m______ a_____ t__ m______",
+                  "on vacation this week": "o_ v_______ t___ w___"
+                }
+              }
             },
             {
               "number": 13,
@@ -280,7 +380,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 13. Are you training the new employees?\n(A) A one-way ticket.\n(B) Not this time.\n(C) All right, thanks."
               ],
-              "explanation": "B cho biết lần này người được hỏi không phụ trách đào tạo nhân viên mới."
+              "explanation": "B cho biết lần này người được hỏi không phụ trách đào tạo nhân viên mới.",
+              "dictation": {
+                "text": "Question 13. Are you {{training the new employees}}?\n(A) A one-way ticket.\n(B) {{Not this time}}.\n(C) All right, thanks.",
+                "hints": {
+                  "training the new employees": "t_______ t__ n__ e________",
+                  "Not this time": "N__ t___ t___"
+                }
+              }
             },
             {
               "number": 14,
@@ -297,7 +404,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 14. Have you ever been to Australia?\n(A) Yes, I visited some tourist attractions.\n(B) I’m filling out the form.\n(C) I’m a flight attendant."
               ],
-              "explanation": "Have you ever...? hỏi trải nghiệm; A xác nhận đã đến và tham quan một số địa điểm."
+              "explanation": "Have you ever...? hỏi trải nghiệm; A xác nhận đã đến và tham quan một số địa điểm.",
+              "dictation": {
+                "text": "Question 14. Have you ever {{been to Australia}}?\n(A) Yes, I {{visited some tourist attractions}}.\n(B) I’m filling out the form.\n(C) I’m a flight attendant.",
+                "hints": {
+                  "been to Australia": "b___ t_ A________",
+                  "visited some tourist attractions": "v______ s___ t______ a__________"
+                }
+              }
             },
             {
               "number": 15,
@@ -314,7 +428,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 15. Where’s the employee break room?\n(A) On the fifth floor.\n(B) Let’s call the repair shop.\n(C) Yes, it’s fairly big."
               ],
-              "explanation": "Where hỏi vị trí phòng nghỉ nhân viên; A trả lời ở tầng năm."
+              "explanation": "Where hỏi vị trí phòng nghỉ nhân viên; A trả lời ở tầng năm.",
+              "dictation": {
+                "text": "Question 15. {{Where’s}} the {{employee break room}}?\n(A) {{On the fifth floor}}.\n(B) Let’s call the repair shop.\n(C) Yes, it’s fairly big.",
+                "hints": {
+                  "Where’s": "W____’_",
+                  "employee break room": "e_______ b____ r___",
+                  "On the fifth floor": "O_ t__ f____ f____"
+                }
+              }
             },
             {
               "number": 16,
@@ -331,7 +453,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 16. How was your trip?\n(A) Yes, I have.\n(B) It was exciting.\n(C) I’m booking a flight."
               ],
-              "explanation": "How was...? hỏi cảm nhận về chuyến đi; B nói chuyến đi rất thú vị."
+              "explanation": "How was...? hỏi cảm nhận về chuyến đi; B nói chuyến đi rất thú vị.",
+              "dictation": {
+                "text": "Question 16. {{How}} {{was your trip}}?\n(A) Yes, I have.\n(B) It {{was exciting}}.\n(C) I’m booking a flight.",
+                "hints": {
+                  "How": "H__",
+                  "was your trip": "w__ y___ t___",
+                  "was exciting": "w__ e_______"
+                }
+              }
             },
             {
               "number": 17,
@@ -348,7 +478,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 17. You have a copy of the report, don’t you?\n(A) Yes, it’s on my desk.\n(B) I’m sorry to hear that.\n(C) He’s a reporter."
               ],
-              "explanation": "A xác nhận có bản sao báo cáo và cho biết nó ở trên bàn."
+              "explanation": "A xác nhận có bản sao báo cáo và cho biết nó ở trên bàn.",
+              "dictation": {
+                "text": "Question 17. You {{have a copy of the report}}, don’t you?\n(A) Yes, it’s {{on my desk}}.\n(B) I’m sorry to hear that.\n(C) He’s a reporter.",
+                "hints": {
+                  "have a copy of the report": "h___ a c___ o_ t__ r_____",
+                  "on my desk": "o_ m_ d___"
+                }
+              }
             },
             {
               "number": 18,
@@ -365,7 +502,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 18. How far are we from the airport?\n(A) I have three bus passes.\n(B) About a mile, I think.\n(C) Wasn’t it yesterday?"
               ],
-              "explanation": "How far hỏi khoảng cách; B trả lời khoảng một dặm."
+              "explanation": "How far hỏi khoảng cách; B trả lời khoảng một dặm.",
+              "dictation": {
+                "text": "Question 18. {{How far}} are we {{from the airport}}?\n(A) I have three bus passes.\n(B) {{About a mile}}, I think.\n(C) Wasn’t it yesterday?",
+                "hints": {
+                  "How far": "H__ f__",
+                  "from the airport": "f___ t__ a______",
+                  "About a mile": "A____ a m___"
+                }
+              }
             },
             {
               "number": 19,
@@ -382,7 +527,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 19. Did you get a chance to read the document I sent you?\n(A) No, but I’ll read it soon.\n(B) An additional fee.\n(C) I prefer the library."
               ],
-              "explanation": "A trả lời chưa đọc tài liệu nhưng sẽ đọc sớm."
+              "explanation": "A trả lời chưa đọc tài liệu nhưng sẽ đọc sớm.",
+              "dictation": {
+                "text": "Question 19. Did you {{get a chance to read the document}} I sent you?\n(A) No, but I’ll {{read it soon}}.\n(B) An additional fee.\n(C) I prefer the library.",
+                "hints": {
+                  "get a chance to read the document": "g__ a c_____ t_ r___ t__ d_______",
+                  "read it soon": "r___ i_ s___"
+                }
+              }
             },
             {
               "number": 20,
@@ -399,7 +551,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 20. When will Mary return from the conference?\n(A) At the convention center.\n(B) I’ll give it back tomorrow.\n(C) Next week."
               ],
-              "explanation": "When hỏi thời điểm Mary trở về; C trả lời tuần sau."
+              "explanation": "When hỏi thời điểm Mary trở về; C trả lời tuần sau.",
+              "dictation": {
+                "text": "Question 20. {{When}} will {{Mary return from the conference}}?\n(A) At the convention center.\n(B) I’ll give it back tomorrow.\n(C) {{Next week}}.",
+                "hints": {
+                  "When": "W___",
+                  "Mary return from the conference": "M___ r_____ f___ t__ c_________",
+                  "Next week": "N___ w___"
+                }
+              }
             },
             {
               "number": 21,
@@ -416,7 +576,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 21. Did you meet Mr. David this evening?\n(A) I like reading a book.\n(B) I’ll submit my report.\n(C) No, he is on a business trip."
               ],
-              "explanation": "C trả lời không gặp ông David vì ông ấy đang đi công tác."
+              "explanation": "C trả lời không gặp ông David vì ông ấy đang đi công tác.",
+              "dictation": {
+                "text": "Question 21. Did you {{meet Mr. David}} this evening?\n(A) I like reading a book.\n(B) I’ll submit my report.\n(C) No, he is {{on a business trip}}.",
+                "hints": {
+                  "meet Mr. David": "m___ M_. D____",
+                  "on a business trip": "o_ a b_______ t___"
+                }
+              }
             },
             {
               "number": 22,
@@ -433,7 +600,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 22. Haven’t you had your computer fixed yet?\n(A) She often uses a computer.\n(B) An amazing book.\n(C) I need a replacement."
               ],
-              "explanation": "C gián tiếp cho biết máy tính chưa được sửa và cần thiết bị thay thế."
+              "explanation": "C gián tiếp cho biết máy tính chưa được sửa và cần thiết bị thay thế.",
+              "dictation": {
+                "text": "Question 22. Haven’t you {{had your computer fixed}} yet?\n(A) She often uses a computer.\n(B) An amazing book.\n(C) I {{need a replacement}}.",
+                "hints": {
+                  "had your computer fixed": "h__ y___ c_______ f____",
+                  "need a replacement": "n___ a r__________"
+                }
+              }
             },
             {
               "number": 23,
@@ -450,7 +624,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 23. What time does the plane take off?\n(A) At about 5 PM\n(B) The ticket is expensive.\n(C) I’m going to leave the office."
               ],
-              "explanation": "What time hỏi giờ máy bay cất cánh; A trả lời khoảng 5 giờ chiều."
+              "explanation": "What time hỏi giờ máy bay cất cánh; A trả lời khoảng 5 giờ chiều.",
+              "dictation": {
+                "text": "Question 23. {{What time}} does the {{plane take off}}?\n(A) {{At about 5 PM}}\n(B) The ticket is expensive.\n(C) I’m going to leave the office.",
+                "hints": {
+                  "What time": "W___ t___",
+                  "plane take off": "p____ t___ o__",
+                  "At about 5 PM": "A_ a____ 5 P_"
+                }
+              }
             },
             {
               "number": 24,
@@ -467,7 +649,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 24. Do you like the new office space?\n(A) In the city.\n(B) I am sending a fax.\n(C) Yes, we do have bigger windows."
               ],
-              "explanation": "C xác nhận thích không gian văn phòng mới và nêu ưu điểm cửa sổ lớn hơn."
+              "explanation": "C xác nhận thích không gian văn phòng mới và nêu ưu điểm cửa sổ lớn hơn.",
+              "dictation": {
+                "text": "Question 24. Do you {{like the new office space}}?\n(A) In the city.\n(B) I am sending a fax.\n(C) Yes, we do {{have bigger windows}}.",
+                "hints": {
+                  "like the new office space": "l___ t__ n__ o_____ s____",
+                  "have bigger windows": "h___ b_____ w______"
+                }
+              }
             },
             {
               "number": 25,
@@ -484,7 +673,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 25. Can you help me send a fax?\n(A) I am outside of the office.\n(B) It’s a new company.\n(C) In a file cabinet."
               ],
-              "explanation": "A gián tiếp từ chối giúp gửi fax vì đang ở ngoài văn phòng."
+              "explanation": "A gián tiếp từ chối giúp gửi fax vì đang ở ngoài văn phòng.",
+              "dictation": {
+                "text": "Question 25. Can you {{help me send a fax}}?\n(A) I am {{outside of the office}}.\n(B) It’s a new company.\n(C) In a file cabinet.",
+                "hints": {
+                  "help me send a fax": "h___ m_ s___ a f__",
+                  "outside of the office": "o______ o_ t__ o_____"
+                }
+              }
             },
             {
               "number": 26,
@@ -501,7 +697,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 26. Who wants to make a presentation next meeting?\n(A) Min-Su would like to.\n(B) Our phone number has changed.\n(C) A conference room."
               ],
-              "explanation": "Who hỏi người muốn thuyết trình; A nêu tên Min-Su."
+              "explanation": "Who hỏi người muốn thuyết trình; A nêu tên Min-Su.",
+              "dictation": {
+                "text": "Question 26. {{Who}} wants to {{make a presentation}} next meeting?\n(A) Min-Su {{would like to}}.\n(B) Our phone number has changed.\n(C) A conference room.",
+                "hints": {
+                  "Who": "W__",
+                  "make a presentation": "m___ a p___________",
+                  "would like to": "w____ l___ t_"
+                }
+              }
             },
             {
               "number": 27,
@@ -518,7 +722,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 27. Why didn’t Tam go to the party yesterday?\n(A) Yes, my new laptop.\n(B) These are office supplies.\n(C) Because she went on a business trip."
               ],
-              "explanation": "Why hỏi lý do Tam không dự tiệc; C nêu lý do đi công tác."
+              "explanation": "Why hỏi lý do Tam không dự tiệc; C nêu lý do đi công tác.",
+              "dictation": {
+                "text": "Question 27. {{Why}} didn’t Tam {{go to the party}} yesterday?\n(A) Yes, my new laptop.\n(B) These are office supplies.\n(C) Because she {{went on a business trip}}.",
+                "hints": {
+                  "Why": "W__",
+                  "go to the party": "g_ t_ t__ p____",
+                  "went on a business trip": "w___ o_ a b_______ t___"
+                }
+              }
             },
             {
               "number": 28,
@@ -535,7 +747,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 28. Who is responsible for buying office supplies?\n(A) No, I haven’t\n(B) Lisa will do it.\n(C) This is a new whiteboard."
               ],
-              "explanation": "Who hỏi người chịu trách nhiệm mua văn phòng phẩm; B. Lisa sẽ làm."
+              "explanation": "Who hỏi người chịu trách nhiệm mua văn phòng phẩm; B. Lisa sẽ làm.",
+              "dictation": {
+                "text": "Question 28. {{Who}} is {{responsible for buying office supplies}}?\n(A) No, I haven’t\n(B) Lisa {{will do it}}.\n(C) This is a new whiteboard.",
+                "hints": {
+                  "Who": "W__",
+                  "responsible for buying office supplies": "r__________ f__ b_____ o_____ s_______",
+                  "will do it": "w___ d_ i_"
+                }
+              }
             },
             {
               "number": 29,
@@ -552,7 +772,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 29. Where do you plan to spend your summer vacation?\n(A) In New York.\n(B) July and December.\n(C) Go swimming."
               ],
-              "explanation": "Where hỏi địa điểm nghỉ hè; A trả lời New York."
+              "explanation": "Where hỏi địa điểm nghỉ hè; A trả lời New York.",
+              "dictation": {
+                "text": "Question 29. {{Where}} do you {{plan to spend your summer vacation}}?\n(A) {{In New York}}.\n(B) July and December.\n(C) Go swimming.",
+                "hints": {
+                  "Where": "W____",
+                  "plan to spend your summer vacation": "p___ t_ s____ y___ s_____ v_______",
+                  "In New York": "I_ N__ Y___"
+                }
+              }
             },
             {
               "number": 30,
@@ -569,7 +797,14 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 30. Is the office on the right or the left?\n(A) I don’t know, either.\n(B) They have already left.\n(C) You won’t miss it."
               ],
-              "explanation": "A cho biết người trả lời cũng không biết văn phòng ở bên nào."
+              "explanation": "A cho biết người trả lời cũng không biết văn phòng ở bên nào.",
+              "dictation": {
+                "text": "Question 30. Is the {{office on the right or the left}}?\n(A) I {{don’t know, either}}.\n(B) They have already left.\n(C) You won’t miss it.",
+                "hints": {
+                  "office on the right or the left": "o_____ o_ t__ r____ o_ t__ l___",
+                  "don’t know, either": "d__’_ k___, e_____"
+                }
+              }
             },
             {
               "number": 31,
@@ -586,7 +821,15 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 31. Who will be the new manager?\n(A) That’s a good idea.\n(B) Thomas is best, I think.\n(C) Management is the key."
               ],
-              "explanation": "Who hỏi người sẽ làm quản lý mới; B đề xuất Thomas."
+              "explanation": "Who hỏi người sẽ làm quản lý mới; B đề xuất Thomas.",
+              "dictation": {
+                "text": "Question 31. {{Who}} will {{be the new manager}}?\n(A) That’s a good idea.\n(B) {{Thomas is best}}, I think.\n(C) Management is the key.",
+                "hints": {
+                  "Who": "W__",
+                  "be the new manager": "b_ t__ n__ m______",
+                  "Thomas is best": "T_____ i_ b___"
+                }
+              }
             }
           ]
         }
