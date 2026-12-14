@@ -102,7 +102,7 @@ window.PRACTICE_DATA = {
                 "(C) They are boarding the train.",
                 "(D) They are lined up against the wall."
               ],
-              "explanation": "Người đàn ông đang cầm một chiếc ô (hold an umbrella). Giữ đáp án A theo KEY."
+              "explanation": "Người đàn ông đang cầm một chiếc ô (hold an umbrella)."
             },
             {
               "number": 5,
@@ -516,9 +516,9 @@ window.PRACTICE_DATA = {
               ],
               "answer": 2,
               "script": [
-                "Question 27. Why didn’t Tom go to the party yesterday?\n(A) Yes, my new laptop.\n(B) These are office supplies.\n(C) Because she went on a business trip."
+                "Question 27. Why didn’t Tam go to the party yesterday?\n(A) Yes, my new laptop.\n(B) These are office supplies.\n(C) Because she went on a business trip."
               ],
-              "explanation": "Why hỏi lý do Tom không dự tiệc; C nêu lý do đi công tác. Lưu ý: nguồn dùng she thay vì he; giữ nguyên tapescript và KEY."
+              "explanation": "Why hỏi lý do Tam không dự tiệc; C nêu lý do đi công tác."
             },
             {
               "number": 28,
@@ -535,7 +535,7 @@ window.PRACTICE_DATA = {
               "script": [
                 "Question 28. Who is responsible for buying office supplies?\n(A) No, I haven’t\n(B) Lisa will do it.\n(C) This is a new whiteboard."
               ],
-              "explanation": "Who hỏi người chịu trách nhiệm mua văn phòng phẩm; B nêu Lisa."
+              "explanation": "Who hỏi người chịu trách nhiệm mua văn phòng phẩm; B. Lisa sẽ làm."
             },
             {
               "number": 29,
