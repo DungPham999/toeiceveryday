@@ -29,7 +29,16 @@ window.PRACTICE_DATA = {
                 "(C) A woman is purchasing a snack.",
                 "(D) A woman is picking up a ticket from the ground."
               ],
-              "image": "assets/images/q01.png"
+              "image": "assets/images/q01.png",
+              "dictation": {
+                "text": "(A) A man is carrying a {{backpack}}.\n(B) A man is tying his {{shoelace}}.\n(C) A woman is purchasing a {{snack}}.\n(D) A woman is picking up a {{ticket}} from the ground.",
+                "hints": {
+                  "backpack": "b_______",
+                  "shoelace": "s_______",
+                  "snack": "s____",
+                  "ticket": "t_____"
+                }
+              }
             },
             {
               "number": 2,
@@ -48,7 +57,16 @@ window.PRACTICE_DATA = {
                 "(C) She's using a microwave oven.",
                 "(D) She's rinsing a cloth under a faucet."
               ],
-              "image": "assets/images/q02.png"
+              "image": "assets/images/q02.png",
+              "dictation": {
+                "text": "(A) She's wiping off a {{counter}}.\n(B) She's putting {{dishes}} in a sink.\n(C) She's using a {{microwave}} oven.\n(D) She's rinsing a cloth under a {{faucet}}.",
+                "hints": {
+                  "counter": "c______",
+                  "dishes": "d_____",
+                  "microwave": "m________",
+                  "faucet": "f_____"
+                }
+              }
             },
             {
               "number": 3,
@@ -67,7 +85,16 @@ window.PRACTICE_DATA = {
                 "(C) A man is maintaining a fence.",
                 "(D) A woman is taking off a snow jacket."
               ],
-              "image": "assets/images/q03.png"
+              "image": "assets/images/q03.png",
+              "dictation": {
+                "text": "(A) A man is walking behind some parked {{cars}}.\n(B) A woman is cleaning snow off a {{walkway}}.\n(C) A man is maintaining a {{fence}}.\n(D) A woman is taking off a snow {{jacket}}.",
+                "hints": {
+                  "cars": "c___",
+                  "walkway": "w______",
+                  "fence": "f____",
+                  "jacket": "j_____"
+                }
+              }
             },
             {
               "number": 4,
@@ -86,7 +113,16 @@ window.PRACTICE_DATA = {
                 "(C) Some pots are stacked on the floor.",
                 "(D) Some jars are arranged on shelves."
               ],
-              "image": "assets/images/q04.png"
+              "image": "assets/images/q04.png",
+              "dictation": {
+                "text": "(A) He's placing a {{pan}} in an oven.\n(B) He's hanging up an {{apron}}.\n(C) Some {{pots}} are stacked on the floor.\n(D) Some {{jars}} are arranged on shelves.",
+                "hints": {
+                  "pan": "p__",
+                  "apron": "a____",
+                  "pots": "p___",
+                  "jars": "j___"
+                }
+              }
             },
             {
               "number": 5,
@@ -105,7 +141,16 @@ window.PRACTICE_DATA = {
                 "(C) A bicycle is propped against a tree.",
                 "(D) A tree has fallen down."
               ],
-              "image": "assets/images/q05.png"
+              "image": "assets/images/q05.png",
+              "dictation": {
+                "text": "(A) A building is under {{construction}}.\n(B) A metal {{bench}} is unoccupied.\n(C) A {{bicycle}} is propped against a tree.\n(D) A {{tree}} has fallen down.",
+                "hints": {
+                  "construction": "c___________",
+                  "bench": "b____",
+                  "bicycle": "b______",
+                  "tree": "t___"
+                }
+              }
             },
             {
               "number": 6,
@@ -124,7 +169,16 @@ window.PRACTICE_DATA = {
                 "(C) A shopping cart has been left in a parking area.",
                 "(D) A customer is leaning into a freezer."
               ],
-              "image": "assets/images/q06.png"
+              "image": "assets/images/q06.png",
+              "dictation": {
+                "text": "(A) A {{customer}} is standing near a shopping cart.\n(B) Some {{bags}} have been left on the floor.\n(C) A shopping cart has been left in a {{parking area}}.\n(D) A customer is leaning into a {{freezer}}.",
+                "hints": {
+                  "customer": "c_______",
+                  "bags": "b___",
+                  "parking area": "p______ a___",
+                  "freezer": "f______"
+                }
+              }
             }
           ]
         }
@@ -154,7 +208,14 @@ window.PRACTICE_DATA = {
                 "(A) I'll put it upstairs for now.",
                 "(B) Yes, last week.",
                 "(C) A new supply order."
-              ]
+              ],
+              "dictation": {
+                "text": "Have you {{made an appointment with your dentist}} yet?\n(A) I'll put it upstairs for now.\n(B) Yes, {{last week}}.\n(C) A new supply order.",
+                "hints": {
+                  "made an appointment with your dentist": "m___ a_ a__________ w___ y___ d______",
+                  "last week": "l___ w___"
+                }
+              }
             },
             {
               "number": 8,
@@ -171,7 +232,14 @@ window.PRACTICE_DATA = {
                 "(A) A three-bedroom apartment.",
                 "(B) I like the yellow one.",
                 "(C) I've already been there."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you want to {{buy the blue sofa or the yellow one}}?\n(A) A three-bedroom apartment.\n(B) I {{like the yellow one}}.\n(C) I've already been there.",
+                "hints": {
+                  "buy the blue sofa or the yellow one": "b__ t__ b___ s___ o_ t__ y_____ o__",
+                  "like the yellow one": "l___ t__ y_____ o__"
+                }
+              }
             },
             {
               "number": 9,
@@ -188,7 +256,15 @@ window.PRACTICE_DATA = {
                 "(A) These are new clothes.",
                 "(B) By the end of the month.",
                 "(C) Yes, it's a large rest area."
-              ]
+              ],
+              "dictation": {
+                "text": "{{When}} is your {{restaurant going to open for business}}?\n(A) These are new clothes.\n(B) {{By the end of the month}}.\n(C) Yes, it's a large rest area.",
+                "hints": {
+                  "When": "W___",
+                  "restaurant going to open for business": "r_________ g____ t_ o___ f__ b_______",
+                  "By the end of the month": "B_ t__ e__ o_ t__ m____"
+                }
+              }
             },
             {
               "number": 10,
@@ -205,7 +281,15 @@ window.PRACTICE_DATA = {
                 "(A) No, it's a small font.",
                 "(B) Turn right at the corner.",
                 "(C) Because the battery is old."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} won't my {{computer turn on}}?\n(A) No, it's a small font.\n(B) Turn right at the corner.\n(C) Because the {{battery is old}}.",
+                "hints": {
+                  "Why": "W__",
+                  "computer turn on": "c_______ t___ o_",
+                  "battery is old": "b______ i_ o__"
+                }
+              }
             },
             {
               "number": 11,
@@ -222,7 +306,14 @@ window.PRACTICE_DATA = {
                 "(A) The construction company owns the street.",
                 "(B) He's in the cafeteria.",
                 "(C) Yes, it's very spacious now."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you {{like the renovations}} we did to the office?\n(A) The construction company owns the street.\n(B) He's in the cafeteria.\n(C) Yes, it's {{very spacious now}}.",
+                "hints": {
+                  "like the renovations": "l___ t__ r__________",
+                  "very spacious now": "v___ s_______ n__"
+                }
+              }
             },
             {
               "number": 12,
@@ -239,7 +330,15 @@ window.PRACTICE_DATA = {
                 "(A) The one on the first floor.",
                 "(B) It went well, thanks.",
                 "(C) That was a lot of money."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Which}} {{conference room is the accountant using}}?\n(A) The {{one on the first floor}}.\n(B) It went well, thanks.\n(C) That was a lot of money.",
+                "hints": {
+                  "Which": "W____",
+                  "conference room is the accountant using": "c_________ r___ i_ t__ a_________ u____",
+                  "one on the first floor": "o__ o_ t__ f____ f____"
+                }
+              }
             },
             {
               "number": 13,
@@ -256,7 +355,14 @@ window.PRACTICE_DATA = {
                 "(A) There's the cleaning crew's checklist.",
                 "(B) We should call the IT department.",
                 "(C) Several copies, please."
-              ]
+              ],
+              "dictation": {
+                "text": "The {{Internet isn't working}}.\n(A) There's the cleaning crew's checklist.\n(B) We should {{call the IT department}}.\n(C) Several copies, please.",
+                "hints": {
+                  "Internet isn't working": "I_______ i__'_ w______",
+                  "call the IT department": "c___ t__ I_ d_________"
+                }
+              }
             },
             {
               "number": 14,
@@ -273,7 +379,14 @@ window.PRACTICE_DATA = {
                 "(A) About twenty dollars each.",
                 "(B) No, it's the second train.",
                 "(C) I'm ready to start."
-              ]
+              ],
+              "dictation": {
+                "text": "Would you like to {{present first}}, or should I?\n(A) About twenty dollars each.\n(B) No, it's the second train.\n(C) I'm {{ready to start}}.",
+                "hints": {
+                  "present first": "p______ f____",
+                  "ready to start": "r____ t_ s____"
+                }
+              }
             },
             {
               "number": 15,
@@ -290,7 +403,14 @@ window.PRACTICE_DATA = {
                 "(A) The new director of marketing.",
                 "(B) Yes, and they're selling fast.",
                 "(C) One of my favorite bands."
-              ]
+              ],
+              "dictation": {
+                "text": "The {{concert tickets are on sale}} now, aren't they?\n(A) The new director of marketing.\n(B) Yes, and they're {{selling fast}}.\n(C) One of my favorite bands.",
+                "hints": {
+                  "concert tickets are on sale": "c______ t______ a__ o_ s___",
+                  "selling fast": "s______ f___"
+                }
+              }
             },
             {
               "number": 16,
@@ -307,7 +427,14 @@ window.PRACTICE_DATA = {
                 "(A) Yes, her work is excellent.",
                 "(B) Near the back of the room.",
                 "(C) It's nice to meet you."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you {{have any feedback about Yumiko's performance}}?\n(A) Yes, her {{work is excellent}}.\n(B) Near the back of the room.\n(C) It's nice to meet you.",
+                "hints": {
+                  "have any feedback about Yumiko's performance": "h___ a__ f_______ a____ Y_____'_ p__________",
+                  "work is excellent": "w___ i_ e________"
+                }
+              }
             },
             {
               "number": 17,
@@ -324,7 +451,15 @@ window.PRACTICE_DATA = {
                 "(A) Sure — I expect she'll be OK with that.",
                 "(B) I sent my assignment to the instructor.",
                 "(C) The new office furniture is comfortable."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Why}} don't we {{reassign Silvia to the evening shift}} in the stockroom?\n(A) Sure — I {{expect she'll be OK with that}}.\n(B) I sent my assignment to the instructor.\n(C) The new office furniture is comfortable.",
+                "hints": {
+                  "Why": "W__",
+                  "reassign Silvia to the evening shift": "r_______ S_____ t_ t__ e______ s____",
+                  "expect she'll be OK with that": "e_____ s__'__ b_ O_ w___ t___"
+                }
+              }
             },
             {
               "number": 18,
@@ -341,7 +476,15 @@ window.PRACTICE_DATA = {
                 "(A) Spring is my favorite season.",
                 "(B) Let's post some job listings on our Web site.",
                 "(C) Because he left early today."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} can we {{find extra seasonal help}}?\n(A) Spring is my favorite season.\n(B) Let's {{post some job listings}} on our Web site.\n(C) Because he left early today.",
+                "hints": {
+                  "How": "H__",
+                  "find extra seasonal help": "f___ e____ s_______ h___",
+                  "post some job listings": "p___ s___ j__ l_______"
+                }
+              }
             },
             {
               "number": 19,
@@ -358,7 +501,14 @@ window.PRACTICE_DATA = {
                 "(A) That's a great idea.",
                 "(B) No, he studied in London.",
                 "(C) Yes, there's one every day around nine o'clock."
-              ]
+              ],
+              "dictation": {
+                "text": "Do you {{know if there's a bus}} from here to New York City?\n(A) That's a great idea.\n(B) No, he studied in London.\n(C) Yes, there's {{one every day around nine o'clock}}.",
+                "hints": {
+                  "know if there's a bus": "k___ i_ t____'_ a b__",
+                  "one every day around nine o'clock": "o__ e____ d__ a_____ n___ o'_____"
+                }
+              }
             },
             {
               "number": 20,
@@ -375,7 +525,15 @@ window.PRACTICE_DATA = {
                 "(A) The hotel has a free shuttle.",
                 "(B) She just received her pilot's license.",
                 "(C) About twenty minutes late."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Who's}} {{driving you to the airport}}?\n(A) The {{hotel has a free shuttle}}.\n(B) She just received her pilot's license.\n(C) About twenty minutes late.",
+                "hints": {
+                  "Who's": "W__'_",
+                  "driving you to the airport": "d______ y__ t_ t__ a______",
+                  "hotel has a free shuttle": "h____ h__ a f___ s______"
+                }
+              }
             },
             {
               "number": 21,
@@ -392,7 +550,15 @@ window.PRACTICE_DATA = {
                 "(A) A new coffeemaker.",
                 "(B) Can I have more ice, please?",
                 "(C) There's a manual in the cabinet."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How often}} should I {{replace the water filter}}, please?\n(A) A new coffeemaker.\n(B) Can I have more ice, please?\n(C) There's a {{manual in the cabinet}}.",
+                "hints": {
+                  "How often": "H__ o____",
+                  "replace the water filter": "r______ t__ w____ f_____",
+                  "manual in the cabinet": "m_____ i_ t__ c______"
+                }
+              }
             },
             {
               "number": 22,
@@ -409,7 +575,14 @@ window.PRACTICE_DATA = {
                 "(A) There's an orange sign at the entrance.",
                 "(B) Check the bookshelf by the window.",
                 "(C) Members are replaced every year."
-              ]
+              ],
+              "dictation": {
+                "text": "Aren't you {{still on the event-planning committee}}?\n(A) There's an orange sign at the entrance.\n(B) Check the bookshelf by the window.\n(C) {{Members are replaced every year}}.",
+                "hints": {
+                  "still on the event-planning committee": "s____ o_ t__ e____-________ c________",
+                  "Members are replaced every year": "M______ a__ r_______ e____ y___"
+                }
+              }
             },
             {
               "number": 23,
@@ -426,7 +599,14 @@ window.PRACTICE_DATA = {
                 "(A) I have a client meeting in ten minutes.",
                 "(B) Actually, I joined a different gym.",
                 "(C) Some tables and chairs."
-              ]
+              ],
+              "dictation": {
+                "text": "Would you like to {{join us for tea}} now in the cafeteria?\n(A) I have a {{client meeting in ten minutes}}.\n(B) Actually, I joined a different gym.\n(C) Some tables and chairs.",
+                "hints": {
+                  "join us for tea": "j___ u_ f__ t__",
+                  "client meeting in ten minutes": "c_____ m______ i_ t__ m______"
+                }
+              }
             },
             {
               "number": 24,
@@ -443,7 +623,15 @@ window.PRACTICE_DATA = {
                 "(A) I've been working off-site for a few weeks.",
                 "(B) The tools are on my desk.",
                 "(C) Because the team won first place."
-              ]
+              ],
+              "dictation": {
+                "text": "{{How}} do you think the {{new robotics technician is doing}}?\n(A) I've been {{working off-site for a few weeks}}.\n(B) The tools are on my desk.\n(C) Because the team won first place.",
+                "hints": {
+                  "How": "H__",
+                  "new robotics technician is doing": "n__ r_______ t_________ i_ d____",
+                  "working off-site for a few weeks": "w______ o__-____ f__ a f__ w____"
+                }
+              }
             },
             {
               "number": 25,
@@ -460,7 +648,14 @@ window.PRACTICE_DATA = {
                 "(A) No, not as much as we expected.",
                 "(B) Traffic is heavy on Highway 90.",
                 "(C) A multilevel apartment complex."
-              ]
+              ],
+              "dictation": {
+                "text": "I hope the {{building inspector will arrive soon}}.\n(A) No, not as much as we expected.\n(B) {{Traffic is heavy on Highway 90}}.\n(C) A multilevel apartment complex.",
+                "hints": {
+                  "building inspector will arrive soon": "b_______ i________ w___ a_____ s___",
+                  "Traffic is heavy on Highway 90": "T______ i_ h____ o_ H______ 9_"
+                }
+              }
             },
             {
               "number": 26,
@@ -477,7 +672,14 @@ window.PRACTICE_DATA = {
                 "(A) Some of the staff don't eat sweets.",
                 "(B) The bank is on Twelfth Street.",
                 "(C) About five kilometers."
-              ]
+              ],
+              "dictation": {
+                "text": "We should {{order a cake for the company picnic}}.\n(A) Some of the {{staff don't eat sweets}}.\n(B) The bank is on Twelfth Street.\n(C) About five kilometers.",
+                "hints": {
+                  "order a cake for the company picnic": "o____ a c___ f__ t__ c______ p_____",
+                  "staff don't eat sweets": "s____ d__'_ e__ s_____"
+                }
+              }
             },
             {
               "number": 27,
@@ -494,7 +696,14 @@ window.PRACTICE_DATA = {
                 "(A) It's on the shelf in the office.",
                 "(B) Bradley will be driving the vehicle.",
                 "(C) The lights turn on automatically."
-              ]
+              ],
+              "dictation": {
+                "text": "Does the {{rental vehicle have automatic or manual transmission}}?\n(A) It's on the shelf in the office.\n(B) Bradley will be {{driving the vehicle}}.\n(C) The lights turn on automatically.",
+                "hints": {
+                  "rental vehicle have automatic or manual transmission": "r_____ v______ h___ a________ o_ m_____ t___________",
+                  "driving the vehicle": "d______ t__ v______"
+                }
+              }
             },
             {
               "number": 28,
@@ -511,7 +720,14 @@ window.PRACTICE_DATA = {
                 "(A) I prefer 100 percent cotton.",
                 "(B) When would you like to pick them up?",
                 "(C) Yes, it's a much shorter trip."
-              ]
+              ],
+              "dictation": {
+                "text": "I'd like to {{have some jackets altered}}.\n(A) I prefer 100 percent cotton.\n(B) When would you like to {{pick them up}}?\n(C) Yes, it's a much shorter trip.",
+                "hints": {
+                  "have some jackets altered": "h___ s___ j______ a______",
+                  "pick them up": "p___ t___ u_"
+                }
+              }
             },
             {
               "number": 29,
@@ -528,7 +744,15 @@ window.PRACTICE_DATA = {
                 "(A) The client isn't at home right now.",
                 "(B) Not long ago.",
                 "(C) Sorry I spilled the water."
-              ]
+              ],
+              "dictation": {
+                "text": "{{Where}} should we {{unload the kitchen tiles}}?\n(A) The {{client isn't at home right now}}.\n(B) Not long ago.\n(C) Sorry I spilled the water.",
+                "hints": {
+                  "Where": "W____",
+                  "unload the kitchen tiles": "u_____ t__ k______ t____",
+                  "client isn't at home right now": "c_____ i__'_ a_ h___ r____ n__"
+                }
+              }
             },
             {
               "number": 30,
@@ -545,7 +769,14 @@ window.PRACTICE_DATA = {
                 "(A) I'm using brass hardware in the kitchen.",
                 "(B) Were we supposed to update the program?",
                 "(C) Yes, he has a used computer."
-              ]
+              ],
+              "dictation": {
+                "text": "Are you {{using the older version of the software}} or the one that was just released?\n(A) I'm using brass hardware in the kitchen.\n(B) Were we supposed to {{update the program}}?\n(C) Yes, he has a used computer.",
+                "hints": {
+                  "using the older version of the software": "u____ t__ o____ v______ o_ t__ s_______",
+                  "update the program": "u_____ t__ p______"
+                }
+              }
             },
             {
               "number": 31,
@@ -562,7 +793,14 @@ window.PRACTICE_DATA = {
                 "(A) On the top shelf.",
                 "(B) Did you check the storage closet?",
                 "(C) Several technicians are working late tonight."
-              ]
+              ],
+              "dictation": {
+                "text": "Could you help me {{access my e-mail account}} before you leave?\n(A) On the top shelf.\n(B) Did you check the storage closet?\n(C) Several {{technicians are working late tonight}}.",
+                "hints": {
+                  "access my e-mail account": "a_____ m_ e-____ a______",
+                  "technicians are working late tonight": "t__________ a__ w______ l___ t______"
+                }
+              }
             }
           ]
         }
@@ -621,7 +859,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Cn: Hello. I've come to {{close my bank account}}. I received an e-mail informing me that the bank is going to start {{charging a monthly maintenance fee}}, and I'd rather {{keep my money in an account with no fee}}.\nW-Br: Yes, that's our new policy. Are you aware, though, that we'll {{waive the fee}} if you {{maintain a minimum balance of 500 dollars}}?\nM-Cn: OK. That shouldn't be a problem. Where can I find a printed copy of the policy?\nW-Br: I can {{print one out}} for you right now.",
+                "hints": {
+                  "close my bank account": "c____ m_ b___ a______",
+                  "charging a monthly maintenance fee": "c_______ a m______ m__________ f__",
+                  "keep my money in an account with no fee": "k___ m_ m____ i_ a_ a______ w___ n_ f__",
+                  "waive the fee": "w____ t__ f__",
+                  "maintain a minimum balance of 500 dollars": "m_______ a m______ b______ o_ 5__ d______",
+                  "print one out": "p____ o__ o__"
+                }
+              }
             },
             {
               "id": "p3-set-02",
@@ -666,7 +915,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 3
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: Hi, Bianca. It's Matthew. I'm here at Mariano's East for Lauren's {{surprise retirement dinner}}, but {{nobody else is here}}.\nW-Br: Hi, Matthew. We're here at Mariano's West, on Tenth Avenue. We've been wondering where you are.\nM-Au: Oh, no. I went to the {{wrong place}}, but I'll {{be there soon}}. I just realized I {{left the gift I bought for her at the office}}, so I can {{stop and pick it up on the way}}.",
+                "hints": {
+                  "surprise retirement dinner": "s_______ r_________ d_____",
+                  "nobody else is here": "n_____ e___ i_ h___",
+                  "wrong place": "w____ p____",
+                  "be there soon": "b_ t____ s___",
+                  "left the gift I bought for her at the office": "l___ t__ g___ I b_____ f__ h__ a_ t__ o_____",
+                  "stop and pick it up on the way": "s___ a__ p___ i_ u_ o_ t__ w__"
+                }
+              }
             },
             {
               "id": "p3-set-03",
@@ -711,7 +971,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am: Fritz, Kelfern Limited just called. They {{received the fabric}} for their new line of sofas. They {{ordered brown}} but {{received the green sofa fabric instead}}.\nM-Cn: Hmm. Let me check our records. Looks like the {{product code was entered wrong}} when the order was processed. It's our fault.\nW-Am: OK. I'll call them right away to apologize and tell them to {{return the order}}. We'll get a new shipment out as soon as possible, and I'll offer them a {{twenty percent discount}} for the inconvenience.",
+                "hints": {
+                  "received the fabric": "r_______ t__ f_____",
+                  "ordered brown": "o______ b____",
+                  "received the green sofa fabric instead": "r_______ t__ g____ s___ f_____ i______",
+                  "product code was entered wrong": "p______ c___ w__ e______ w____",
+                  "return the order": "r_____ t__ o____",
+                  "twenty percent discount": "t_____ p______ d_______"
+                }
+              }
             },
             {
               "id": "p3-set-04",
@@ -757,7 +1028,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 1
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Cn: Pauline, have you thought about where we should {{park our food truck}} for business next weekend?\nW-Br: I was thinking Schiller Park would be a good location. A {{neighborhood festival is being held there}} on Saturday. I'm sure a lot of people going to the festival will want to {{buy our fried noodles and dumplings}}.\nM-Cn: That's a good idea—but I'm worried about having the {{proper permit to sell food there}}. Does the {{one we already have cover that}}?\nW-Br: It does. I {{already checked on that}}.",
+                "hints": {
+                  "park our food truck": "p___ o__ f___ t____",
+                  "neighborhood festival is being held there": "n___________ f_______ i_ b____ h___ t____",
+                  "buy our fried noodles and dumplings": "b__ o__ f____ n______ a__ d________",
+                  "proper permit to sell food there": "p_____ p_____ t_ s___ f___ t____",
+                  "one we already have cover that": "o__ w_ a______ h___ c____ t___",
+                  "already checked on that": "a______ c______ o_ t___"
+                }
+              }
             },
             {
               "id": "p3-set-05",
@@ -803,7 +1085,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 1
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: Hi. I'm interested in {{having an antique looked at}} to determine its value, and I heard your shop {{provides free appraisals}}. Are you available for one now?\nW-Br: Yes. What do you have?\nM-Au: It's this picture frame. I want to {{put it up for sale at an auction next month}}, and I need some help {{deciding on the starting bid}}.\nW-Br: I see. This frame is nicely crafted and should sell for quite a lot. There's some {{damage on it here that decreases the value}}, but that can easily be fixed. I'll give you a {{list of local people who do this kind of restoration}}.",
+                "hints": {
+                  "having an antique looked at": "h_____ a_ a______ l_____ a_",
+                  "provides free appraisals": "p_______ f___ a_________",
+                  "put it up for sale at an auction next month": "p__ i_ u_ f__ s___ a_ a_ a______ n___ m____",
+                  "deciding on the starting bid": "d_______ o_ t__ s_______ b__",
+                  "damage on it here that decreases the value": "d_____ o_ i_ h___ t___ d________ t__ v____",
+                  "list of local people who do this kind of restoration": "l___ o_ l____ p_____ w__ d_ t___ k___ o_ r__________"
+                }
+              }
             },
             {
               "id": "p3-set-06",
@@ -849,7 +1142,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 0
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: Nalini, another patient {{missed an appointment today}}. A lot of our patients have been forgetting about their scheduled slots lately, even though we {{call the week before to remind them}}.\nW-Br: Yes, I've noticed that this is becoming a problem. But we have so many patients that we {{don't have enough time to make more-frequent calls}}.\nM-Au: We should seriously consider {{automated appointment reminders}}. There are lots of {{software programs that do it}}.\nW-Br: That's a great idea. But let's make sure we invest in a good one. I know many offices already use them. I'll {{ask for some recommendations now}}.",
+                "hints": {
+                  "missed an appointment today": "m_____ a_ a__________ t____",
+                  "call the week before to remind them": "c___ t__ w___ b_____ t_ r_____ t___",
+                  "don't have enough time to make more-frequent calls": "d__'_ h___ e_____ t___ t_ m___ m___-________ c____",
+                  "automated appointment reminders": "a________ a__________ r________",
+                  "software programs that do it": "s_______ p_______ t___ d_ i_",
+                  "ask for some recommendations now": "a__ f__ s___ r______________ n__"
+                }
+              }
             },
             {
               "id": "p3-set-07",
@@ -898,7 +1202,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Welcome! How can I help you?\nM-Cn: Hi. We own a {{small commercial fishing company}} in the area.\nM-Au: A friend of ours referred us to you. You see, one of our boat's {{anchor engines isn't retracting the chain completely}}.\nM-Cn: And we have to {{finish pulling it in manually}}.\nW-Br: Hmm. We might need to {{send your boat to a dry dock}} to make that kind of repair.\nM-Cn: OK. But this is our peak season. We really need to {{have the engine fixed as quickly as possible}}.\nW-Br: The marina {{posts its dry-dock availability on its Web site}}. Let's see how soon they can fit you in.",
+                "hints": {
+                  "small commercial fishing company": "s____ c_________ f______ c______",
+                  "anchor engines isn't retracting the chain completely": "a_____ e______ i__'_ r_________ t__ c____ c_________",
+                  "finish pulling it in manually": "f_____ p______ i_ i_ m_______",
+                  "send your boat to a dry dock": "s___ y___ b___ t_ a d__ d___",
+                  "have the engine fixed as quickly as possible": "h___ t__ e_____ f____ a_ q______ a_ p_______",
+                  "posts its dry-dock availability on its Web site": "p____ i__ d__-____ a___________ o_ i__ W__ s___"
+                }
+              }
             },
             {
               "id": "p3-set-08",
@@ -945,7 +1260,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 0
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am: Good morning, Lewis. Are you excited to go to the {{annual conference}}?\nM-Au: Yes! I'm looking forward to {{learning about any new software}} that we could use to {{develop our smart kitchen appliances}}. I just wish I could get there earlier so I'd have time to explore the city.\nW-Am: Well, there are {{no presentations in the evenings}}.\nM-Au: That's a good point. I should see how late museums are open.\nW-Am: Don't forget to {{keep all your receipts}}—I use an app to help me manage mine. It makes {{getting reimbursed a lot easier}}.",
+                "hints": {
+                  "annual conference": "a_____ c_________",
+                  "learning about any new software": "l_______ a____ a__ n__ s_______",
+                  "develop our smart kitchen appliances": "d______ o__ s____ k______ a_________",
+                  "no presentations in the evenings": "n_ p____________ i_ t__ e_______",
+                  "keep all your receipts": "k___ a__ y___ r_______",
+                  "getting reimbursed a lot easier": "g______ r_________ a l__ e_____"
+                }
+              }
             },
             {
               "id": "p3-set-09",
@@ -993,7 +1319,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Thanks for having this meeting with us, Maksim. As you know, we want to {{increase the monitoring of wildlife movement}} in our park.\nM-Cn: You mentioned that you have some cameras already installed, correct?\nW-Am: We have some {{motion-detection cameras}} to capture movement in some areas. But we'd like to {{track wildlife at a greater distance}}. Motion-detector cameras don't really work for that.\nM-Cn: You'd need to {{buy continuous-recording cameras}} for that. You'll probably get some great videos.\nW-Br: And actually, we could {{post those online}}. That would be {{great publicity for the park}}.\nW-Am: Yes, that would be another advantage of installing the cameras.",
+                "hints": {
+                  "increase the monitoring of wildlife movement": "i_______ t__ m_________ o_ w_______ m_______",
+                  "motion-detection cameras": "m_____-_________ c______",
+                  "track wildlife at a greater distance": "t____ w_______ a_ a g______ d_______",
+                  "buy continuous-recording cameras": "b__ c_________-_________ c______",
+                  "post those online": "p___ t____ o_____",
+                  "great publicity for the park": "g____ p________ f__ t__ p___"
+                }
+              }
             },
             {
               "id": "p3-set-10",
@@ -1039,7 +1376,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 1
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: I spoke to Representative Kimura from the city council today. He's {{joining us in the studio on Tuesday}} so we can interview him about the {{city council's budget plans}}.\nW-Am: Great! Our listeners always appreciate those interviews. I already have a {{list of questions to ask him}}. By the way, do you have time to {{listen to the recordings of last week's shows}} and compare them to the transcripts—make any changes that need to be made? I'd like to post them to the Web site tomorrow.\nM-Au: Doesn't the {{voice-recognition software generate the transcripts}}?\nW-Am: Yes, but the {{program isn't completely accurate}}.",
+                "hints": {
+                  "joining us in the studio on Tuesday": "j______ u_ i_ t__ s_____ o_ T______",
+                  "city council's budget plans": "c___ c______'_ b_____ p____",
+                  "list of questions to ask him": "l___ o_ q________ t_ a__ h__",
+                  "listen to the recordings of last week's shows": "l_____ t_ t__ r_________ o_ l___ w___'_ s____",
+                  "voice-recognition software generate the transcripts": "v____-___________ s_______ g_______ t__ t__________",
+                  "program isn't completely accurate": "p______ i__'_ c_________ a_______"
+                }
+              }
             },
             {
               "id": "p3-set-11",
@@ -1086,7 +1434,18 @@ window.PRACTICE_DATA = {
                   "answer": 2
                 }
               ],
-              "image": "assets/images/g62.png"
+              "image": "assets/images/g62.png",
+              "dictation": {
+                "text": "W-Am: Hi, Marcos. Are you available to {{review this media release}}? I'd like another opinion.\nM-Cn: Sure, I'll take a look. Is this the {{announcement about the outdoor lights}}?\nW-Am: Yes, the company wants us to write a release about its {{most successful landscaping light products of the year}}—{{solar-powered outdoor lights}}.\nM-Cn: That's interesting. They've {{outsold all the other kinds}}, including wired landscaping lights. I think consumers like how {{easy the lights are to install}}. They don't require any special tools or knowledge to set up.",
+                "hints": {
+                  "review this media release": "r_____ t___ m____ r______",
+                  "announcement about the outdoor lights": "a___________ a____ t__ o______ l_____",
+                  "most successful landscaping light products of the year": "m___ s_________ l__________ l____ p_______ o_ t__ y___",
+                  "solar-powered outdoor lights": "s____-_______ o______ l_____",
+                  "outsold all the other kinds": "o______ a__ t__ o____ k____",
+                  "easy the lights are to install": "e___ t__ l_____ a__ t_ i______"
+                }
+              }
             },
             {
               "id": "p3-set-12",
@@ -1133,7 +1492,18 @@ window.PRACTICE_DATA = {
                   "answer": 0
                 }
               ],
-              "image": "assets/images/g65.png"
+              "image": "assets/images/g65.png",
+              "dictation": {
+                "text": "M-Cn: Thank you for meeting with me at your studio. I've just been commissioned to {{decorate a hotel lobby}}, and I think a {{pair of your large floor vases}} will look great there—especially on each side of the {{front desk}}.\nW-Br: Sure, Mr. Kwon. We have a few designs available right now. The most popular one is this {{tall vase with a wide opening in the middle}}.\nM-Cn: Hmm, that looks great, but I think I'll go with the {{one with the handles on both sides}}. It'll match the classic style of the lobby nicely.\nW-Br: Wonderful! Great choice. Let me check with an associate about {{when we can deliver the vases to you}}.",
+                "hints": {
+                  "decorate a hotel lobby": "d_______ a h____ l____",
+                  "pair of your large floor vases": "p___ o_ y___ l____ f____ v____",
+                  "front desk": "f____ d___",
+                  "tall vase with a wide opening in the middle": "t___ v___ w___ a w___ o______ i_ t__ m_____",
+                  "one with the handles on both sides": "o__ w___ t__ h______ o_ b___ s____",
+                  "when we can deliver the vases to you": "w___ w_ c__ d______ t__ v____ t_ y__"
+                }
+              }
             },
             {
               "id": "p3-set-13",
@@ -1181,7 +1551,18 @@ window.PRACTICE_DATA = {
                   "answer": 1
                 }
               ],
-              "image": "assets/images/g68.png"
+              "image": "assets/images/g68.png",
+              "dictation": {
+                "text": "M-Au: I heard you {{offer tours of the city}}. I'm a travel agent, and I like to {{try out different tour companies}} before {{recommending them to my clients}}. How long do your tours last?\nW-Am: They {{generally take between one and two hours}}. The Riverside tour is our most popular. It's one and a half hours long.\nM-Au: I think I'd {{prefer to take a shorter one right now}}.\nW-Am: OK. And would you like to {{rent a headset}}? That way, you can listen to the recorded information on your bus tour.\nM-Au: That's a good option.",
+                "hints": {
+                  "offer tours of the city": "o____ t____ o_ t__ c___",
+                  "try out different tour companies": "t__ o__ d________ t___ c________",
+                  "recommending them to my clients": "r___________ t___ t_ m_ c______",
+                  "generally take between one and two hours": "g________ t___ b______ o__ a__ t__ h____",
+                  "prefer to take a shorter one right now": "p_____ t_ t___ a s______ o__ r____ n__",
+                  "rent a headset": "r___ a h______"
+                }
+              }
             }
           ]
         }
@@ -1237,7 +1618,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Cn: Are you tired of relying on {{noisy, bulky fans}} to cool you down on hot days? Then look no further than the Deluxe Cool. Its {{revolutionary design}} cools you off without the {{usual noise}}! Unlike typical rotating fans, the Deluxe Cool fan {{uses vibrations to move a single blade}} to push air. And we're proud to say that it's now the {{quietest fan on the market}}! Now's the time to buy, as we are offering a {{special discount}} when you type in the code \"DELUXE\" at online checkout.",
+                "hints": {
+                  "noisy, bulky fans": "n____, b____ f___",
+                  "revolutionary design": "r____________ d_____",
+                  "usual noise": "u____ n____",
+                  "uses vibrations to move a single blade": "u___ v_________ t_ m___ a s_____ b____",
+                  "quietest fan on the market": "q_______ f__ o_ t__ m_____",
+                  "special discount": "s______ d_______"
+                }
+              }
             },
             {
               "id": "p4-set-15",
@@ -1280,7 +1672,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 3
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: This is an update for all dining room staff. Next month we're going to {{stop handing out printed menus}} to customers. Instead, we will {{place a sign with a QR code on each table}}. Customers can {{scan the code with their smartphones}} to {{open a digital menu}}. The owners feel that scanned menus are {{more environmentally friendly}} and will use less paper. Now, we know that not all customers will be familiar with this process. Please be sure to {{help any customers who need assistance}}.",
+                "hints": {
+                  "stop handing out printed menus": "s___ h______ o__ p______ m____",
+                  "place a sign with a QR code on each table": "p____ a s___ w___ a Q_ c___ o_ e___ t____",
+                  "scan the code with their smartphones": "s___ t__ c___ w___ t____ s__________",
+                  "open a digital menu": "o___ a d______ m___",
+                  "more environmentally friendly": "m___ e______________ f_______",
+                  "help any customers who need assistance": "h___ a__ c________ w__ n___ a_________"
+                }
+              }
             },
             {
               "id": "p4-set-16",
@@ -1323,7 +1726,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 0
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Cn: I'd like to start this meeting by sharing the results of the {{promotional campaign we ran last quarter}} for our {{new line of bottled juices and teas}}. As you know, Claudia was the one who suggested {{advertising our products on popular social media channels}}. And you all put that plan into action. As a result of this campaign, {{awareness of our brand among younger consumers}} is {{up by 30 percent}}. Because of this success, we're going to be able to {{reward each of you with a bonus}} that's a percentage of your base salary. You'll see it in your June third paycheck.",
+                "hints": {
+                  "promotional campaign we ran last quarter": "p__________ c_______ w_ r__ l___ q______",
+                  "new line of bottled juices and teas": "n__ l___ o_ b______ j_____ a__ t___",
+                  "advertising our products on popular social media channels": "a__________ o__ p_______ o_ p______ s_____ m____ c_______",
+                  "awareness of our brand among younger consumers": "a________ o_ o__ b____ a____ y______ c________",
+                  "up by 30 percent": "u_ b_ 3_ p______",
+                  "reward each of you with a bonus": "r_____ e___ o_ y__ w___ a b____"
+                }
+              }
             },
             {
               "id": "p4-set-17",
@@ -1366,7 +1780,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 3
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: We'd like to welcome you to our archive of ancient manuscripts. Given the delicate condition of the items in our archive, we have a {{specific protocol that you must follow}} to {{protect the material}} as you conduct your research. Please {{store all personal belongings}} in the large filing cabinet against that wall. After you do, I will be {{distributing gloves}} that must be {{worn at all times}}. Finally, at noon we'll be {{breaking for lunch}}. See you all in the cafeteria. It's on the first floor of this building.",
+                "hints": {
+                  "specific protocol that you must follow": "s_______ p_______ t___ y__ m___ f_____",
+                  "protect the material": "p______ t__ m_______",
+                  "store all personal belongings": "s____ a__ p_______ b_________",
+                  "distributing gloves": "d___________ g_____",
+                  "worn at all times": "w___ a_ a__ t____",
+                  "breaking for lunch": "b_______ f__ l____"
+                }
+              }
             },
             {
               "id": "p4-set-18",
@@ -1409,7 +1834,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 0
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Br: Hi. This is Raya calling from Toprak Editing Services. I wanted to let you know that the {{copy editor has completed reviewing the draft}} of your manuscript, and it's {{now with the proofreader}}. When the {{final copy of the manuscript}} is ready, you will {{receive an automatic e-mail notification}} from the cloud management system. By the way, you requested that the manuscript be {{ready within seven days}}. We guarantee a {{turnaround time of ten days}}.",
+                "hints": {
+                  "copy editor has completed reviewing the draft": "c___ e_____ h__ c________ r________ t__ d____",
+                  "now with the proofreader": "n__ w___ t__ p__________",
+                  "receive an automatic e-mail notification": "r______ a_ a________ e-____ n___________",
+                  "final copy of the manuscript": "f____ c___ o_ t__ m_________",
+                  "ready within seven days": "r____ w_____ s____ d___",
+                  "turnaround time of ten days": "t_________ t___ o_ t__ d___"
+                }
+              }
             },
             {
               "id": "p4-set-19",
@@ -1452,7 +1888,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 3
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am: Welcome to the Forestry Today podcast, a show about {{managing the health of trees}} and the {{productivity of woodlands}}. Today's guest is Jessica Williams, who works as a consulting forester for landowners. I was chatting with Jessica before the show about her work, and she said that {{one benefit of her job}} is she gets to {{interact with many different landowners}} in her area and learn about their woodlands. I know many of my listeners are {{interested in careers in forestry}}, so I'll begin by asking Jessica about the {{education she needed to get started in her career}}.",
+                "hints": {
+                  "managing the health of trees": "m_______ t__ h_____ o_ t____",
+                  "productivity of woodlands": "p___________ o_ w________",
+                  "one benefit of her job": "o__ b______ o_ h__ j__",
+                  "interact with many different landowners": "i_______ w___ m___ d________ l_________",
+                  "interested in careers in forestry": "i_________ i_ c______ i_ f_______",
+                  "education she needed to get started in her career": "e________ s__ n_____ t_ g__ s______ i_ h__ c_____"
+                }
+              }
             },
             {
               "id": "p4-set-20",
@@ -1495,7 +1942,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 2
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "M-Au: Good afternoon, and welcome aboard the Winding Creek Express. In just a few moments our {{scenic train ride will begin}}. We'll be {{traveling 60 kilometers}} from the pine forests of Winding Creek to the coastal town of Wendell Shores. This route has been {{carrying cargo and passengers since 1885}}, and I'll {{tell you about its fascinating history}} along the way. We were {{planning to stop for a hike}} to the Wendell Shores lighthouse, but the {{path is too wet from last night's rain}}.",
+                "hints": {
+                  "scenic train ride will begin": "s_____ t____ r___ w___ b____",
+                  "traveling 60 kilometers": "t________ 6_ k_________",
+                  "carrying cargo and passengers since 1885": "c_______ c____ a__ p_________ s____ 1___",
+                  "tell you about its fascinating history": "t___ y__ a____ i__ f__________ h______",
+                  "planning to stop for a hike": "p_______ t_ s___ f__ a h___",
+                  "path is too wet from last night's rain": "p___ i_ t__ w__ f___ l___ n____'_ r___"
+                }
+              }
             },
             {
               "id": "p4-set-21",
@@ -1538,7 +1996,18 @@ window.PRACTICE_DATA = {
                   ],
                   "answer": 0
                 }
-              ]
+              ],
+              "dictation": {
+                "text": "W-Am: Thanks for coming to this press conference. We often have {{container ships lined up at the port}} waiting to be unloaded for several days. So today the Port Authority is announcing a {{modernization plan}} to {{utilize more automation}}, including automated cranes and driverless vehicles, to {{speed up the unloading process}}. Whenever automation is introduced, employees become worried about being replaced by machines. But we'll always need workers here. And we're setting aside funds to offer {{career retraining programs}} for our dockworkers. I've made a timeline for this modernization program. I'll {{distribute copies of it now}}.",
+                "hints": {
+                  "container ships lined up at the port": "c________ s____ l____ u_ a_ t__ p___",
+                  "modernization plan": "m____________ p___",
+                  "utilize more automation": "u______ m___ a_________",
+                  "speed up the unloading process": "s____ u_ t__ u________ p______",
+                  "career retraining programs": "c_____ r_________ p_______",
+                  "distribute copies of it now": "d_________ c_____ o_ i_ n__"
+                }
+              }
             },
             {
               "id": "p4-set-22",
@@ -1582,7 +2051,18 @@ window.PRACTICE_DATA = {
                   "answer": 3
                 }
               ],
-              "image": "assets/images/g95.png"
+              "image": "assets/images/g95.png",
+              "dictation": {
+                "text": "W-Br: All right. Now that we've concluded the guided portion of our tour, you all have the {{remaining hour to explore the museum}} at your leisure. In the Klein Gallery, you'll find an {{assortment of classical sculptures}}. There's also a {{short film in the auditorium}} about local artist Matteo Rossi. I highly recommend it. And if anyone wants to {{grab a bite to eat}}, the café has an {{assortment of sandwiches, coffees, and pastries}}. We'll {{meet back at the entrance outside of the gift shop}} in one hour. From there, we'll go on to the next stop on our city tour.",
+                "hints": {
+                  "remaining hour to explore the museum": "r________ h___ t_ e______ t__ m_____",
+                  "assortment of classical sculptures": "a_________ o_ c________ s_________",
+                  "short film in the auditorium": "s____ f___ i_ t__ a_________",
+                  "grab a bite to eat": "g___ a b___ t_ e__",
+                  "assortment of sandwiches, coffees, and pastries": "a_________ o_ s_________, c______, a__ p_______",
+                  "meet back at the entrance outside of the gift shop": "m___ b___ a_ t__ e_______ o______ o_ t__ g___ s___"
+                }
+              }
             },
             {
               "id": "p4-set-23",
@@ -1626,7 +2106,18 @@ window.PRACTICE_DATA = {
                   "answer": 1
                 }
               ],
-              "image": "assets/images/g98.png"
+              "image": "assets/images/g98.png",
+              "dictation": {
+                "text": "W-Am: Hello, Mr. Brown. You were referred to Brighter Smiles by your regular dentist. I see you've {{already checked in for your 11:00 A.M. appointment tomorrow}}. I'm {{calling to explain what will happen}} when you come in for your procedure. We'll start by {{doing some X-rays of your mouth}}, and then we'll {{use the digital scan to create your crown}}. We'll put in a temporary crown, and you'll come in for your {{follow-up appointment in three weeks}}. By the way, our parking area is being repaved this week. So I suggest you {{use the free street parking}} on Morrison Avenue.",
+                "hints": {
+                  "already checked in for your 11:00 A.M. appointment tomorrow": "a______ c______ i_ f__ y___ 1_:0_ A.M. a__________ t_______",
+                  "calling to explain what will happen": "c______ t_ e______ w___ w___ h_____",
+                  "doing some X-rays of your mouth": "d____ s___ X-____ o_ y___ m____",
+                  "use the digital scan to create your crown": "u__ t__ d______ s___ t_ c_____ y___ c____",
+                  "follow-up appointment in three weeks": "f_____-__ a__________ i_ t____ w____",
+                  "use the free street parking": "u__ t__ f___ s_____ p______"
+                }
+              }
             }
           ]
         }
