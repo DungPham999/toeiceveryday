@@ -526,6 +526,20 @@
     "description": "Practice Unit kết hợp Listening và Reading.",
     "status": "active"
   },
+     {
+    "id": "a-exam-4",
+    "title": "A-Exam 4",
+    "group": "A",
+    "parts": [
+      1,
+      2,
+      3,4,
+      5,
+      6,7
+    ],
+    "description": "Practice Unit kết hợp Listening và Reading.",
+    "status": "active"
+  },
   
   {
     "id": "a-practice-1",
