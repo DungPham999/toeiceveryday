@@ -429,7 +429,7 @@ window.PRACTICE_DATA = {
                 "removable"
               ],
               "answer": 2,
-              "explanation": "35. C. removed.\nCấu trúc:\norder + object + V3\n→ ordered the software removed from the computers\n= ra lệnh cho phần mềm được gỡ bỏ."
+              "explanation": "35. C. removed.\nCấu trúc:\norder + sth + V3\n→ ordered the software removed from the computers\n= ra lệnh cho phần mềm được gỡ bỏ."
             },
             {
               "number": 36,
