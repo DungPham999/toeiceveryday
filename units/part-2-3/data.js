@@ -969,7 +969,7 @@ window.PRACTICE_DATA = {
             {
               "number": 43,
               "start": 229.68,
-              "end": 247 .67,
+              "end": 247.67,
               "choices": [
                 "A",
                 "B",
