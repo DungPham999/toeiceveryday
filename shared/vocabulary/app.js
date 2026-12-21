@@ -253,6 +253,75 @@
     $('next').addEventListener('click',()=>navigate(1));
     $('speak').addEventListener('click',speak);
     $('typingView').addEventListener('submit',checkTyping);
+     // Phím tắt dành cho Flashcard
+let standaloneModifier = null;
+
+function canUseShortcuts(e) {
+  const target = e.target;
+
+  return mode === 'flash' &&
+    deck.length > 0 &&
+    !(
+      target instanceof Element &&
+      (target.closest('input, textarea, select') ||
+       target.isContentEditable)
+    );
+}
+
+document.addEventListener('keydown', e => {
+  if (e.repeat) return;
+
+  if (!canUseShortcuts(e)) {
+    standaloneModifier = null;
+    return;
+  }
+
+  if (e.key === 'Control' || e.key === 'Shift') {
+    standaloneModifier =
+      !e.altKey && !e.metaKey &&
+      !(e.ctrlKey && e.shiftKey)
+        ? e.key
+        : null;
+    return;
+  }
+
+  standaloneModifier = null;
+
+  if (e.ctrlKey || e.shiftKey || e.altKey || e.metaKey)
+    return;
+
+  if (e.key === 'ArrowLeft') {
+    e.preventDefault();
+    $('previous').click();
+  }
+
+  if (e.key === 'ArrowRight') {
+    e.preventDefault();
+    $('next').click();
+  }
+});
+
+document.addEventListener('keyup', e => {
+  if (e.key !== standaloneModifier) return;
+
+  standaloneModifier = null;
+
+  if (!canUseShortcuts(e)) return;
+
+  if (e.key === 'Control') {
+    e.preventDefault();
+    $('card').click();
+  }
+
+  if (e.key === 'Shift') {
+    e.preventDefault();
+    $('speak').click();
+  }
+});
+
+window.addEventListener('blur', () => {
+  standaloneModifier = null;
+});
     load();
   }
   document.addEventListener('DOMContentLoaded',()=>{
