@@ -11,15 +11,20 @@ const VOCAB_CLASSES = [
   },
 
  {
+    id: "B117718",
+    name: "Lớp TOEIC B117718",
+    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaCPrQWSrk0_GatovHJvB7PaK-eYsSV9J6ey_suPCNgVWIrFgNXZJqQgEGPb0Ymd2AjSkqzBPdX07W/pub?gid=0&single=true&output=csv"
+  },
+
+ {
     id: "A02",
     name: "Lớp TOEIC A02",
     csvUrl: "DAN_LINK_CSV_CUA_LOP_A02"
   },
-
   
   {
     id: "B120269",
-    name: "Lớp TOEIC A120269",
+    name: "Lớp TOEIC B120269",
     csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTuQrxDBfmPd9cQ0IbjI7cLGu4jbd2kb_aVhwnnXBnyz49C_JKf72A7nMHPxCbNzBvAwoY6odj6Wgv9/pub?gid=0&single=true&output=csv"
   }
 
