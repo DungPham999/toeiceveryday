@@ -125,6 +125,15 @@
      .quick-map-link:hover{background:#ffedc9;border-color:#e9bd6e;transform:translateY(-1px)}
      .quick-map-link small{color:#947957;font-size:11px;font-weight:750}
      .quick-map-empty{color:var(--muted);font-size:12px}
+     /* Dedicated Vocabulary entry: independent of the dynamic quick-map loader. */
+     .quick-vocab{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 18px;padding:13px 15px;border:1px solid #efdbb6;border-radius:14px;background:linear-gradient(135deg,#fff4dd,#fffaf2);color:var(--dark);transition:.16s ease}
+     .quick-vocab:hover{border-color:#e9bd6e;background:#ffedc9}
+     .quick-vocab-copy{display:flex;flex-direction:column;min-width:0;gap:2px}
+     .quick-vocab-title{font-size:16px;font-weight:900;letter-spacing:-.25px}
+     .quick-vocab-desc{font-size:12px;color:var(--muted);line-height:1.4}
+     .quick-vocab-cta{flex-shrink:0;padding:8px 12px;border-radius:9px;color:#fff;background:linear-gradient(135deg,var(--primary),var(--primary-2));font-size:13px;font-weight:850}
+     @media(max-width:440px){.quick-vocab{padding:11px;gap:8px}.quick-vocab-title{font-size:14px}.quick-vocab-desc{font-size:11px}.quick-vocab-cta{padding:8px;font-size:12px}}
+
      @media(max-width:640px){.quick-map-panel{padding:15px}.quick-map-columns{grid-template-columns:1fr;gap:14px}.quick-map-title{font-size:19px}}
 
     /* Practice Units: group by the "group" field in units.json */
@@ -159,7 +168,7 @@
         <div class="brand-mark">✓</div>
         <div class="brand-name">TOEIC <span>EVERYDAY</span></div>
       </a>
-      <nav class="nav-links"><a href="#practice-units">Practice Units</a><a href="#bo-de">Bộ đề ETS</a><a href="#cach-luyen">Cách luyện</a></nav>
+      <nav class="nav-links"><a href="./shared/vocabulary/vocabulary.html">Vocabulary</a><a href="#practice-units">Practice Units</a><a href="#bo-de">Bộ đề ETS</a><a href="#cach-luyen">Cách luyện</a></nav>
     </div>
   </header>
 
@@ -188,7 +197,14 @@
       <div class="container">
         <div class="quick-map-panel">
           <h2 class="quick-map-title">Truy cập nhanh</h2>
-          <p class="quick-map-subtitle">Chọn nhóm bài thi hoặc nhóm Practice để chuyển thẳng đến danh sách cần luyện.</p>
+          <p class="quick-map-subtitle">Chọn nhóm bài thi, nhóm Practice hoặc học từ vựng.</p>
+          <a class="quick-vocab" href="./shared/vocabulary/vocabulary.html">
+            <span class="quick-vocab-copy">
+              <span class="quick-vocab-title">Vocabulary · Học từ vựng</span>
+              <span class="quick-vocab-desc">Flashcard · Trắc nghiệm · Gõ từ</span>
+            </span>
+            <span class="quick-vocab-cta">Bắt đầu →</span>
+          </a>
           <div id="quickMap" class="quick-map-columns">
             <div class="quick-map-empty">Đang tải các nhóm bài luyện tập...</div>
           </div>
