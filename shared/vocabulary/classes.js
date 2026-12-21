@@ -13,7 +13,7 @@ const VOCAB_CLASSES = [
    {
     id: "A02",
     name: "Lớp TOEIC A02",
-    csvUrl: "DAN_LINK_CSV_CUA_LOP_A02"
+    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQOln-NDZZfFOsgtokXX3GuFqpXggP6U7jcfws3HbaRVN22ljXlLIHjyq3_HipMn4vDoIXYHasoqwbu/pub?gid=0&single=true&output=csv"
   },
 
  {
