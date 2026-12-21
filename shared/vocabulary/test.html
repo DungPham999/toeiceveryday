@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary Connection Test</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.5.3/papaparse.min.js"></script>
+  <script src="classes.js"></script>
+</head>
+<body>
+
+  <h1>Kiểm tra kết nối từ vựng</h1>
+
+  <select id="classSelect"></select>
+
+  <button onclick="loadVocabulary()">
+    Tải từ vựng
+  </button>
+
+  <p id="status"></p>
+
+  <pre id="result"></pre>
+
+  <script>
+    const select = document.getElementById("classSelect");
+
+    VOCAB_CLASSES.forEach(cls => {
+      const option = document.createElement("option");
+      option.value = cls.id;
+      option.textContent = cls.name;
+      select.appendChild(option);
+    });
+
+    async function loadVocabulary() {
+      const status = document.getElementById("status");
+      const result = document.getElementById("result");
+
+      const cls = VOCAB_CLASSES.find(
+        c => c.id === select.value
+      );
+
+      status.textContent = "Đang tải dữ liệu...";
+      result.textContent = "";
+
+      try {
+        const response = await fetch(cls.csvUrl, {
+          cache: "no-store"
+        });
+
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+
+        const csv = await response.text();
+
+        const parsed = Papa.parse(csv, {
+          delimiter: ",",
+          skipEmptyLines: true
+        });
+
+        if (parsed.errors.length) {
+          throw new Error("Dữ liệu CSV không hợp lệ");
+        }
+
+        const vocabulary = parsed.data
+          .map(row => ({
+            word: (row[0] || "").trim(),
+            example: (row[1] || "").trim(),
+            meaning: (row[2] || "").trim()
+          }))
+          .filter(item =>
+            item.word &&
+            item.meaning &&
+            !/^([A-Z])\1\1$/.test(item.word)
+          );
+
+        status.textContent =
+          "Tải thành công: " +
+          vocabulary.length + " từ vựng";
+
+        result.textContent = JSON.stringify(
+          vocabulary.slice(0, 10),
+          null,
+          2
+        );
+
+      } catch (error) {
+        status.textContent =
+          "Lỗi kết nối: " + error.message;
+      }
+    }
+  </script>
+
+</body>
+</html>
