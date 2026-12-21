@@ -9,6 +9,12 @@ const VOCAB_CLASSES = [
     name: "Lớp TOEIC A120261",
     csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTEe1Ii1eTws5Pj4hsQ_dEwJrxT9RqXdGXqbNOg4tLZ57DDSKjWhM5ssKMZYgclwWOjF32SLeRncsa-/pub?gid=0&single=true&output=csv"
   },
+  
+   {
+    id: "A02",
+    name: "Lớp TOEIC A02",
+    csvUrl: "DAN_LINK_CSV_CUA_LOP_A02"
+  },
 
  {
     id: "B117718",
@@ -16,11 +22,7 @@ const VOCAB_CLASSES = [
     csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaCPrQWSrk0_GatovHJvB7PaK-eYsSV9J6ey_suPCNgVWIrFgNXZJqQgEGPb0Ymd2AjSkqzBPdX07W/pub?gid=0&single=true&output=csv"
   },
 
- {
-    id: "A02",
-    name: "Lớp TOEIC A02",
-    csvUrl: "DAN_LINK_CSV_CUA_LOP_A02"
-  },
+
   
   {
     id: "B120269",
