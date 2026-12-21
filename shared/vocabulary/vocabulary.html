@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <script src="../auth/auth.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffaf2">
+  <title>Vocabulary | TOEIC EVERYDAY</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/papaparse@5.5.3/papaparse.min.js"></script>
+  <script defer src="classes.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="../../index.html"><span class="brand-mark">✓</span><span>TOEIC <span class="brand-accent">EVERYDAY</span></span></a>
+      <div class="top-actions"><a class="home" href="../../index.html">← Trang chủ</a><button class="home logout" type="button" id="logout" hidden>↪ Đăng xuất</button></div>
+    </div>
+  </header>
+  <main class="layout">
+    <section id="authNotice" class="notice" role="status">
+      <h1>Vocabulary</h1>
+      <p>Đang kiểm tra đăng nhập TOEIC EVERYDAY...</p>
+      <a href="../../index.html">Về trang chủ</a>
+    </section>
+    <div id="app" hidden>
+      <section class="intro">
+        <div><h1>Vocabulary</h1><p>Học và ôn tập từ vựng của lớp bạn.</p></div>
+        <button type="button" id="reload" class="button outline">↻ Cập nhật từ vựng</button>
+      </section>
+
+      <section class="settings panel" aria-label="Thiết lập bài học">
+        <label> Lớp học <select id="classSelect"></select></label>
+        <label>Nhóm từ <select id="letter"><option value="">Tất cả A–Z</option></select></label>
+        <label>Phạm vi <select id="scope"><option value="all">Tất cả từ</option><option value="unknown">Từ chưa nhớ</option><option value="known">Từ đã nhớ</option></select></label>
+        <label>Chiều học <select id="direction"><option value="en">Anh → Việt</option><option value="vi">Việt → Anh</option></select></label>
+      </section>
+      <div class="notice" id="status" role="status" aria-live="polite">Đang tải danh sách lớp...</div>
+      <section id="study" hidden>
+        <section class="stats panel" aria-label="Tiến độ ghi nhớ">
+          <div><strong id="total">0</strong><span>Tổng từ vựng</span></div>
+          <div><strong id="knownCount">0</strong><span>Đã nhớ</span></div>
+          <div><strong id="remaining">0</strong><span>Chưa nhớ</span></div>
+          <div class="progress-entry"><div class="progress-label"><span>Tiến độ</span><strong id="percent">0%</strong></div><div class="track" role="progressbar" aria-label="Tiến độ ghi nhớ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressBar"></div></div></div>
+        </section>
+        <section class="modebar" aria-label="Chế độ học">
+          <div class="tabs" role="group" aria-label="Chế độ học">
+            <button class="tab active" data-mode="flash" type="button" aria-pressed="true">Flashcard</button>
+            <button class="tab" data-mode="quiz" type="button" aria-pressed="false">Trắc nghiệm</button>
+            <button class="tab" data-mode="typing" type="button" aria-pressed="false">Gõ từ</button>
+          </div>
+          <button id="shuffle" class="button outline" type="button">⤨ Xáo trộn</button>
+        </section>
+        <section class="learning panel">
+          <div class="learning-top"><span id="position">1 / 1</span><span id="sessionLabel"></span><button type="button" id="speak" class="button small outline">🔊 Phát âm</button></div>
+          <div id="empty" class="empty" hidden>Không có từ nào phù hợp với bộ lọc này.</div>
+          <div id="flashView" hidden>
+            <button id="card" type="button" class="flashcard" aria-label="Lật thẻ từ vựng">
+              <span id="sideLabel" class="side-label"></span>
+              <strong id="cardWord"></strong>
+              <span id="cardExample" class="example" hidden></span>
+              <span class="flip-hint">↻ Chạm để lật thẻ</span>
+            </button>
+            <div class="actions">
+              <button id="unknownBtn" type="button" class="button review">Chưa nhớ</button>
+              <button id="knownBtn" type="button" class="button known">Đã nhớ</button>
+            </div>
+          </div>
+          <div id="quizView" hidden>
+            <p id="quizPrompt" class="prompt"></p>
+            <div id="choices" class="choices"></div>
+            <p id="quizFeedback" class="feedback" role="status"></p>
+          </div>
+          <form id="typingView" hidden>
+            <p class="prompt">Nhập từ tiếng Anh tương ứng</p>
+            <h2 id="typingPrompt"></h2>
+            <div class="typing-row"><label class="sr-only" for="answer">Từ tiếng Anh</label><input id="answer" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Nhập từ tiếng Anh..."><button id="check" class="button primary" type="submit">Kiểm tra</button></div>
+            <p id="typingFeedback" class="feedback" role="status"></p>
+          </form>
+          <div class="navigation" id="navigation">
+            <button id="previous" class="button outline" type="button">← Trước</button>
+            <button id="next" class="button primary" type="button">Tiếp →</button>
+          </div>
+        </section>
+        <p class="footer-note">Dữ liệu từ vựng lấy từ Google Sheets. Tiến độ được lưu trên trình duyệt đang sử dụng.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
