@@ -4,6 +4,16 @@ const VOCAB_CLASSES = [
     name: "Lớp TOEIC A117664",
     csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vThkKdWP1bAc4QEVogv5C-V00e5ohdVPkIdX-_juerDv9hd0L7qzpMF2mi5YII-pvHnUIeIIDcUCkaf/pub?gid=0&single=true&output=csv"
   },
+
+  {
+    id: "B120269",
+    name: "Lớp TOEIC A120269",
+    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTuQrxDBfmPd9cQ0IbjI7cLGu4jbd2kb_aVhwnnXBnyz49C_JKf72A7nMHPxCbNzBvAwoY6odj6Wgv9/pub?gid=0&single=true&output=csv"
+  },
+
+
+
+  
   {
     id: "A02",
     name: "Lớp TOEIC A02",
