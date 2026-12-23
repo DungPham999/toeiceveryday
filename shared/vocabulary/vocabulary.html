@@ -47,6 +47,23 @@
           <div><strong id="remaining">0</strong><span>Chưa nhớ</span></div>
           <div class="progress-entry"><div class="progress-label"><span>Tiến độ</span><strong id="percent">0%</strong></div><div class="track" role="progressbar" aria-label="Tiến độ ghi nhớ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressBar"></div></div></div>
         </section>
+<details class="known-list panel">
+  <summary>
+    ☷ Danh sách từ đã nhớ
+    (<span id="knownListCount">0</span>)
+  </summary>
+
+  <div class="known-list-body">
+    <div id="knownListMeta"></div>
+
+    <p id="knownListEmpty" hidden>
+      Chưa có từ vựng nào được đánh dấu đã nhớ.
+    </p>
+
+    <ol id="knownWordList"></ol>
+  </div>
+</details>
+        
         <section class="modebar" aria-label="Chế độ học">
           <div class="tabs" role="group" aria-label="Chế độ học">
             <button class="tab active" data-mode="flash" type="button" aria-pressed="true">Flashcard</button>
