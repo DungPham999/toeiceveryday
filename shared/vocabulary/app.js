@@ -104,6 +104,33 @@
     const pct=all.length?Math.round(n/all.length*100):0;
     $('total').textContent=all.length;
     $('knownCount').textContent=n;
+// Cập nhật danh sách từ đã nhớ
+const remembered = all
+  .filter(item => known.has(item.key))
+  .sort((a, b) => a.word.localeCompare(b.word, 'en'));
+
+const knownList = $('knownWordList');
+
+if (knownList) {
+  $('knownListCount').textContent = remembered.length;
+
+  const className =
+    $('classSelect').selectedOptions[0]?.textContent || classId;
+
+  $('knownListMeta').textContent =
+    className + ' · ' + remembered.length + ' từ đã nhớ';
+
+  $('knownListEmpty').hidden = remembered.length > 0;
+
+  knownList.replaceChildren();
+
+  remembered.forEach(item => {
+    const li = document.createElement('li');
+    li.textContent = item.word;
+    knownList.appendChild(li);
+  });
+}
+     
     $('remaining').textContent=all.length-n;
     $('percent').textContent=pct+'%';
     $('progressBar').style.width=pct+'%';
