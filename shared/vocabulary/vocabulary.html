@@ -36,7 +36,16 @@
     <div id="app" hidden>
       <section class="intro">
         <div><h1>Vocabulary</h1><p>Học và ôn tập từ vựng của lớp bạn.</p></div>
-        <button type="button" id="reload" class="button outline">↻ Cập nhật từ vựng</button>
+<div style="display:flex; gap:8px; flex-wrap:wrap;">
+  <button type="button" id="reload" class="button outline">
+    ↻ Cập nhật từ vựng
+  </button>
+
+  <button type="button" id="addWords" class="button primary">
+    ＋ Add words
+  </button>
+</div>
+        
       </section>
 
       <section class="settings panel" aria-label="Thiết lập bài học">
@@ -117,5 +126,23 @@
       </section>
     </div>
   </main>
+  <script>
+document.getElementById("addWords").addEventListener("click", function () {
+  const select = document.getElementById("classSelect");
+
+  const selectedClass = VOCAB_CLASSES.find(
+    c => c.id === select.value ||
+         c.name === select.selectedOptions[0]?.textContent.trim()
+  );
+
+  if (selectedClass && selectedClass.sheetUrl) {
+    window.open(selectedClass.sheetUrl, "_blank", "noopener,noreferrer");
+  } else {
+    alert("Chưa có đường dẫn Google Sheets của lớp này.");
+  }
+});
+</script>
+  
 </body>
+  
 </html>
