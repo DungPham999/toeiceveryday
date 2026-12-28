@@ -64,7 +64,15 @@ const save = () => {
   renderPalette();
 };
 
-  const isChecked = q => q.part === 5 ? checkedSingle.has(q.number) : checkedSets.has(q.setId);
+  const hasAnswer = q => Number.isInteger(answers[q.number]) && answers[q.number] >= 0 && answers[q.number] < q.choices.length;
+  const isChecked = q => hasAnswer(q) && (checkedSingle.has(q.number) || (q.part !== 5 && checkedSets.has(q.setId)));
+  // Preserve checked answers from older sessions without locking unanswered questions.
+  for (const s of [...data.part6, ...data.part7]) {
+    if (checkedSets.has(s.id) && !s.questions.every(hasAnswer)) {
+      s.questions.filter(hasAnswer).forEach(q => checkedSingle.add(q.number));
+      checkedSets.delete(s.id);
+    }
+  }
   const explanationText = q => {
     const fixes = window.READING_EXPLANATION_FIXES || {};
     return Object.prototype.hasOwnProperty.call(fixes, q.number)
@@ -75,7 +83,7 @@ const save = () => {
   const isWrong = q => isChecked(q) && answers[q.number] !== q.answer;
 
   function updateProgress(){
-    const n = Object.keys(answers).length;
+    const n = allQuestions.filter(hasAnswer).length;
     progressText.textContent = `${n} / ${allQuestions.length} answered`;
     progressBar.style.width = `${n / allQuestions.length * 100}%`;
   }
@@ -213,7 +221,7 @@ const save = () => {
       card.querySelector('.q-card-top').appendChild(makeMarkButton(q.number));
       const choices = card.querySelector('.choices');
       q.choices.forEach((c,i) => choices.appendChild(choiceButton({...q, part:5, setId:q.id}, c, i)));
-      if(checkedSingle.has(q.number)){
+      if(isChecked({...q, part:5, setId:q.id})){
         const ex = document.createElement('div');
         ex.className = 'explanation';
         ex.innerHTML = `<b>Giải thích:</b> ${escapeHtml(explanationText(q))}`;
@@ -239,7 +247,7 @@ const save = () => {
     card.querySelector('.q-card-top').appendChild(makeMarkButton(q.number));
     const choices = card.querySelector('.choices');
     q.choices.forEach((c,i) => choices.appendChild(choiceButton(fullQ,c,i)));
-    if(checkedSets.has(setId)){
+    if(isChecked(fullQ)){
       const details = document.createElement('details');
       details.className = 'explanation-toggle';
       details.innerHTML = `
@@ -279,10 +287,10 @@ const save = () => {
     const wrap = testArea.querySelector('.set-questions');
     set.questions.forEach(q => wrap.appendChild(setQuestionCard(q,set.part,set.id)));
 
-    if(!checkedSets.has(set.id)){
+    if(!set.questions.every(q => isChecked({...q, part:set.part, setId:set.id}))){
       const check = document.createElement('div');
       check.className = 'check-wrap';
-      const done = set.questions.every(q => Object.prototype.hasOwnProperty.call(answers,q.number));
+      const done = set.questions.every(hasAnswer);
       check.innerHTML = `<button class="check-btn" ${done?'':'disabled'}>${done?'Check':'Chọn đủ câu để Check'}</button>`;
       check.querySelector('button').onclick = () => {
         if(!done) return;
@@ -392,7 +400,15 @@ const save = () => {
     allQuestions.forEach(q => { if(isCorrect(q)) correct++; else if(isWrong(q)) wrong++; });
     correctCount.textContent = correct;
     wrongCount.textContent = wrong;
-    todoCount.textContent = allQuestions.length - correct - wrong;
+    const checked = correct + wrong;
+    const answered = allQuestions.filter(hasAnswer).length;
+    todoCount.textContent = allQuestions.length - answered;
+    document.getElementById('pendingCount').textContent = answered - checked;
+    const rate = checked ? correct / checked * 100 : 0;
+    document.getElementById('accuracyText').textContent = `Tỷ lệ đúng: ${rate.toLocaleString('vi-VN', {minimumFractionDigits:2, maximumFractionDigits:2})}% (${correct}/${checked} câu đã kiểm tra)`;
+    document.getElementById('accuracyBar').style.width = `${rate}%`;
+    document.getElementById('accuracyTrack').setAttribute('aria-valuenow', String(rate));
+    document.getElementById('checkAllBtn').disabled = answered === checked;
     paletteSections.innerHTML = '';
 
     [5,6,7].forEach(p => {
@@ -408,9 +424,9 @@ const save = () => {
         b.className='palette-tile';
         b.textContent=q.number;
         if(currentNumber===q.number) b.classList.add('current');
-        else if(isCorrect(q)) b.classList.add('correct');
+        if(isCorrect(q)) b.classList.add('correct');
         else if(isWrong(q)) b.classList.add('wrong');
-        else if(Object.prototype.hasOwnProperty.call(answers,q.number)) b.classList.add('answered');
+        else if(hasAnswer(q)) b.classList.add('answered');
 
         if(marked.has(q.number)) b.classList.add('marked');
 
@@ -431,6 +447,18 @@ const save = () => {
   function openPalette(){ paletteOverlay.classList.remove('hidden'); paletteOverlay.setAttribute('aria-hidden','false'); }
   function closePalette(){ paletteOverlay.classList.add('hidden'); paletteOverlay.setAttribute('aria-hidden','true'); }
 
+  document.getElementById('checkAllBtn').onclick = () => {
+    const pending = allQuestions.filter(q => hasAnswer(q) && !isChecked(q));
+    if (!pending.length) return;
+    const unanswered = allQuestions.filter(q => !hasAnswer(q)).length;
+    if (!confirm(`Kiểm tra ${pending.length} câu đã trả lời nhưng chưa chấm?\n${unanswered} câu chưa trả lời sẽ không hiện đáp án. Bạn vẫn có thể làm tiếp.`)) return;
+    const scrolls = ['.set-questions', '.passage-card'].map(sel => [sel, document.querySelector(sel)?.scrollTop || 0]);
+    pending.forEach(q => checkedSingle.add(q.number));
+    save();
+    render();
+    scrolls.forEach(([sel, top]) => { const el = document.querySelector(sel); if(el) el.scrollTop = top; });
+    openPalette();
+  };
   paletteBtn.onclick=openPalette;
   paletteClose.onclick=closePalette;
   paletteOverlay.addEventListener('click',e=>{ if(e.target===paletteOverlay) closePalette(); });
