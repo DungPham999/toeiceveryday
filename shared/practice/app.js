@@ -594,6 +594,21 @@ addEventListener("mouseup",()=>{if(dragging){dragging=false;document.body.classL
     return;
   }
 
+  // MŨI TÊN PHẢI (→): Tua nhanh 3 giây, kể cả khi nhập Dictation
+  if(e.key==="ArrowRight" && part<=4){
+    e.preventDefault();
+    const b=bounds();
+    if(Number.isFinite(b.end))audio.currentTime=Math.min(b.end,Math.max(b.start,audio.currentTime+3));
+    return;
+  }
+
+  // MŨI TÊN LÊN/XUỐNG: dùng cùng điều hướng với nút Trước/Tiếp
+  if(e.key==="ArrowUp" || e.key==="ArrowDown"){
+    e.preventDefault();
+    move(e.key==="ArrowUp"?-1:1);
+    return;
+  }
+
   // Phím 1–4: chọn A–D
   if(["1","2","3","4"].includes(e.key)){
     const index=+e.key-1;
@@ -624,6 +639,18 @@ document.querySelectorAll(".keyboard-hints span").forEach(span=>{
     const textNodes=[...span.childNodes].filter(n=>n.nodeType===Node.TEXT_NODE);
     if(textNodes.length) textNodes[textNodes.length-1].textContent=" Tua lại 3s";
   }
+});
+
+// Bổ sung hướng dẫn phím tắt mà không cần sửa practice.html.
+document.querySelectorAll(".keyboard-hints").forEach(box=>{
+  box.style.flexWrap="wrap";
+  [["→","Tua nhanh 3s"],["↑","Câu trước"],["↓","Câu tiếp theo"]].forEach(([key,label])=>{
+    if([...box.querySelectorAll("kbd")].some(k=>k.textContent.trim()===key))return;
+    const span=document.createElement("span"),kbd=document.createElement("kbd");
+    kbd.textContent=key;
+    span.append(kbd,document.createTextNode(" "+label));
+    box.appendChild(span);
+  });
 });
 
 progress();render();
