@@ -559,8 +559,20 @@ let scriptOverrides = loadLocalJSON(
   audio.addEventListener('pause', () => playBtn.textContent = '▶');
   audio.addEventListener('loadedmetadata', () => { const b=bounds(); if(audio.currentTime<b.start || audio.currentTime>b.end) audio.currentTime=b.start; durationEl.textContent = fmt(b.end-b.start); drawWaveform(); });
   audio.addEventListener('timeupdate', () => { const b=bounds(); if(audio.currentTime >= b.end){ audio.pause(); audio.currentTime=b.end; } currentTimeEl.textContent = fmt(Math.max(0,audio.currentTime-b.start)); drawWaveform(); });
-  document.getElementById('back3').onclick = () => { const b=bounds(); audio.currentTime = Math.max(b.start, audio.currentTime - 3); };
-  document.getElementById('back5').onclick = () => { const b=bounds(); audio.currentTime = Math.max(b.start, audio.currentTime - 5); };
+  // Seek inside the active audio segment, never into another question/set.
+  function seekBy(seconds){
+    if (!currentItem || audio.readyState < 1) return;
+    const b = bounds();
+    const start = Math.max(0, b.start);
+    const end = Math.min(b.end, Number.isFinite(audio.duration) ? audio.duration : b.end);
+    if (!Number.isFinite(start) || !Number.isFinite(end) || end < start) return;
+    audio.currentTime = Math.max(start, Math.min(end, audio.currentTime + seconds));
+    currentTimeEl.textContent = fmt(relTime());
+    drawWaveform();
+  }
+
+  document.getElementById('back3').onclick = () => seekBy(-3);
+  document.getElementById('back5').onclick = () => seekBy(-5);
   speedBtn.onclick = () => {
     speedIndex = (speedIndex + 1) % speeds.length;
     audio.playbackRate = speeds[speedIndex];
@@ -622,10 +634,46 @@ sessionStorage.removeItem(STORAGE.marked);
 
   window.addEventListener('resize', resizeCanvas);
   window.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !paletteOverlay.classList.contains('hidden')) { closePalette(); return; }
-    if (e.key === 'Control') { e.preventDefault(); playBtn.click(); return; }
-    if (e.key === 'Shift') { e.preventDefault(); const b=bounds(); audio.currentTime = Math.max(b.start, audio.currentTime - 3); return; }
+    if (!paletteOverlay.classList.contains('hidden')) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closePalette();
+      }
+      return;
+    }
+
+    // "Sửa script" is a teacher text editor; retain normal editing keys there.
+    // This does not disable shortcuts during ordinary Listening practice.
+    if (!currentItem || editingScript || e.defaultPrevented || e.isComposing ||
+        e.target?.isContentEditable ||
+        ['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)) return;
+
+    if (e.key === 'Control') {
+      e.preventDefault();
+      if (!e.repeat) playBtn.click();
+      return;
+    }
+
+    // Do not intercept browser/OS keyboard combinations.
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      seekBy(e.key === 'ArrowLeft' ? -3 : 3);
+      return;
+    }
+    if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (!e.repeat) {
+        const button = e.key === 'ArrowUp' ? prevBtn : nextBtn;
+        if (!button.disabled) button.click();
+      }
+      return;
+    }
+
     if (['1','2','3','4'].includes(e.key)) {
+      e.preventDefault();
+      if (e.repeat) return;
       const q = currentItem.questions.find(x => !isAnswered(x)) || currentItem.questions.find(x => !questionChecked(x, currentItem));
       if (q) {
         const i = Number(e.key) - 1;
