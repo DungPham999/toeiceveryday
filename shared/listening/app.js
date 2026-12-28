@@ -4,6 +4,7 @@
   const STORAGE = {
     answers: `${storageBase}-answers`,
     checkedGroups: `${storageBase}-checked-groups`,
+    checkedQuestions: `${storageBase}-checked-questions`,
     marked: `${storageBase}-marked`,
     scriptOverrides: `${storageBase}-script-overrides`
   };
@@ -33,6 +34,7 @@
   const itemDots = document.getElementById('itemDots');
   const partButtons = [...document.querySelectorAll('.part-tabs button')];
   const paletteBtn = document.getElementById('paletteBtn');
+  const checkAllBtn = document.getElementById('checkAllBtn');
   const paletteOverlay = document.getElementById('paletteOverlay');
   const paletteClose = document.getElementById('paletteClose');
   const paletteSections = document.getElementById('paletteSections');
@@ -92,6 +94,9 @@ let answers = loadSessionJSON(STORAGE.answers, {});
 let checkedGroups = new Set(
   loadSessionJSON(STORAGE.checkedGroups, [])
 );
+let checkedQuestions = new Set(
+  loadSessionJSON(STORAGE.checkedQuestions, [])
+);
 let marked = new Set(
   loadSessionJSON(STORAGE.marked, [])
 );
@@ -105,6 +110,15 @@ let scriptOverrides = loadLocalJSON(
   
   const byPart = p => data.filter(x => x.part === p);
   const allQuestions = data.flatMap(x => x.questions.map(q => ({ q, item: x })));
+  // Preserve results from earlier versions; incomplete sets must not reveal
+  // an answer that was never selected.
+  data.forEach(item => {
+    if (item.part >= 3 && checkedGroups.has(item.id) && !groupDone(item)) {
+      item.questions.filter(isAnswered).forEach(q => checkedQuestions.add(q.n));
+      checkedGroups.delete(item.id);
+    }
+  });
+
   const fmt = s => {
     if (!isFinite(s)) return '00:00';
     const m = Math.floor(s / 60), x = Math.floor(s % 60);
@@ -138,6 +152,11 @@ let scriptOverrides = loadLocalJSON(
   );
 
   sessionStorage.setItem(
+    STORAGE.checkedQuestions,
+    JSON.stringify([...checkedQuestions])
+  );
+
+  sessionStorage.setItem(
     STORAGE.marked,
     JSON.stringify([...marked])
   );
@@ -163,9 +182,16 @@ let scriptOverrides = loadLocalJSON(
   function groupDone(item = currentItem){ return item.questions.every(isAnswered); }
   function groupChecked(item = currentItem){
     if (!item) return false;
-    return item.part <= 2 ? groupDone(item) : checkedGroups.has(item.id);
+    return item.questions.every(q => questionChecked(q, item));
   }
-  function questionChecked(q, item){ return item.part <= 2 ? isAnswered(q) : checkedGroups.has(item.id); }
+  function questionChecked(q, item){
+    return isAnswered(q) && (item.part <= 2 ||
+      checkedGroups.has(item.id) || checkedQuestions.has(q.n));
+  }
+  function pendingCheckAll(){
+    return allQuestions.filter(({q,item}) =>
+      item.part >= 3 && isAnswered(q) && !questionChecked(q,item));
+  }
   function questionCorrect(q, item){ return questionChecked(q,item) && answers[q.n] === q.answer; }
   function questionWrong(q, item){ return questionChecked(q,item) && answers[q.n] !== q.answer; }
 
@@ -226,6 +252,7 @@ let scriptOverrides = loadLocalJSON(
     const checked = groupChecked();
 
     currentItem.questions.forEach(q => {
+      const qChecked = questionChecked(q, currentItem);
       const selected = answers[q.n];
       const card = document.createElement('div');
       card.className = 'question-card';
@@ -236,7 +263,7 @@ let scriptOverrides = loadLocalJSON(
 
       const title = document.createElement('div');
       title.className = 'q-title';
-      const hide  = currentItem.hideBeforeAnswer && !checked;
+      const hide  = currentItem.hideBeforeAnswer && !qChecked;
       title.textContent = `${q.n}. ${q.prompt}`;
       if (hide && part === 2) title.classList.add('hidden-text');
       if (part === 1) title.textContent = `${q.n}. Select the best response.`;
@@ -263,8 +290,8 @@ let scriptOverrides = loadLocalJSON(
         btn.className = 'choice';
         const isSelected = selected === i;
 
-        if (!checked && isSelected) btn.classList.add('selected');
-        if (checked) {
+        if (!qChecked && isSelected) btn.classList.add('selected');
+        if (qChecked) {
           btn.classList.add('locked');
           if (i === q.answer) btn.classList.add('correct');
           if (i === selected && i !== q.answer) btn.classList.add('wrong');
@@ -301,7 +328,7 @@ let scriptOverrides = loadLocalJSON(
   }
 
   function choose(q,i){
-    if (groupChecked()) return;
+    if (questionChecked(q, currentItem)) return;
     answers[q.n] = i;
     focusQuestionNumber = q.n;
     if (part <= 2) checkedGroups.add(currentItem.id);
@@ -318,6 +345,24 @@ let scriptOverrides = loadLocalJSON(
     renderQuestions();
     renderScript();
     renderDots();
+  }
+
+  function checkAll(){
+    const pending = pendingCheckAll();
+    if (!pending.length) return;
+    const ok = window.confirm(
+      `Check all: Chấm ${pending.length} câu đã trả lời ở Part 3 và Part 4?\n\n` +
+      'Các câu chưa trả lời sẽ không bị tính sai và không hiện đáp án. Bạn vẫn có thể làm tiếp.'
+    );
+    if (!ok) return;
+    pending.forEach(({q}) => checkedQuestions.add(q.n));
+    saveState();
+    renderQuestions();
+    // Keep the shared script hidden until ALL questions in that set are checked.
+    // Do not discard unsaved script edits in an already checked set.
+    if (!editingScript) renderScript();
+    renderDots();
+    openPalette();
   }
 
   function activeScript(){
@@ -402,6 +447,7 @@ let scriptOverrides = loadLocalJSON(
 
   function renderPalette(){
     if (!paletteSections) return;
+    if (checkAllBtn) checkAllBtn.disabled = pendingCheckAll().length === 0;
     let correct = 0, wrong = 0;
     allQuestions.forEach(({q,item}) => {
       if (questionCorrect(q,item)) correct++;
@@ -463,6 +509,7 @@ let scriptOverrides = loadLocalJSON(
   }
 
   paletteBtn.onclick = openPalette;
+  if (checkAllBtn) checkAllBtn.onclick = checkAll;
   paletteClose.onclick = closePalette;
   paletteOverlay.addEventListener('click', e => { if (e.target === paletteOverlay) closePalette(); });
 
@@ -555,10 +602,12 @@ let scriptOverrides = loadLocalJSON(
 
       answers = {};
       checkedGroups = new Set();
+      checkedQuestions = new Set();
       marked = new Set();
 
 sessionStorage.removeItem(STORAGE.answers);
 sessionStorage.removeItem(STORAGE.checkedGroups);
+sessionStorage.removeItem(STORAGE.checkedQuestions);
 sessionStorage.removeItem(STORAGE.marked);
 
       part = 1;
@@ -577,7 +626,7 @@ sessionStorage.removeItem(STORAGE.marked);
     if (e.key === 'Control') { e.preventDefault(); playBtn.click(); return; }
     if (e.key === 'Shift') { e.preventDefault(); const b=bounds(); audio.currentTime = Math.max(b.start, audio.currentTime - 3); return; }
     if (['1','2','3','4'].includes(e.key)) {
-      const q = currentItem.questions.find(x => !isAnswered(x)) || currentItem.questions.find(x => !groupChecked());
+      const q = currentItem.questions.find(x => !isAnswered(x)) || currentItem.questions.find(x => !questionChecked(x, currentItem));
       if (q) {
         const i = Number(e.key) - 1;
         if (i < q.choices.length) choose(q,i);

@@ -1143,7 +1143,7 @@ body.palette-open-body{overflow:hidden}
     width:100%;
 
     display:grid;
-    grid-template-columns:.9fr .9fr 1.35fr .9fr;
+    grid-template-columns:.95fr 1.5fr .8fr .9fr;
     gap:4px;
   }
 
@@ -1425,4 +1425,20 @@ body.palette-open-body{overflow:hidden}
   .part-tabs button{
     font-size:10px;
   }
+}
+
+/* Check all: keep the existing header palette and responsive button row. */
+#checkAllBtn:not(:disabled){
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
+}
+#checkAllBtn:not(:disabled):hover{
+  background:#d97706;
+  border-color:#d97706;
+}
+#checkAllBtn:disabled{
+  opacity:.55;
+  cursor:default;
+  transform:none;
 }
