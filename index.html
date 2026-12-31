@@ -446,7 +446,7 @@ async function loadTests() {
           </div>
 
           <h3>
-            ETS ${item.year} · Test ${item.test}
+            ${escapePracticeHtml(String(item.title ?? "").trim() || `ETS ${item.year} · Test ${item.test}`)}
           </h3>
 
           <p>
